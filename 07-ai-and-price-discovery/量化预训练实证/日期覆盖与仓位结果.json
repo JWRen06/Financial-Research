@@ -1,0 +1,2744 @@
+{
+  "november_source_files": {
+    "LTC": {
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=LTCUSDT&interval=1h&startTime=1793491200000&endTime=1796083199999&limit=1000",
+      "sha256": "75e4ed2acb6f0df6a7541be6d8dfc893cb4954e676abc009ba1bf9b79f652b90"
+    },
+    "BCH": {
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=BCHUSDT&interval=1h&startTime=1793491200000&endTime=1796083199999&limit=1000",
+      "sha256": "459d3b6e57d23c15d2c1e047d73d3f608cc2595893ef887ed7200010f82c7a41"
+    },
+    "DOT": {
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=DOTUSDT&interval=1h&startTime=1793491200000&endTime=1796083199999&limit=1000",
+      "sha256": "6cd7b7a75b0c591375ea34202ab609052ec5b5ba1ed9e5b7f1d9236462171db2"
+    },
+    "AVAX": {
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=AVAXUSDT&interval=1h&startTime=1793491200000&endTime=1796083199999&limit=1000",
+      "sha256": "26d54e566c0602538e4109be58b8cfc4d35f407a4e79bb658ca29bb1ce133c3c"
+    }
+  },
+  "data_matches": {
+    "2025_Mar_Jun": 2928,
+    "2025_Jul_Dec": 4416,
+    "2026_Jan_Jun": 4344,
+    "2026_Jul_Oct": 2952,
+    "2026_Nov": 720
+  },
+  "waves": 12,
+  "fee_bps": 10.0,
+  "calendar_months": [
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "policies": {
+    "1.0": {
+      "paced": {
+        "ridge": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.6,
+              "risk": 0.1728542417065599,
+              "mean_path_risk": 0.169505034614584,
+              "sampling_risk": 0.0033492070919759398,
+              "notional": 0.08434639000232325,
+              "notional_without_fee": 0.08435397713595581,
+              "mean_gap_notional": 0.07004404864452843,
+              "sampling_gap_notional": 0.014309928491427376,
+              "fee_drag": 8.435409697872529e-05,
+              "budget_adjustment": 0.1502048528681996,
+              "clamped": 0.1362847222222222
+            },
+            "84": {
+              "mean_exposure": 0.6,
+              "risk": 0.17038603596882443,
+              "mean_path_risk": 0.1691328412249216,
+              "sampling_risk": 0.001253194743902808,
+              "notional": 0.08363294212807015,
+              "notional_without_fee": 0.0836402310204881,
+              "mean_gap_notional": 0.07774469710862618,
+              "sampling_gap_notional": 0.005895533911861939,
+              "fee_drag": 8.36403545096853e-05,
+              "budget_adjustment": 0.15133061198346662,
+              "clamped": 0.13565858378870674
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.002468205737735485,
+                "mean_path_risk": 0.00037219338966240634,
+                "sampling_risk": 0.0020960123480731315,
+                "notional": 0.0007134478742530925,
+                "notional_without_fee": 0.0007137461154677061,
+                "mean_gap_notional": -0.007700648464097751,
+                "sampling_gap_notional": 0.008414394579565436,
+                "fee_drag": 7.137424690399895e-07,
+                "budget_adjustment": -0.001125759115267022,
+                "clamped": 0.0006261384335154718
+              },
+              "improvement_pct": {
+                "risk": 1.4279115822483257,
+                "sampling_risk": 62.58234532868322,
+                "notional": 0.845854664596127,
+                "fee_drag": 0.8461266193389523
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 7
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.1629255560019688,
+              "mean_path_risk": 0.15949375835385754,
+              "sampling_risk": 0.0034317976481112854,
+              "notional": 0.08458811004247387,
+              "notional_without_fee": 0.0845970233712828,
+              "mean_gap_notional": 0.07071293499773132,
+              "sampling_gap_notional": 0.013884088373551476,
+              "fee_drag": 8.459704130527332e-05,
+              "budget_adjustment": 0.18880855177055864,
+              "clamped": 0.17574665358293073
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000004,
+              "risk": 0.16006889905485008,
+              "mean_path_risk": 0.15862830721871068,
+              "sampling_risk": 0.001440591836139395,
+              "notional": 0.084454032862818,
+              "notional_without_fee": 0.08446273744894615,
+              "mean_gap_notional": 0.0784709615419152,
+              "sampling_gap_notional": 0.005991775907030911,
+              "fee_drag": 8.446275326302623e-05,
+              "budget_adjustment": 0.1916689027256469,
+              "clamped": 0.17481884057971014
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -2.220446049250313e-16,
+                "risk": 0.0028566569471187298,
+                "mean_path_risk": 0.0008654511351468552,
+                "sampling_risk": 0.00199120581197189,
+                "notional": 0.00013407717965586985,
+                "notional_without_fee": 0.00013428592233664938,
+                "mean_gap_notional": -0.00775802654418388,
+                "sampling_gap_notional": 0.007892312466520564,
+                "fee_drag": 1.3428804224708646e-07,
+                "budget_adjustment": -0.00286035095508827,
+                "clamped": 0.00092781300322059
+              },
+              "improvement_pct": {
+                "risk": 1.7533510501472278,
+                "sampling_risk": 58.02223837608154,
+                "notional": 0.1585059408332285,
+                "fee_drag": 0.15873846197823904
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 5
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.12093328449797655,
+              "mean_path_risk": 0.11851571911324402,
+              "sampling_risk": 0.002417565384732558,
+              "notional": 0.06691447107013544,
+              "notional_without_fee": 0.06692155008834288,
+              "mean_gap_notional": 0.055801161828053995,
+              "sampling_gap_notional": 0.011120388260288903,
+              "fee_drag": 6.692145808186461e-05,
+              "budget_adjustment": 0.24295756213675443,
+              "clamped": 0.25377596173521594
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.11971111441783473,
+              "mean_path_risk": 0.11865763854605446,
+              "sampling_risk": 0.0010534758717802484,
+              "notional": 0.06597503173975916,
+              "notional_without_fee": 0.06598185767087898,
+              "mean_gap_notional": 0.061139247849337,
+              "sampling_gap_notional": 0.00484260982154195,
+              "fee_drag": 6.598176432605047e-05,
+              "budget_adjustment": 0.24629641268222724,
+              "clamped": 0.2570243758952322
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0012221700801418184,
+                "mean_path_risk": -0.0001419194328104445,
+                "sampling_risk": 0.0013640895129523095,
+                "notional": 0.0009394393303762821,
+                "notional_without_fee": 0.0009396924174639026,
+                "mean_gap_notional": -0.005338086021283002,
+                "sampling_gap_notional": 0.006277778438746953,
+                "fee_drag": 9.396937558141477e-07,
+                "budget_adjustment": -0.00333885054547281,
+                "clamped": -0.0032484141600162553
+              },
+              "improvement_pct": {
+                "risk": 1.0106151381030817,
+                "sampling_risk": 56.42410011190706,
+                "notional": 1.4039404561557727,
+                "fee_drag": 1.404174061277365
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.11791542493744765,
+              "mean_path_risk": 0.11585561400978008,
+              "sampling_risk": 0.002059810927667617,
+              "notional": 0.0600578889691436,
+              "notional_without_fee": 0.06006410845955099,
+              "mean_gap_notional": 0.049959060278584724,
+              "sampling_gap_notional": 0.010105048180966247,
+              "fee_drag": 6.006421680624841e-05,
+              "budget_adjustment": 0.22996733605349623,
+              "clamped": 0.2622609906654622
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.11674305091959218,
+              "mean_path_risk": 0.11586430220317447,
+              "sampling_risk": 0.0008787487164176682,
+              "notional": 0.05848216209995729,
+              "notional_without_fee": 0.05848805596752942,
+              "mean_gap_notional": 0.05406260460572152,
+              "sampling_gap_notional": 0.004425451361807889,
+              "fee_drag": 5.8488165607206544e-05,
+              "budget_adjustment": 0.23297761948695775,
+              "clamped": 0.26341369316470936
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.001172374017855471,
+                "mean_path_risk": -8.688193394390531e-06,
+                "sampling_risk": 0.0011810622112499486,
+                "notional": 0.0015757268691863127,
+                "notional_without_fee": 0.0015760524920215707,
+                "mean_gap_notional": -0.0041035443271367975,
+                "sampling_gap_notional": 0.005679596819158359,
+                "fee_drag": 1.576051199041866e-06,
+                "budget_adjustment": -0.003010283433461519,
+                "clamped": -0.001152702499247149
+              },
+              "improvement_pct": {
+                "risk": 0.9942499197856409,
+                "sampling_risk": 57.338379721448476,
+                "notional": 2.623680079724224,
+                "fee_drag": 2.623943643726844
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.15095397737501534,
+              "mean_path_risk": 0.14776774749400984,
+              "sampling_risk": 0.0031862298810054,
+              "notional": 0.08953693003028149,
+              "notional_without_fee": 0.08954706929783314,
+              "mean_gap_notional": 0.07259928842762454,
+              "sampling_gap_notional": 0.016947780870208606,
+              "fee_drag": 8.954686736602984e-05,
+              "budget_adjustment": 0.18995284190579617,
+              "clamped": 0.17040895061728406
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999998,
+              "risk": 0.14896832123574716,
+              "mean_path_risk": 0.1474023967402088,
+              "sampling_risk": 0.00156592449553843,
+              "notional": 0.0881054359573748,
+              "notional_without_fee": 0.08811524974980083,
+              "mean_gap_notional": 0.08002201901123991,
+              "sampling_gap_notional": 0.008093230738560907,
+              "fee_drag": 8.811503897894642e-05,
+              "budget_adjustment": 0.1912812659578786,
+              "clamped": 0.17056327160493828
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0019856561392681826,
+                "mean_path_risk": 0.0003653507538010359,
+                "sampling_risk": 0.0016203053854669702,
+                "notional": 0.001431494072906686,
+                "notional_without_fee": 0.0014318195480323148,
+                "mean_gap_notional": -0.007422730583615367,
+                "sampling_gap_notional": 0.008854550131647699,
+                "fee_drag": 1.4318283870834236e-06,
+                "budget_adjustment": -0.0013284240520824164,
+                "clamped": -0.00015432098765422175
+              },
+              "improvement_pct": {
+                "risk": 1.3154049822319105,
+                "sampling_risk": 50.853373610183155,
+                "notional": 1.5987750221305925,
+                "fee_drag": 1.598970940245975
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 6
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.1437307201175826,
+              "mean_path_risk": 0.14087669354313978,
+              "sampling_risk": 0.0028540265744428322,
+              "notional": 0.0750612802123536,
+              "notional_without_fee": 0.07506896171305073,
+              "mean_gap_notional": 0.06246798020654294,
+              "sampling_gap_notional": 0.012600981506507822,
+              "fee_drag": 7.506897505084645e-05,
+              "budget_adjustment": 0.20472758111595266,
+              "clamped": 0.2066686559606481
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.14177489128765525,
+              "mean_path_risk": 0.140581607512056,
+              "sampling_risk": 0.0011932837755992854,
+              "notional": 0.0742511105442117,
+              "notional_without_fee": 0.07425852576567946,
+              "mean_gap_notional": 0.06881261682583703,
+              "sampling_gap_notional": 0.005445908939842398,
+              "fee_drag": 7.425853864476306e-05,
+              "budget_adjustment": 0.20734960724158924,
+              "clamped": 0.20743001302083341
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.001955828829927342,
+                "mean_path_risk": 0.0002950860310837744,
+                "sampling_risk": 0.0016607427988435469,
+                "notional": 0.0008101696681419024,
+                "notional_without_fee": 0.0008104359473712769,
+                "mean_gap_notional": -0.006344636619294089,
+                "sampling_gap_notional": 0.007155072566665425,
+                "fee_drag": 8.104364060833904e-07,
+                "budget_adjustment": -0.002622026125636584,
+                "clamped": -0.0007613570601853192
+              },
+              "improvement_pct": {
+                "risk": 1.3607590836025354,
+                "sampling_risk": 58.189465147771436,
+                "notional": 1.079344324863466,
+                "fee_drag": 1.0795890120178913
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.9693916524027888,
+                  1.8579565777506928
+                ],
+                "notional": [
+                  -1.1836490164967828,
+                  3.3755152125102774
+                ]
+              }
+            }
+          }
+        },
+        "mlp": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.17239170915384952,
+              "mean_path_risk": 0.16867970526226295,
+              "sampling_risk": 0.003712003891586553,
+              "notional": 0.08972643186373168,
+              "notional_without_fee": 0.08973510659162633,
+              "mean_gap_notional": 0.07041103387266023,
+              "sampling_gap_notional": 0.019324072718966124,
+              "fee_drag": 8.973523886249621e-05,
+              "budget_adjustment": 0.15294917760115298,
+              "clamped": 0.1388129933211901
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999998,
+              "risk": 0.16991820455682036,
+              "mean_path_risk": 0.16824820481685698,
+              "sampling_risk": 0.001669999739963352,
+              "notional": 0.08601931742395749,
+              "notional_without_fee": 0.08602712951721038,
+              "mean_gap_notional": 0.07741008565895247,
+              "sampling_gap_notional": 0.008617043858257912,
+              "fee_drag": 8.602726285561003e-05,
+              "budget_adjustment": 0.15391743658386803,
+              "clamped": 0.13639382210078932
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0024735045970291636,
+                "mean_path_risk": 0.00043150044540596344,
+                "sampling_risk": 0.002042004151623201,
+                "notional": 0.0037071144397741868,
+                "notional_without_fee": 0.003707977074415947,
+                "mean_gap_notional": -0.006999051786292232,
+                "sampling_gap_notional": 0.010707028860708212,
+                "fee_drag": 3.7079760068861747e-06,
+                "budget_adjustment": -0.0009682589827150478,
+                "clamped": 0.0024191712204007787
+              },
+              "improvement_pct": {
+                "risk": 1.4348164474787506,
+                "sampling_risk": 55.01083003311252,
+                "notional": 4.131574568131957,
+                "fee_drag": 4.132129199063045
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000004,
+              "risk": 0.1623908829544169,
+              "mean_path_risk": 0.15874779572432232,
+              "sampling_risk": 0.003643087230094582,
+              "notional": 0.08941904859808002,
+              "notional_without_fee": 0.0894288234184372,
+              "mean_gap_notional": 0.07094064089113541,
+              "sampling_gap_notional": 0.018488182527301784,
+              "fee_drag": 8.942884719601192e-05,
+              "budget_adjustment": 0.1852495095625144,
+              "clamped": 0.1735702244363929
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.15995899599688432,
+              "mean_path_risk": 0.15824820918093324,
+              "sampling_risk": 0.001710786815950955,
+              "notional": 0.08597385175948888,
+              "notional_without_fee": 0.0859828301264212,
+              "mean_gap_notional": 0.07733686715703929,
+              "sampling_gap_notional": 0.008645962969381943,
+              "fee_drag": 8.598284890342625e-05,
+              "budget_adjustment": 0.18788880171272804,
+              "clamped": 0.17220523852657005
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0024318869575325752,
+                "mean_path_risk": 0.00049958654338908,
+                "sampling_risk": 0.001932300414143627,
+                "notional": 0.0034451968385911386,
+                "notional_without_fee": 0.003445993292016003,
+                "mean_gap_notional": -0.006396226265903873,
+                "sampling_gap_notional": 0.009842219557919842,
+                "fee_drag": 3.445998292585673e-06,
+                "budget_adjustment": -0.0026392921502136346,
+                "clamped": 0.0013649859098228412
+              },
+              "improvement_pct": {
+                "risk": 1.4975514100845215,
+                "sampling_risk": 53.04019069819145,
+                "notional": 3.8528668025496224,
+                "fee_drag": 3.8533408409399104
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.121999102107761,
+              "mean_path_risk": 0.11942247010352175,
+              "sampling_risk": 0.0025766320042392853,
+              "notional": 0.07150649568736013,
+              "notional_without_fee": 0.07151446234704782,
+              "mean_gap_notional": 0.05683854090521972,
+              "sampling_gap_notional": 0.014675921441828109,
+              "fee_drag": 7.151437892492843e-05,
+              "budget_adjustment": 0.24200391216610037,
+              "clamped": 0.2538878657663188
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.12062119090567257,
+              "mean_path_risk": 0.11936731368091288,
+              "sampling_risk": 0.0012538772247596757,
+              "notional": 0.06819735656351436,
+              "notional_without_fee": 0.0682046286314816,
+              "mean_gap_notional": 0.061256838345920994,
+              "sampling_gap_notional": 0.006947790285560606,
+              "fee_drag": 6.820454388379065e-05,
+              "budget_adjustment": 0.2453318709152672,
+              "clamped": 0.25676220073664824
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.0013779112020884388,
+                "mean_path_risk": 5.515642260886522e-05,
+                "sampling_risk": 0.0013227547794796095,
+                "notional": 0.0033091391238457696,
+                "notional_without_fee": 0.0033098337155662155,
+                "mean_gap_notional": -0.004418297440701276,
+                "sampling_gap_notional": 0.0077281311562675025,
+                "fee_drag": 3.309835041137777e-06,
+                "budget_adjustment": -0.0033279587491668317,
+                "clamped": -0.002874334970329462
+              },
+              "improvement_pct": {
+                "risk": 1.1294437239967052,
+                "sampling_risk": 51.33658113783053,
+                "notional": 4.62774618170907,
+                "fee_drag": 4.628209167015554
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.11933656883433447,
+              "mean_path_risk": 0.11707170828995787,
+              "sampling_risk": 0.002264860544376549,
+              "notional": 0.0648491788761448,
+              "notional_without_fee": 0.06485619959006834,
+              "mean_gap_notional": 0.051406199308774755,
+              "sampling_gap_notional": 0.013450000281293584,
+              "fee_drag": 6.485629743721574e-05,
+              "budget_adjustment": 0.22596022663704382,
+              "clamped": 0.25899578440228843
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.11816326025678613,
+              "mean_path_risk": 0.11711077469268935,
+              "sampling_risk": 0.0010524855640967334,
+              "notional": 0.060836540901488934,
+              "notional_without_fee": 0.060842790583572635,
+              "mean_gap_notional": 0.054494951609977325,
+              "sampling_gap_notional": 0.006347838973595305,
+              "fee_drag": 6.084288540619537e-05,
+              "budget_adjustment": 0.2292921914449479,
+              "clamped": 0.26037902740138513
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0011733085775483404,
+                "mean_path_risk": -3.9066402731477434e-05,
+                "sampling_risk": 0.0012123749802798157,
+                "notional": 0.004012637974655869,
+                "notional_without_fee": 0.004013409006495709,
+                "mean_gap_notional": -0.00308875230120257,
+                "sampling_gap_notional": 0.007102161307698279,
+                "fee_drag": 4.013412031020377e-06,
+                "budget_adjustment": -0.00333196480790407,
+                "clamped": -0.001383242999096701
+              },
+              "improvement_pct": {
+                "risk": 0.9831928209509292,
+                "sampling_risk": 53.52978501435935,
+                "notional": 6.187646542633317,
+                "fee_drag": 6.188160887391957
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 10
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.1511559887414585,
+              "mean_path_risk": 0.14760431676896252,
+              "sampling_risk": 0.003551671972495926,
+              "notional": 0.0948397800956878,
+              "notional_without_fee": 0.09485096575034788,
+              "mean_gap_notional": 0.0736495578974115,
+              "sampling_gap_notional": 0.0212014078529364,
+              "fee_drag": 9.485074949926075e-05,
+              "budget_adjustment": 0.1874441443330112,
+              "clamped": 0.1718364197530865
+            },
+            "84": {
+              "mean_exposure": 0.6,
+              "risk": 0.14927900871502384,
+              "mean_path_risk": 0.14751702700536726,
+              "sampling_risk": 0.0017619817096566404,
+              "notional": 0.09074753709359311,
+              "notional_without_fee": 0.09075781091722333,
+              "mean_gap_notional": 0.07994728899974968,
+              "sampling_gap_notional": 0.010810521917473672,
+              "fee_drag": 9.075758636413835e-05,
+              "budget_adjustment": 0.18966707910954642,
+              "clamped": 0.17065972222222223
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0018769800264346603,
+                "mean_path_risk": 8.728976359526075e-05,
+                "sampling_risk": 0.0017896902628392855,
+                "notional": 0.004092243002094695,
+                "notional_without_fee": 0.004093154833124543,
+                "mean_gap_notional": -0.0062977311023381805,
+                "sampling_gap_notional": 0.010390885935462729,
+                "fee_drag": 4.093163135122398e-06,
+                "budget_adjustment": -0.002222934776535207,
+                "clamped": 0.0011766975308642735
+              },
+              "improvement_pct": {
+                "risk": 1.2417503547577597,
+                "sampling_risk": 50.390077594400886,
+                "notional": 4.314901403151568,
+                "fee_drag": 4.315372473840387
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.14407285326680314,
+              "mean_path_risk": 0.14098739869803514,
+              "sampling_risk": 0.0030854545687679135,
+              "notional": 0.07994382461479779,
+              "notional_without_fee": 0.07995241518761768,
+              "mean_gap_notional": 0.06322413939403107,
+              "sampling_gap_notional": 0.016728275793586708,
+              "fee_drag": 7.99524323132158e-05,
+              "budget_adjustment": 0.20307007771133484,
+              "clamped": 0.20599591290509253
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.14219900475987654,
+              "mean_path_risk": 0.1407493302352426,
+              "sampling_risk": 0.0014496745246337548,
+              "notional": 0.07634779317368093,
+              "notional_without_fee": 0.07635560296243044,
+              "mean_gap_notional": 0.06853562416549815,
+              "sampling_gap_notional": 0.007819978796932261,
+              "fee_drag": 7.635561750854242e-05,
+              "budget_adjustment": 0.205699198961019,
+              "clamped": 0.20616590711805569
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0018738485069265953,
+                "mean_path_risk": 0.00023806846279253446,
+                "sampling_risk": 0.0016357800441341587,
+                "notional": 0.003596031441116865,
+                "notional_without_fee": 0.0035968122251872486,
+                "mean_gap_notional": -0.005311484771467076,
+                "sampling_gap_notional": 0.008908296996654446,
+                "fee_drag": 3.596814804673369e-06,
+                "budget_adjustment": -0.0026291212496841465,
+                "clamped": -0.00016999421296315376
+              },
+              "improvement_pct": {
+                "risk": 1.3006256657223865,
+                "sampling_risk": 53.015852532463626,
+                "notional": 4.498197901393913,
+                "fee_drag": 4.498693411330816
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.9366605479855528,
+                  1.735134134605393
+                ],
+                "notional": [
+                  1.1942157999047476,
+                  7.771440799958112
+                ]
+              }
+            }
+          }
+        }
+      },
+      "projection": {
+        "ridge": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.1815580708088934,
+              "mean_path_risk": 0.17698663679808982,
+              "sampling_risk": 0.004571434010803705,
+              "notional": 0.07474962686084444,
+              "notional_without_fee": 0.07475671722207555,
+              "mean_gap_notional": 0.06191918064791878,
+              "sampling_gap_notional": 0.012837536574156762,
+              "fee_drag": 7.475684195164335e-05,
+              "budget_adjustment": 0.14328383459068567,
+              "clamped": 0.24458769732847604
+            },
+            "84": {
+              "mean_exposure": 0.6,
+              "risk": 0.17922941213888163,
+              "mean_path_risk": 0.17721914453294974,
+              "sampling_risk": 0.0020102676059319466,
+              "notional": 0.07379897466897015,
+              "notional_without_fee": 0.07380574989167209,
+              "mean_gap_notional": 0.06816540788301913,
+              "sampling_gap_notional": 0.0056403420086529234,
+              "fee_drag": 7.380587785997109e-05,
+              "budget_adjustment": 0.14480203608721315,
+              "clamped": 0.24626688676381295
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.0023286586700117795,
+                "mean_path_risk": -0.00023250773485991583,
+                "sampling_risk": 0.0025611664048717587,
+                "notional": 0.0009506521918742905,
+                "notional_without_fee": 0.0009509673304034655,
+                "mean_gap_notional": -0.006246227235100349,
+                "sampling_gap_notional": 0.007197194565503839,
+                "fee_drag": 9.509640916722546e-07,
+                "budget_adjustment": -0.0015182014965274826,
+                "clamped": -0.001679189435336903
+              },
+              "improvement_pct": {
+                "risk": 1.2825971655442996,
+                "sampling_risk": 56.025448443944164,
+                "notional": 1.271781856040627,
+                "fee_drag": 1.272076330200503
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 7
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000004,
+              "risk": 0.17872872476404053,
+              "mean_path_risk": 0.1743731615771987,
+              "sampling_risk": 0.004355563186841804,
+              "notional": 0.07056718857754475,
+              "notional_without_fee": 0.07057512905696828,
+              "mean_gap_notional": 0.05927177546738744,
+              "sampling_gap_notional": 0.011303353589580832,
+              "fee_drag": 7.057513638490042e-05,
+              "budget_adjustment": 0.18660333441054885,
+              "clamped": 0.32097297705314015
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000004,
+              "risk": 0.17574057373071106,
+              "mean_path_risk": 0.17375729409483265,
+              "sampling_risk": 0.0019832796358784997,
+              "notional": 0.07002158148644815,
+              "notional_without_fee": 0.07002926912813932,
+              "mean_gap_notional": 0.06495681926019681,
+              "sampling_gap_notional": 0.0050724498679425205,
+              "fee_drag": 7.00292755737233e-05,
+              "budget_adjustment": 0.18973419078450252,
+              "clamped": 0.32573784722222215
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0029881510333294725,
+                "mean_path_risk": 0.0006158674823660559,
+                "sampling_risk": 0.0023722835509633043,
+                "notional": 0.000545607091096606,
+                "notional_without_fee": 0.000545859928828954,
+                "mean_gap_notional": -0.0056850437928093675,
+                "sampling_gap_notional": 0.006230903721638312,
+                "fee_drag": 5.458608111771294e-07,
+                "budget_adjustment": -0.003130856373953661,
+                "clamped": -0.004764870169082003
+              },
+              "improvement_pct": {
+                "risk": 1.6718918781938716,
+                "sampling_risk": 54.46559834397522,
+                "notional": 0.7731739099922483,
+                "fee_drag": 0.7734463426328093
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 6
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.12882231094188287,
+              "mean_path_risk": 0.12552281330863738,
+              "sampling_risk": 0.003299497633245454,
+              "notional": 0.0584826758344568,
+              "notional_without_fee": 0.05848946168463728,
+              "mean_gap_notional": 0.0490806583224949,
+              "sampling_gap_notional": 0.009408803362142396,
+              "fee_drag": 5.848936106166184e-05,
+              "budget_adjustment": 0.24033025411578163,
+              "clamped": 0.37475061387354214
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.12753389841229554,
+              "mean_path_risk": 0.1260079910827261,
+              "sampling_risk": 0.0015259073295693605,
+              "notional": 0.05744217109752923,
+              "notional_without_fee": 0.057448710388745494,
+              "mean_gap_notional": 0.053243497020501934,
+              "sampling_gap_notional": 0.0042052133682435305,
+              "fee_drag": 5.744860182639695e-05,
+              "budget_adjustment": 0.24407592957320542,
+              "clamped": 0.37970316656435443
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.001288412529587335,
+                "mean_path_risk": -0.0004851777740887131,
+                "sampling_risk": 0.0017735903036760936,
+                "notional": 0.0010405047369275722,
+                "notional_without_fee": 0.0010407512958917828,
+                "mean_gap_notional": -0.004162838698007036,
+                "sampling_gap_notional": 0.005203589993898866,
+                "fee_drag": 1.0407592352648916e-06,
+                "budget_adjustment": -0.003745675457423797,
+                "clamped": -0.004952552690812295
+              },
+              "improvement_pct": {
+                "risk": 1.0001470398777366,
+                "sampling_risk": 53.75334371528412,
+                "notional": 1.7791674578517285,
+                "fee_drag": 1.7793992212834764
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.1261732906665352,
+              "mean_path_risk": 0.123734581735691,
+              "sampling_risk": 0.0024387089308441755,
+              "notional": 0.052606905912218886,
+              "notional_without_fee": 0.05261284489203997,
+              "mean_gap_notional": 0.043949713363416056,
+              "sampling_gap_notional": 0.0086631315286239,
+              "fee_drag": 5.2613019382597726e-05,
+              "budget_adjustment": 0.2254435244883876,
+              "clamped": 0.38616004215597716
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.12535918087898837,
+              "mean_path_risk": 0.12414464071602178,
+              "sampling_risk": 0.0012145401629665724,
+              "notional": 0.051350478278539904,
+              "notional_without_fee": 0.05135615831210637,
+              "mean_gap_notional": 0.04737330166069484,
+              "sampling_gap_notional": 0.003982856651411524,
+              "fee_drag": 5.135634029261422e-05,
+              "budget_adjustment": 0.22874423279829229,
+              "clamped": 0.39022508280638346
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.0008141097875468406,
+                "mean_path_risk": -0.0004100589803307797,
+                "sampling_risk": 0.0012241687678776032,
+                "notional": 0.0012564276336789817,
+                "notional_without_fee": 0.001256686579933601,
+                "mean_gap_notional": -0.003423588297278783,
+                "sampling_gap_notional": 0.004680274877212377,
+                "fee_drag": 1.2566790899835086e-06,
+                "budget_adjustment": -0.0033007083099046985,
+                "clamped": -0.004065040650406304
+              },
+              "improvement_pct": {
+                "risk": 0.6452314774752609,
+                "sampling_risk": 50.19741193361067,
+                "notional": 2.388332124636804,
+                "fee_drag": 2.3885325433331195
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 9
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.16417344854522198,
+              "mean_path_risk": 0.1598562186139368,
+              "sampling_risk": 0.004317229931285182,
+              "notional": 0.07408842810722621,
+              "notional_without_fee": 0.0740972686478004,
+              "mean_gap_notional": 0.060712167879364905,
+              "sampling_gap_notional": 0.013385100768435467,
+              "fee_drag": 7.409712212085537e-05,
+              "budget_adjustment": 0.18920325138527705,
+              "clamped": 0.32000385802469145
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.16170968174116962,
+              "mean_path_risk": 0.1589698853228427,
+              "sampling_risk": 0.00273979641832696,
+              "notional": 0.07305841434908449,
+              "notional_without_fee": 0.07306701926477897,
+              "mean_gap_notional": 0.06635760362889932,
+              "sampling_gap_notional": 0.0067094156358796335,
+              "fee_drag": 7.306683934848876e-05,
+              "budget_adjustment": 0.19053477021494025,
+              "clamped": 0.32166280864197533
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0024637668040523586,
+                "mean_path_risk": 0.0008863332910941102,
+                "sampling_risk": 0.0015774335129582224,
+                "notional": 0.0010300137581417262,
+                "notional_without_fee": 0.001030249383021431,
+                "mean_gap_notional": -0.005645435749534418,
+                "sampling_gap_notional": 0.006675685132555833,
+                "fee_drag": 1.0302827723666067e-06,
+                "budget_adjustment": -0.001331518829663203,
+                "clamped": -0.001658950617283883
+              },
+              "improvement_pct": {
+                "risk": 1.50070966157095,
+                "sampling_risk": 36.53809359393191,
+                "notional": 1.3902491717748617,
+                "fee_drag": 1.3904491063582394
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 6
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.15437113513139036,
+              "mean_path_risk": 0.15064328240678584,
+              "sampling_risk": 0.0037278527246043147,
+              "notional": 0.06466013089335573,
+              "notional_without_fee": 0.06466724030257756,
+              "mean_gap_notional": 0.0540170713460907,
+              "sampling_gap_notional": 0.01065016895648684,
+              "fee_drag": 6.466726439495022e-05,
+              "budget_adjustment": 0.20112666937529838,
+              "clamped": 0.3341037326388889
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.15243181118807891,
+              "mean_path_risk": 0.1506850179690601,
+              "sampling_risk": 0.0017467932190188948,
+              "notional": 0.06373803145391643,
+              "notional_without_fee": 0.06374487755790155,
+              "mean_gap_notional": 0.05894211199913725,
+              "sampling_gap_notional": 0.004802765558764319,
+              "fee_drag": 6.374489964297751e-05,
+              "budget_adjustment": 0.2040722914068387,
+              "clamped": 0.33805338541666685
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0019393239433114495,
+                "mean_path_risk": -4.173556227424213e-05,
+                "sampling_risk": 0.00198105950558542,
+                "notional": 0.0009220994394393001,
+                "notional_without_fee": 0.0009223627446760113,
+                "mean_gap_notional": -0.004925040653046553,
+                "sampling_gap_notional": 0.00584740339772252,
+                "fee_drag": 9.223647519727144e-07,
+                "budget_adjustment": -0.002945622031540307,
+                "clamped": -0.003949652777777979
+              },
+              "improvement_pct": {
+                "risk": 1.2562736820331255,
+                "sampling_risk": 53.1421075867662,
+                "notional": 1.4260710992993861,
+                "fee_drag": 1.4263240614902841
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.7747590886981504,
+                  1.7862401695699301
+                ],
+                "notional": [
+                  -0.7625065703393495,
+                  3.6377554208076512
+                ]
+              }
+            }
+          }
+        },
+        "mlp": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.18113910922614557,
+              "mean_path_risk": 0.17646492071794392,
+              "sampling_risk": 0.004674188508201612,
+              "notional": 0.07883285547965636,
+              "notional_without_fee": 0.07884079856238509,
+              "mean_gap_notional": 0.06185463111838914,
+              "sampling_gap_notional": 0.016986167443995923,
+              "fee_drag": 7.884094227525066e-05,
+              "budget_adjustment": 0.14570612855155335,
+              "clamped": 0.24938809198542805
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.17886218852666497,
+              "mean_path_risk": 0.17644786180126348,
+              "sampling_risk": 0.002414326725401532,
+              "notional": 0.07539405327541437,
+              "notional_without_fee": 0.07540123076312406,
+              "mean_gap_notional": 0.06750204556691972,
+              "sampling_gap_notional": 0.007899185196204327,
+              "fee_drag": 7.540137311288144e-05,
+              "budget_adjustment": 0.14709521849028256,
+              "clamped": 0.2508301077717061
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0022769206994806,
+                "mean_path_risk": 1.705891668044024e-05,
+                "sampling_risk": 0.00225986178280008,
+                "notional": 0.003438802204241989,
+                "notional_without_fee": 0.003439567799261023,
+                "mean_gap_notional": -0.005647414448530577,
+                "sampling_gap_notional": 0.009086982247791597,
+                "fee_drag": 3.439569162369218e-06,
+                "budget_adjustment": -0.0013890899387292155,
+                "clamped": -0.0014420157862780614
+              },
+              "improvement_pct": {
+                "risk": 1.2570011574021531,
+                "sampling_risk": 48.34768171704651,
+                "notional": 4.362143402416024,
+                "fee_drag": 4.36266876461337
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000005,
+              "risk": 0.1773547841988355,
+              "mean_path_risk": 0.17290349507100197,
+              "sampling_risk": 0.004451289127833649,
+              "notional": 0.07473269549172482,
+              "notional_without_fee": 0.07474138887644406,
+              "mean_gap_notional": 0.05985871520699407,
+              "sampling_gap_notional": 0.014882673669449986,
+              "fee_drag": 7.474139946824433e-05,
+              "budget_adjustment": 0.1834453702042584,
+              "clamped": 0.31823671497584544
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000005,
+              "risk": 0.17500757757480273,
+              "mean_path_risk": 0.17269110176093788,
+              "sampling_risk": 0.0023164758138648923,
+              "notional": 0.07161950769292723,
+              "notional_without_fee": 0.0716274923098748,
+              "mean_gap_notional": 0.0644425984247215,
+              "sampling_gap_notional": 0.007184893885153296,
+              "fee_drag": 7.162750181249314e-05,
+              "budget_adjustment": 0.1862485510218813,
+              "clamped": 0.3218410326086955
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0023472066240327605,
+                "mean_path_risk": 0.00021239331006409068,
+                "sampling_risk": 0.0021348133139687565,
+                "notional": 0.003113187798797587,
+                "notional_without_fee": 0.0031138965665692686,
+                "mean_gap_notional": -0.00458388321772743,
+                "sampling_gap_notional": 0.00769777978429669,
+                "fee_drag": 3.1138976557511857e-06,
+                "budget_adjustment": -0.0028031808176228745,
+                "clamped": -0.0036043176328500737
+              },
+              "improvement_pct": {
+                "risk": 1.3234526684102679,
+                "sampling_risk": 47.959439449122605,
+                "notional": 4.165764098716755,
+                "fee_drag": 4.1662287271918155
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.12996250772702087,
+              "mean_path_risk": 0.12669962648219704,
+              "sampling_risk": 0.003262881244823872,
+              "notional": 0.06203318458429541,
+              "notional_without_fee": 0.062040686344565776,
+              "mean_gap_notional": 0.04970686158079527,
+              "sampling_gap_notional": 0.012333824763770523,
+              "fee_drag": 6.204057405784184e-05,
+              "budget_adjustment": 0.23988745557262345,
+              "clamped": 0.3772188970738695
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.12877498268524357,
+              "mean_path_risk": 0.12708313875409835,
+              "sampling_risk": 0.0016918439311452503,
+              "notional": 0.059154880686841306,
+              "notional_without_fee": 0.0591617972094397,
+              "mean_gap_notional": 0.05322485331067814,
+              "sampling_gap_notional": 0.005936943898761582,
+              "fee_drag": 5.916167581590674e-05,
+              "budget_adjustment": 0.24345249178963843,
+              "clamped": 0.3820147841211376
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0011875250417772987,
+                "mean_path_risk": -0.00038351227190130954,
+                "sampling_risk": 0.0015710373136786219,
+                "notional": 0.002878303897454103,
+                "notional_without_fee": 0.0028788891351260795,
+                "mean_gap_notional": -0.0035179917298828675,
+                "sampling_gap_notional": 0.006396880865008941,
+                "fee_drag": 2.8788982419350985e-06,
+                "budget_adjustment": -0.003565036217014983,
+                "clamped": -0.004795887047268077
+              },
+              "improvement_pct": {
+                "risk": 0.9137443271498192,
+                "sampling_risk": 48.14877391479889,
+                "notional": 4.639942180532171,
+                "fee_drag": 4.6403475236238725
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.12721299993595683,
+              "mean_path_risk": 0.12461015756981296,
+              "sampling_risk": 0.0026028423661438723,
+              "notional": 0.05668578969172277,
+              "notional_without_fee": 0.05669239933720733,
+              "mean_gap_notional": 0.04527183831929832,
+              "sampling_gap_notional": 0.011420561017909,
+              "fee_drag": 5.6692595573747335e-05,
+              "budget_adjustment": 0.2219430210446345,
+              "clamped": 0.3823114272809396
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.12622470657970164,
+              "mean_path_risk": 0.12485485134147573,
+              "sampling_risk": 0.0013698552382259348,
+              "notional": 0.05319109233395282,
+              "notional_without_fee": 0.05319701348470558,
+              "mean_gap_notional": 0.04766975037226443,
+              "sampling_gap_notional": 0.005527263112441147,
+              "fee_drag": 5.319721267918474e-05,
+              "budget_adjustment": 0.2255999027914708,
+              "clamped": 0.38680931948208386
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0009882933562551932,
+                "mean_path_risk": -0.0002446937716627656,
+                "sampling_risk": 0.0012329871279179376,
+                "notional": 0.0034946973577699506,
+                "notional_without_fee": 0.0034953858525017464,
+                "mean_gap_notional": -0.0023979120529661127,
+                "sampling_gap_notional": 0.005893297905467853,
+                "fee_drag": 3.495382894562593e-06,
+                "budget_adjustment": -0.003656881746836288,
+                "clamped": -0.004497892201144271
+              },
+              "improvement_pct": {
+                "risk": 0.7768807879326266,
+                "sampling_risk": 47.37079524891152,
+                "notional": 6.165032500694339,
+                "fee_drag": 6.165501613020522
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 10
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.16410779058254735,
+              "mean_path_risk": 0.15957650721428418,
+              "sampling_risk": 0.004531283368263177,
+              "notional": 0.07789619997311727,
+              "notional_without_fee": 0.07790584965692368,
+              "mean_gap_notional": 0.06095779218454993,
+              "sampling_gap_notional": 0.016948057472373747,
+              "fee_drag": 7.790561527754952e-05,
+              "budget_adjustment": 0.18604932799633822,
+              "clamped": 0.31743827160493837
+            },
+            "84": {
+              "mean_exposure": 0.6,
+              "risk": 0.16146395701349164,
+              "mean_path_risk": 0.15872645217793266,
+              "sampling_risk": 0.002737504835559059,
+              "notional": 0.07461706770515009,
+              "notional_without_fee": 0.07462597625615837,
+              "mean_gap_notional": 0.0655894796541423,
+              "sampling_gap_notional": 0.009036496602016077,
+              "fee_drag": 7.462576046935426e-05,
+              "budget_adjustment": 0.18844054608601674,
+              "clamped": 0.3210069444444444
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0026438335690557035,
+                "mean_path_risk": 0.0008500550363515214,
+                "sampling_risk": 0.0017937785327041184,
+                "notional": 0.0032791322679671803,
+                "notional_without_fee": 0.0032798734007653124,
+                "mean_gap_notional": -0.004631687469592374,
+                "sampling_gap_notional": 0.00791156087035767,
+                "fee_drag": 3.2798548081952632e-06,
+                "budget_adjustment": -0.002391218089678515,
+                "clamped": -0.003568672839506015
+              },
+              "improvement_pct": {
+                "risk": 1.6110347715185631,
+                "sampling_risk": 39.58654506728998,
+                "notional": 4.209617759401409,
+                "fee_drag": 4.210036460799811
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.15441546597869601,
+              "mean_path_risk": 0.15060928189288547,
+              "sampling_risk": 0.0038061840858104705,
+              "notional": 0.06860260762504428,
+              "notional_without_fee": 0.06861046533504267,
+              "mean_gap_notional": 0.054616219405413294,
+              "sampling_gap_notional": 0.013994245929629355,
+              "fee_drag": 6.861049074703799e-05,
+              "budget_adjustment": 0.19973468232484087,
+              "clamped": 0.3340702763310188
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.1526568918121156,
+              "mean_path_risk": 0.15066060977905937,
+              "sampling_risk": 0.001996282033056217,
+              "notional": 0.06541267766820022,
+              "notional_without_fee": 0.06541985309270351,
+              "mean_gap_notional": 0.05868351531868513,
+              "sampling_gap_notional": 0.006736337774018319,
+              "fee_drag": 6.541987679620276e-05,
+              "budget_adjustment": 0.2026285241932759,
+              "clamped": 0.3377694589120371
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0017585741665804011,
+                "mean_path_risk": -5.132788617390194e-05,
+                "sampling_risk": 0.0018099020527542536,
+                "notional": 0.0031899299568440564,
+                "notional_without_fee": 0.003190612242339158,
+                "mean_gap_notional": -0.004067295913271839,
+                "sampling_gap_notional": 0.007257908155611036,
+                "fee_drag": 3.1906139508352274e-06,
+                "budget_adjustment": -0.0028938418684350264,
+                "clamped": -0.0036991825810182566
+              },
+              "improvement_pct": {
+                "risk": 1.1388588283138836,
+                "sampling_risk": 47.551616315711165,
+                "notional": 4.649866918002591,
+                "fee_drag": 4.650329586766541
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.7090816235493872,
+                  1.6397748867527189
+                ],
+                "notional": [
+                  1.4697376286165593,
+                  7.803415881412767
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "0.25": {
+      "paced": {
+        "ridge": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.17906067637012674,
+              "mean_path_risk": 0.17732985847791938,
+              "sampling_risk": 0.0017308178922074405,
+              "notional": 0.024070159151870486,
+              "notional_without_fee": 0.02407111117771994,
+              "mean_gap_notional": 0.020279533096529256,
+              "sampling_gap_notional": 0.0037915780811906804,
+              "fee_drag": 2.4071197034485794e-05,
+              "budget_adjustment": 0.1476725829469328,
+              "clamped": 0.1219357164541591
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.17753268948320497,
+              "mean_path_risk": 0.1768839792864992,
+              "sampling_risk": 0.0006487101967057143,
+              "notional": 0.023498031536095955,
+              "notional_without_fee": 0.023498938657588498,
+              "mean_gap_notional": 0.02196958110526352,
+              "sampling_gap_notional": 0.0015293575523249656,
+              "fee_drag": 2.3499022731859333e-05,
+              "budget_adjustment": 0.14864149790114334,
+              "clamped": 0.1232164541590771
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0015279868869217672,
+                "mean_path_risk": 0.00044587919142016763,
+                "sampling_risk": 0.0010821076955017262,
+                "notional": 0.0005721276157745307,
+                "notional_without_fee": 0.0005721725201314407,
+                "mean_gap_notional": -0.0016900480087342629,
+                "sampling_gap_notional": 0.002262220528865715,
+                "fee_drag": 5.721743026264609e-07,
+                "budget_adjustment": -0.0009689149542105313,
+                "clamped": -0.001280737704918003
+              },
+              "improvement_pct": {
+                "risk": 0.8533347007822909,
+                "sampling_risk": 62.52002018084259,
+                "notional": 2.376916630109074,
+                "fee_drag": 2.3770080972987375
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000005,
+              "risk": 0.17105297576452444,
+              "mean_path_risk": 0.16938920313957576,
+              "sampling_risk": 0.0016637726249487356,
+              "notional": 0.02589308287024925,
+              "notional_without_fee": 0.02589475484304949,
+              "mean_gap_notional": 0.021945022487833057,
+              "sampling_gap_notional": 0.003949732355216433,
+              "fee_drag": 2.5894750125543068e-05,
+              "budget_adjustment": 0.18657357156353713,
+              "clamped": 0.15301366243961353
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000005,
+              "risk": 0.1693163132573996,
+              "mean_path_risk": 0.1686101617898987,
+              "sampling_risk": 0.0007061514675009903,
+              "notional": 0.025482990734952884,
+              "notional_without_fee": 0.025484647384553607,
+              "mean_gap_notional": 0.023716119503639454,
+              "sampling_gap_notional": 0.0017685278809141584,
+              "fee_drag": 2.5484640650461224e-05,
+              "budget_adjustment": 0.18932032236081026,
+              "clamped": 0.15376534822866345
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.001736662507124842,
+                "mean_path_risk": 0.0007790413496770454,
+                "sampling_risk": 0.0009576211574477452,
+                "notional": 0.0004100921352963652,
+                "notional_without_fee": 0.00041010745849588345,
+                "mean_gap_notional": -0.0017710970158063971,
+                "sampling_gap_notional": 0.0021812044743022745,
+                "fee_drag": 4.1010947508184314e-07,
+                "budget_adjustment": -0.0027467507972731287,
+                "clamped": -0.0007516857890499107
+              },
+              "improvement_pct": {
+                "risk": 1.0152775766471158,
+                "sampling_risk": 57.55721323262256,
+                "notional": 1.5837903016467563,
+                "fee_drag": 1.583755290526258
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.12234031197525146,
+              "mean_path_risk": 0.1210156582478753,
+              "sampling_risk": 0.0013246537273761448,
+              "notional": 0.021527868269897697,
+              "notional_without_fee": 0.021529538538751006,
+              "mean_gap_notional": 0.01826967437100705,
+              "sampling_gap_notional": 0.003259864167743964,
+              "fee_drag": 2.152942021858371e-05,
+              "budget_adjustment": 0.24141104279336484,
+              "clamped": 0.24231059443421327
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.12167217963931735,
+              "mean_path_risk": 0.12110620204406095,
+              "sampling_risk": 0.0005659775952564327,
+              "notional": 0.021022752309212408,
+              "notional_without_fee": 0.021024387175665658,
+              "mean_gap_notional": 0.019552267635671694,
+              "sampling_gap_notional": 0.0014721195399939621,
+              "fee_drag": 2.1024269517344586e-05,
+              "budget_adjustment": 0.2446744061701886,
+              "clamped": 0.24716403212604873
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0006681323359341018,
+                "mean_path_risk": -9.054379618564368e-05,
+                "sampling_risk": 0.0007586761321197121,
+                "notional": 0.0005051159606852887,
+                "notional_without_fee": 0.0005051513630853488,
+                "mean_gap_notional": -0.001282593264664643,
+                "sampling_gap_notional": 0.001787744627750002,
+                "fee_drag": 5.051507012391221e-07,
+                "budget_adjustment": -0.003263363376823758,
+                "clamped": -0.004853437691835466
+              },
+              "improvement_pct": {
+                "risk": 0.5461260684616042,
+                "sampling_risk": 57.27354375263692,
+                "notional": 2.3463352448676473,
+                "fee_drag": 2.3463274724095333
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 11
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000004,
+              "risk": 0.12001272736051503,
+              "mean_path_risk": 0.11891480400235285,
+              "sampling_risk": 0.0010979233581621956,
+              "notional": 0.019376069949899374,
+              "notional_without_fee": 0.019377438942506015,
+              "mean_gap_notional": 0.016346620809617518,
+              "sampling_gap_notional": 0.0030308181328884925,
+              "fee_drag": 1.9377488378516902e-05,
+              "budget_adjustment": 0.2282913598668477,
+              "clamped": 0.2511338828666065
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.11936621051874599,
+              "mean_path_risk": 0.1188883546365492,
+              "sampling_risk": 0.00047785588219675365,
+              "notional": 0.018689510230071933,
+              "notional_without_fee": 0.01869085645501255,
+              "mean_gap_notional": 0.01729591169272187,
+              "sampling_gap_notional": 0.0013949447622906802,
+              "fee_drag": 1.8690903581061043e-05,
+              "budget_adjustment": 0.23123472364861006,
+              "clamped": 0.2534957467630233
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 2.220446049250313e-16,
+                "risk": 0.0006465168417690431,
+                "mean_path_risk": 2.6449365803649094e-05,
+                "sampling_risk": 0.0006200674759654419,
+                "notional": 0.0006865597198274405,
+                "notional_without_fee": 0.0006865824874934638,
+                "mean_gap_notional": -0.000949290883104352,
+                "sampling_gap_notional": 0.0016358733705978123,
+                "fee_drag": 6.865847974558589e-07,
+                "budget_adjustment": -0.0029433637817623537,
+                "clamped": -0.0023618638964167937
+              },
+              "improvement_pct": {
+                "risk": 0.5387068988332577,
+                "sampling_risk": 56.47638984595132,
+                "notional": 3.543338363262907,
+                "fee_drag": 3.54320840784015
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 11
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.6,
+              "risk": 0.15290388264921548,
+              "mean_path_risk": 0.1514369644390326,
+              "sampling_risk": 0.001466918210182837,
+              "notional": 0.02549459230571145,
+              "notional_without_fee": 0.02549622484955323,
+              "mean_gap_notional": 0.02115787294518186,
+              "sampling_gap_notional": 0.004338351904371356,
+              "fee_drag": 2.549612670194849e-05,
+              "budget_adjustment": 0.18847615161769918,
+              "clamped": 0.15528549382716053
+            },
+            "84": {
+              "mean_exposure": 0.6,
+              "risk": 0.1516358434732425,
+              "mean_path_risk": 0.15084478391416953,
+              "sampling_risk": 0.0007910595590729909,
+              "notional": 0.02502012288049138,
+              "notional_without_fee": 0.025021790529951907,
+              "mean_gap_notional": 0.022920876016003473,
+              "sampling_gap_notional": 0.0021009145139484313,
+              "fee_drag": 2.5021671484061445e-05,
+              "budget_adjustment": 0.1900648551232968,
+              "clamped": 0.15754243827160494
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0012680391759729848,
+                "mean_path_risk": 0.0005921805248630674,
+                "sampling_risk": 0.0006758586511098462,
+                "notional": 0.00047446942522006916,
+                "notional_without_fee": 0.00047443431960132385,
+                "mean_gap_notional": -0.0017630030708216116,
+                "sampling_gap_notional": 0.002237437390422925,
+                "fee_drag": 4.7445521788704587e-07,
+                "budget_adjustment": -0.0015887035055976162,
+                "clamped": -0.0022569444444444087
+              },
+              "improvement_pct": {
+                "risk": 0.8293047593055943,
+                "sampling_risk": 46.07336976378574,
+                "notional": 1.8610590808066216,
+                "fee_drag": 1.8608913559046072
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 10
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.14814285698463805,
+              "mean_path_risk": 0.14668018762549054,
+              "sampling_risk": 0.001462669359147488,
+              "notional": 0.02303988311642893,
+              "notional_without_fee": 0.02304135729020578,
+              "mean_gap_notional": 0.019475263725982104,
+              "sampling_gap_notional": 0.0035660935642237023,
+              "fee_drag": 2.3041343738260737e-05,
+              "budget_adjustment": 0.20277361382026393,
+              "clamped": 0.1913076895254629
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.14697964604536257,
+              "mean_path_risk": 0.14636398273435933,
+              "sampling_risk": 0.0006156633110032557,
+              "notional": 0.022515877742681357,
+              "notional_without_fee": 0.022517326208819143,
+              "mean_gap_notional": 0.020934435537895736,
+              "sampling_gap_notional": 0.001582890670923382,
+              "fee_drag": 2.2517310500942843e-05,
+              "budget_adjustment": 0.2053110722462666,
+              "clamped": 0.19370026765046294
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0011632109392754886,
+                "mean_path_risk": 0.000316204891131211,
+                "sampling_risk": 0.0008470060481442323,
+                "notional": 0.0005240053737475721,
+                "notional_without_fee": 0.0005240310813866382,
+                "mean_gap_notional": -0.0014591718119136322,
+                "sampling_gap_notional": 0.0019832028933003203,
+                "fee_drag": 5.240332373178937e-07,
+                "budget_adjustment": -0.00253745842600267,
+                "clamped": -0.0023925781250000444
+              },
+              "improvement_pct": {
+                "risk": 0.7851954275433677,
+                "sampling_risk": 57.908237623703755,
+                "notional": 2.2743404170046433,
+                "fee_drag": 2.274317172082821
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 11,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.4497559336551124,
+                  1.1552385325059065
+                ],
+                "notional": [
+                  0.9351631922948559,
+                  3.61691434906671
+                ]
+              }
+            }
+          }
+        },
+        "mlp": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.17761189459751756,
+              "mean_path_risk": 0.17595644307954444,
+              "sampling_risk": 0.0016554515179731245,
+              "notional": 0.02488773614869071,
+              "notional_without_fee": 0.024888736760997933,
+              "mean_gap_notional": 0.020064604508678894,
+              "sampling_gap_notional": 0.004824132252319048,
+              "fee_drag": 2.4888830694025776e-05,
+              "budget_adjustment": 0.15071374157288642,
+              "clamped": 0.12421258348512448
+            },
+            "84": {
+              "mean_exposure": 0.6,
+              "risk": 0.1764005813284307,
+              "mean_path_risk": 0.1756581444876581,
+              "sampling_risk": 0.0007424368407724863,
+              "notional": 0.023884566866408746,
+              "notional_without_fee": 0.02388550431291425,
+              "mean_gap_notional": 0.021762498118225733,
+              "sampling_gap_notional": 0.002123006194688505,
+              "fee_drag": 2.388559608249451e-05,
+              "budget_adjustment": 0.15152803559799025,
+              "clamped": 0.1240228445658774
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.0012113132690868555,
+                "mean_path_risk": 0.0002982985918863479,
+                "sampling_risk": 0.0009130146772006382,
+                "notional": 0.0010031692822819634,
+                "notional_without_fee": 0.0010032324480836845,
+                "mean_gap_notional": -0.001697893609546839,
+                "sampling_gap_notional": 0.0027011260576305426,
+                "fee_drag": 1.0032346115312661e-06,
+                "budget_adjustment": -0.0008142940251038289,
+                "clamped": 0.00018973891924708997
+              },
+              "improvement_pct": {
+                "risk": 0.6820000832893462,
+                "sampling_risk": 55.15200338325224,
+                "notional": 4.030777553605405,
+                "fee_drag": 4.0308627748111885
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 11
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.1705297031302953,
+              "mean_path_risk": 0.1689786686813872,
+              "sampling_risk": 0.0015510344489080535,
+              "notional": 0.026631887106981438,
+              "notional_without_fee": 0.026633555552490744,
+              "mean_gap_notional": 0.021854513973821876,
+              "sampling_gap_notional": 0.004779041578668866,
+              "fee_drag": 2.6633552721274244e-05,
+              "budget_adjustment": 0.1831069641760322,
+              "clamped": 0.149915710547504
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.16913081775109995,
+              "mean_path_risk": 0.16838289907750686,
+              "sampling_risk": 0.0007479186735931991,
+              "notional": 0.025775258461962484,
+              "notional_without_fee": 0.02577689221191447,
+              "mean_gap_notional": 0.02353827873148459,
+              "sampling_gap_notional": 0.0022386134804298716,
+              "fee_drag": 2.57768861150254e-05,
+              "budget_adjustment": 0.18560360611744578,
+              "clamped": 0.15093787741545892
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0013988853791953582,
+                "mean_path_risk": 0.0005957696038803306,
+                "sampling_risk": 0.0008031157753148544,
+                "notional": 0.0008566286450189531,
+                "notional_without_fee": 0.0008566633405762726,
+                "mean_gap_notional": -0.0016837647576627146,
+                "sampling_gap_notional": 0.002540428098238994,
+                "fee_drag": 8.566666062488447e-07,
+                "budget_adjustment": -0.00249664194141358,
+                "clamped": -0.0010221668679549212
+              },
+              "improvement_pct": {
+                "risk": 0.8203177238434073,
+                "sampling_risk": 51.779364145023166,
+                "notional": 3.216552554379038,
+                "fee_drag": 3.216493928594663
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 10
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.12311312626399959,
+              "mean_path_risk": 0.12186704191053489,
+              "sampling_risk": 0.0012460843534646943,
+              "notional": 0.022127687810826687,
+              "notional_without_fee": 0.022129375877389022,
+              "mean_gap_notional": 0.01819161362714775,
+              "sampling_gap_notional": 0.003937762250241276,
+              "fee_drag": 2.2129266188072382e-05,
+              "budget_adjustment": 0.24055792074967944,
+              "clamped": 0.2422274657253939
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.12242569904415371,
+              "mean_path_risk": 0.12181633385717697,
+              "sampling_risk": 0.0006093651869766933,
+              "notional": 0.021315964572167678,
+              "notional_without_fee": 0.021317612384061442,
+              "mean_gap_notional": 0.019437470408152944,
+              "sampling_gap_notional": 0.0018801419759084878,
+              "fee_drag": 2.131750535133291e-05,
+              "budget_adjustment": 0.24376062181093097,
+              "clamped": 0.24696899938612646
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.000687427219845882,
+                "mean_path_risk": 5.070805335792572e-05,
+                "sampling_risk": 0.000636719166488001,
+                "notional": 0.0008117232386590095,
+                "notional_without_fee": 0.0008117634933275802,
+                "mean_gap_notional": -0.0012458567810051946,
+                "sampling_gap_notional": 0.002057620274332788,
+                "fee_drag": 8.117608367394727e-07,
+                "budget_adjustment": -0.003202701061251534,
+                "clamped": -0.004741533660732572
+              },
+              "improvement_pct": {
+                "risk": 0.5583703709804155,
+                "sampling_risk": 51.097597423290445,
+                "notional": 3.6683599551772765,
+                "fee_drag": 3.6682682102536672
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 11
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.12030715444736435,
+              "mean_path_risk": 0.11924484271613127,
+              "sampling_risk": 0.0010623117312331173,
+              "notional": 0.020051517322383146,
+              "notional_without_fee": 0.020052897183619887,
+              "mean_gap_notional": 0.01637814422915532,
+              "sampling_gap_notional": 0.0036747529544645624,
+              "fee_drag": 2.0052935733724826e-05,
+              "budget_adjustment": 0.22439383909247318,
+              "clamped": 0.24749698885877755
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.11976930561224569,
+              "mean_path_risk": 0.1192519153988527,
+              "sampling_risk": 0.0005173902133930177,
+              "notional": 0.01901403501020069,
+              "notional_without_fee": 0.01901538394948516,
+              "mean_gap_notional": 0.017247561615708767,
+              "sampling_gap_notional": 0.0017678223337763926,
+              "fee_drag": 1.90154157729072e-05,
+              "budget_adjustment": 0.22761689981168115,
+              "clamped": 0.2508986374585968
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.0005378488351186622,
+                "mean_path_risk": -7.0726827214318e-06,
+                "sampling_risk": 0.0005449215178400995,
+                "notional": 0.0010374823121824563,
+                "notional_without_fee": 0.0010375132341347258,
+                "mean_gap_notional": -0.0008694173865534463,
+                "sampling_gap_notional": 0.0019069306206881697,
+                "fee_drag": 1.0375199608176276e-06,
+                "budget_adjustment": -0.0032230607192079708,
+                "clamped": -0.003401648599819257
+              },
+              "improvement_pct": {
+                "risk": 0.44706305089609344,
+                "sampling_risk": 51.295820409284374,
+                "notional": 5.174083813718843,
+                "fee_drag": 5.173905579683961
+              },
+              "risk_waves_lower": 10,
+              "notional_waves_lower": 11
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.6,
+              "risk": 0.1539051979001826,
+              "mean_path_risk": 0.1524391452847615,
+              "sampling_risk": 0.0014660526154211474,
+              "notional": 0.02650068688651813,
+              "notional_without_fee": 0.02650237369536316,
+              "mean_gap_notional": 0.02117724130979742,
+              "sampling_gap_notional": 0.005325132385565729,
+              "fee_drag": 2.650224685778599e-05,
+              "budget_adjustment": 0.18596012016326258,
+              "clamped": 0.1527006172839506
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.15265822127839238,
+              "mean_path_risk": 0.15188239158467923,
+              "sampling_risk": 0.0007758296937131975,
+              "notional": 0.025459054724439018,
+              "notional_without_fee": 0.025460733324183672,
+              "mean_gap_notional": 0.022855150861342963,
+              "sampling_gap_notional": 0.0026055824628406954,
+              "fee_drag": 2.5460595613141897e-05,
+              "budget_adjustment": 0.18838880844548575,
+              "clamped": 0.15484182098765434
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0012469766217902134,
+                "mean_path_risk": 0.0005567537000822631,
+                "sampling_risk": 0.00069022292170795,
+                "notional": 0.0010416321620791112,
+                "notional_without_fee": 0.0010416403711794864,
+                "mean_gap_notional": -0.0016779095515455436,
+                "sampling_gap_notional": 0.002719549922725034,
+                "fee_drag": 1.0416512446440943e-06,
+                "budget_adjustment": -0.0024286882822231737,
+                "clamped": -0.0021412037037037424
+              },
+              "improvement_pct": {
+                "risk": 0.8102238513081006,
+                "sampling_risk": 47.08036495059028,
+                "notional": 3.930585522328584,
+                "fee_drag": 3.9304261643690475
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 8
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.14803832547607293,
+              "mean_path_risk": 0.14665154014298987,
+              "sampling_risk": 0.0013867853330831567,
+              "notional": 0.023754749638801812,
+              "notional_without_fee": 0.023756241726177497,
+              "mean_gap_notional": 0.019393161511305965,
+              "sampling_gap_notional": 0.004363080214871527,
+              "fee_drag": 2.3756229260013206e-05,
+              "budget_adjustment": 0.201248417733197,
+              "clamped": 0.19000741464120374
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.14704900647487623,
+              "mean_path_risk": 0.14638431379297476,
+              "sampling_risk": 0.0006646926819014226,
+              "notional": 0.02283945664102056,
+              "notional_without_fee": 0.022840909000304846,
+              "mean_gap_notional": 0.020798991883538828,
+              "sampling_gap_notional": 0.002041917116766014,
+              "fee_drag": 2.2840894131690784e-05,
+              "budget_adjustment": 0.20376046772897602,
+              "clamped": 0.19236020688657401
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.000989319001196698,
+                "mean_path_risk": 0.0002672263500151095,
+                "sampling_risk": 0.0007220926511817341,
+                "notional": 0.0009152929977812516,
+                "notional_without_fee": 0.0009153327258726515,
+                "mean_gap_notional": -0.0014058303722328629,
+                "sampling_gap_notional": 0.002321163098105513,
+                "fee_drag": 9.153351283224221e-07,
+                "budget_adjustment": -0.002512049995779031,
+                "clamped": -0.002352792245370272
+              },
+              "improvement_pct": {
+                "risk": 0.6682857280472273,
+                "sampling_risk": 52.06953332685952,
+                "notional": 3.8530946934762933,
+                "fee_drag": 3.8530320544730814
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 11,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.365201183749686,
+                  1.025468820749505
+                ],
+                "notional": [
+                  1.9571904368204638,
+                  5.826673285953716
+                ]
+              }
+            }
+          }
+        }
+      },
+      "projection": {
+        "ridge": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.6,
+              "risk": 0.1884742482259426,
+              "mean_path_risk": 0.1854171592857491,
+              "sampling_risk": 0.003057088940193508,
+              "notional": 0.02332900945165992,
+              "notional_without_fee": 0.023330386311601926,
+              "mean_gap_notional": 0.019650316604387257,
+              "sampling_gap_notional": 0.0036800697072146603,
+              "fee_drag": 2.3330477491021977e-05,
+              "budget_adjustment": 0.14031743160629315,
+              "clamped": 0.2406031800242866
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.18702883414609728,
+              "mean_path_risk": 0.18558856231255252,
+              "sampling_risk": 0.00144027183354475,
+              "notional": 0.022873712728614323,
+              "notional_without_fee": 0.0228750605108749,
+              "mean_gap_notional": 0.021189691691914345,
+              "sampling_gap_notional": 0.0016853688189605442,
+              "fee_drag": 2.2875153168328353e-05,
+              "budget_adjustment": 0.14174072374164934,
+              "clamped": 0.24177956132361875
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0014454140798453308,
+                "mean_path_risk": -0.000171403026803435,
+                "sampling_risk": 0.001616817106648758,
+                "notional": 0.0004552967230455965,
+                "notional_without_fee": 0.00045532580072702583,
+                "mean_gap_notional": -0.0015393750875270888,
+                "sampling_gap_notional": 0.0019947008882541164,
+                "fee_drag": 4.5532432269362473e-07,
+                "budget_adjustment": -0.0014232921353561911,
+                "clamped": -0.0011763812993321465
+              },
+              "improvement_pct": {
+                "risk": 0.7669026901290891,
+                "sampling_risk": 52.88747361555063,
+                "notional": 1.951633325834162,
+                "fee_drag": 1.9516288205796148
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 9
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000005,
+              "risk": 0.1896754581272369,
+              "mean_path_risk": 0.18683861546231312,
+              "sampling_risk": 0.00283684266492387,
+              "notional": 0.02330421630601508,
+              "notional_without_fee": 0.02330624397568643,
+              "mean_gap_notional": 0.019932172905944852,
+              "sampling_gap_notional": 0.003374071069741571,
+              "fee_drag": 2.3306229721584152e-05,
+              "budget_adjustment": 0.1843192162852482,
+              "clamped": 0.32150450382447665
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000004,
+              "risk": 0.18796867781525242,
+              "mean_path_risk": 0.18652940623271227,
+              "sampling_risk": 0.00143927158254006,
+              "notional": 0.022900190256056205,
+              "notional_without_fee": 0.022902209015723842,
+              "mean_gap_notional": 0.021291549667809502,
+              "sampling_gap_notional": 0.0016106593479143416,
+              "fee_drag": 2.2902189947608744e-05,
+              "budget_adjustment": 0.18732965023856268,
+              "clamped": 0.3261058272946861
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0017067803119844849,
+                "mean_path_risk": 0.00030920922960084307,
+                "sampling_risk": 0.0013975710823838099,
+                "notional": 0.0004040260499588756,
+                "notional_without_fee": 0.00040403495996258615,
+                "mean_gap_notional": -0.0013593767618646502,
+                "sampling_gap_notional": 0.0017634117218272296,
+                "fee_drag": 4.0403977397540845e-07,
+                "budget_adjustment": -0.0030104339533144897,
+                "clamped": -0.004601323470209473
+              },
+              "improvement_pct": {
+                "risk": 0.8998424618748269,
+                "sampling_risk": 49.26501915894286,
+                "notional": 1.7337036553964356,
+                "fee_drag": 1.7336127670672654
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 9
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.13032361395171624,
+              "mean_path_risk": 0.12792601101641973,
+              "sampling_risk": 0.0023976029352965637,
+              "notional": 0.02072776076002267,
+              "notional_without_fee": 0.020729988506968607,
+              "mean_gap_notional": 0.017935311608344388,
+              "sampling_gap_notional": 0.002794676898624221,
+              "fee_drag": 2.0729854206751676e-05,
+              "budget_adjustment": 0.23877047526732986,
+              "clamped": 0.3723718538980971
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.12963981113849227,
+              "mean_path_risk": 0.1284497877221254,
+              "sampling_risk": 0.0011900234163667767,
+              "notional": 0.02035008094773439,
+              "notional_without_fee": 0.02035228606524021,
+              "mean_gap_notional": 0.01900592690988434,
+              "sampling_gap_notional": 0.001346359155355876,
+              "fee_drag": 2.0352142776264076e-05,
+              "budget_adjustment": 0.2424593055068033,
+              "clamped": 0.37706223143032536
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -2.220446049250313e-16,
+                "risk": 0.0006838028132239715,
+                "mean_path_risk": -0.0005237767057056641,
+                "sampling_risk": 0.001207579518929787,
+                "notional": 0.0003776798122882806,
+                "notional_without_fee": 0.0003777024417283975,
+                "mean_gap_notional": -0.0010706153015399532,
+                "sampling_gap_notional": 0.0014483177432683448,
+                "fee_drag": 3.777114304876004e-07,
+                "budget_adjustment": -0.003688830239473445,
+                "clamped": -0.004690377532228229
+              },
+              "improvement_pct": {
+                "risk": 0.5246960182345116,
+                "sampling_risk": 50.366117806759334,
+                "notional": 1.822096543186209,
+                "fee_drag": 1.8220650599876407
+              },
+              "risk_waves_lower": 9,
+              "notional_waves_lower": 10
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.12852046143918205,
+              "mean_path_risk": 0.1269336174853189,
+              "sampling_risk": 0.0015868439538631273,
+              "notional": 0.018858275472066713,
+              "notional_without_fee": 0.01886005904321795,
+              "mean_gap_notional": 0.01615209932273037,
+              "sampling_gap_notional": 0.0027079597204875774,
+              "fee_drag": 1.8860214894680374e-05,
+              "budget_adjustment": 0.2235094394559803,
+              "clamped": 0.3835582279433905
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.1281935162280315,
+              "mean_path_risk": 0.12737608045137627,
+              "sampling_risk": 0.0008174357766552643,
+              "notional": 0.018338153009705295,
+              "notional_without_fee": 0.018339921760718064,
+              "mean_gap_notional": 0.017001766282566586,
+              "sampling_gap_notional": 0.0013381554781514698,
+              "fee_drag": 1.8340086533409924e-05,
+              "budget_adjustment": 0.2267224124829713,
+              "clamped": 0.38731274465522425
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -2.220446049250313e-16,
+                "risk": 0.0003269452111505644,
+                "mean_path_risk": -0.00044246296605737756,
+                "sampling_risk": 0.0007694081772078629,
+                "notional": 0.0005201224623614178,
+                "notional_without_fee": 0.000520137282499885,
+                "mean_gap_notional": -0.0008496669598362164,
+                "sampling_gap_notional": 0.0013698042423361076,
+                "fee_drag": 5.201283612704502e-07,
+                "budget_adjustment": -0.003212973026990973,
+                "clamped": -0.003754516711833744
+              },
+              "improvement_pct": {
+                "risk": 0.25439156340508484,
+                "sampling_risk": 48.48669431765865,
+                "notional": 2.7580595221012363,
+                "fee_drag": 2.757807183931691
+              },
+              "risk_waves_lower": 10,
+              "notional_waves_lower": 11
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.6,
+              "risk": 0.16713456245055877,
+              "mean_path_risk": 0.16431381537108786,
+              "sampling_risk": 0.0028207470794708906,
+              "notional": 0.02293886716234188,
+              "notional_without_fee": 0.02294096008704825,
+              "mean_gap_notional": 0.01934008586882629,
+              "sampling_gap_notional": 0.0036008742182219527,
+              "fee_drag": 2.2940730688231208e-05,
+              "budget_adjustment": 0.18758677698138682,
+              "clamped": 0.31903935185185195
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.16542408228351696,
+              "mean_path_risk": 0.1633131965497308,
+              "sampling_risk": 0.002110885733786139,
+              "notional": 0.022621718787726095,
+              "notional_without_fee": 0.02262387224608182,
+              "mean_gap_notional": 0.020727840927755776,
+              "sampling_gap_notional": 0.0018960313183260327,
+              "fee_drag": 2.2623601702575023e-05,
+              "budget_adjustment": 0.18918384060940147,
+              "clamped": 0.3215856481481482
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0017104801670418113,
+                "mean_path_risk": 0.0010006188213570466,
+                "sampling_risk": 0.0007098613456847517,
+                "notional": 0.00031714837461578604,
+                "notional_without_fee": 0.00031708784096642906,
+                "mean_gap_notional": -0.0013877550589294872,
+                "sampling_gap_notional": 0.00170484289989592,
+                "fee_drag": 3.171289856561849e-07,
+                "budget_adjustment": -0.00159706362801465,
+                "clamped": -0.0025462962962962687
+              },
+              "improvement_pct": {
+                "risk": 1.02341499086869,
+                "sampling_risk": 25.165721196737206,
+                "notional": 1.3825808065031213,
+                "fee_drag": 1.3823839788105563
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 9
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.15985120364808347,
+              "mean_path_risk": 0.1573375876308214,
+              "sampling_risk": 0.0025136160172618298,
+              "notional": 0.021708708670168508,
+              "notional_without_fee": 0.021710625009734877,
+              "mean_gap_notional": 0.018559469741093845,
+              "sampling_gap_notional": 0.003151155268641022,
+              "fee_drag": 2.1710619510610695e-05,
+              "budget_adjustment": 0.19901591068494892,
+              "clamped": 0.3322790075231481
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.15874857072570445,
+              "mean_path_risk": 0.15746762612291618,
+              "sampling_risk": 0.0012809446027881235,
+              "notional": 0.021284120305266795,
+              "notional_without_fee": 0.021286022129654948,
+              "mean_gap_notional": 0.019774863713387384,
+              "sampling_gap_notional": 0.0015111584162675782,
+              "fee_drag": 2.12860127720102e-05,
+              "budget_adjustment": 0.2018883284231183,
+              "clamped": 0.3359935619212962
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0011026329223790265,
+                "mean_path_risk": -0.00013003849209478058,
+                "sampling_risk": 0.0012326714144737063,
+                "notional": 0.00042458836490171306,
+                "notional_without_fee": 0.0004246028800799287,
+                "mean_gap_notional": -0.0012153939722935395,
+                "sampling_gap_notional": 0.0016399968523734436,
+                "fee_drag": 4.246067386004945e-07,
+                "budget_adjustment": -0.002872417738169375,
+                "clamped": -0.0037145543981481066
+              },
+              "improvement_pct": {
+                "risk": 0.6897870627277235,
+                "sampling_risk": 49.0397660584809,
+                "notional": 1.9558434882180273,
+                "fee_drag": 1.9557559764380523
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 11,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.2947936447517721,
+                  1.091168573942613
+                ],
+                "notional": [
+                  0.7060553594523133,
+                  3.1799449477591035
+                ]
+              }
+            }
+          }
+        },
+        "mlp": {
+          "2025_Mar_Jun": {
+            "14": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.18719608127579687,
+              "mean_path_risk": 0.18440174803111029,
+              "sampling_risk": 0.0027943332446866975,
+              "notional": 0.02392519671966435,
+              "notional_without_fee": 0.023926615508829286,
+              "mean_gap_notional": 0.019470347167136845,
+              "sampling_gap_notional": 0.004456268341692425,
+              "fee_drag": 2.3926719529527727e-05,
+              "budget_adjustment": 0.14315293138949378,
+              "clamped": 0.24677918184578018
+            },
+            "84": {
+              "mean_exposure": 0.6,
+              "risk": 0.18601568816712113,
+              "mean_path_risk": 0.18445301486529914,
+              "sampling_risk": 0.0015626733018220243,
+              "notional": 0.0230872299127939,
+              "notional_without_fee": 0.023088597609700678,
+              "mean_gap_notional": 0.020933549875439102,
+              "sampling_gap_notional": 0.002155047734261576,
+              "fee_drag": 2.3088701211559483e-05,
+              "budget_adjustment": 0.14436055345870616,
+              "clamped": 0.24745275500910752
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.0011803931086757369,
+                "mean_path_risk": -5.126683418885114e-05,
+                "sampling_risk": 0.0012316599428646732,
+                "notional": 0.0008379668068704514,
+                "notional_without_fee": 0.0008380178991286083,
+                "mean_gap_notional": -0.0014632027083022574,
+                "sampling_gap_notional": 0.0023012206074308496,
+                "fee_drag": 8.380183179682439e-07,
+                "budget_adjustment": -0.0012076220692123774,
+                "clamped": -0.0006735731633273345
+              },
+              "improvement_pct": {
+                "risk": 0.6305650741356376,
+                "sampling_risk": 44.077060071722684,
+                "notional": 3.5024447936167578,
+                "fee_drag": 3.5024371683466837
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 11
+            }
+          },
+          "2025_Jul_Dec": {
+            "14": {
+              "mean_exposure": 0.6000000000000004,
+              "risk": 0.18859662481126008,
+              "mean_path_risk": 0.18595885369982498,
+              "sampling_risk": 0.002637771111435263,
+              "notional": 0.02410927353100481,
+              "notional_without_fee": 0.02411132229546482,
+              "mean_gap_notional": 0.02010785514976523,
+              "sampling_gap_notional": 0.004003467145699597,
+              "fee_drag": 2.4111307073275312e-05,
+              "budget_adjustment": 0.18133726841557063,
+              "clamped": 0.3180763134057971
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.18732174027165935,
+              "mean_path_risk": 0.18584278012937355,
+              "sampling_risk": 0.001478960142285777,
+              "notional": 0.023377822108412154,
+              "notional_without_fee": 0.023379842569368925,
+              "mean_gap_notional": 0.021389615506019304,
+              "sampling_gap_notional": 0.0019902270633496066,
+              "fee_drag": 2.337982458129627e-05,
+              "budget_adjustment": 0.18398255225721027,
+              "clamped": 0.3213975694444444
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0012748845396007291,
+                "mean_path_risk": 0.00011607357045143041,
+                "sampling_risk": 0.001158810969149486,
+                "notional": 0.0007314514225926563,
+                "notional_without_fee": 0.0007314797260958954,
+                "mean_gap_notional": -0.0012817603562540747,
+                "sampling_gap_notional": 0.00201324008234999,
+                "fee_drag": 7.31482491979042e-07,
+                "budget_adjustment": -0.002645283841639645,
+                "clamped": -0.0033212560386473022
+              },
+              "improvement_pct": {
+                "risk": 0.6759848119639374,
+                "sampling_risk": 43.931445155563715,
+                "notional": 3.0339007172986827,
+                "fee_drag": 3.0337736969465605
+              },
+              "risk_waves_lower": 8,
+              "notional_waves_lower": 10
+            }
+          },
+          "2026_Jan_Jun": {
+            "14": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.1312461663402449,
+              "mean_path_risk": 0.12904371253025015,
+              "sampling_risk": 0.0022024538099947246,
+              "notional": 0.02114854730882732,
+              "notional_without_fee": 0.021150796562539247,
+              "mean_gap_notional": 0.017794398405604393,
+              "sampling_gap_notional": 0.0033563981569348657,
+              "fee_drag": 2.1150648839744783e-05,
+              "budget_adjustment": 0.2384413864583241,
+              "clamped": 0.3752845559648045
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000003,
+              "risk": 0.13062808974691353,
+              "mean_path_risk": 0.1294191058030608,
+              "sampling_risk": 0.001208983943852754,
+              "notional": 0.020527956139577468,
+              "notional_without_fee": 0.020530191338187412,
+              "mean_gap_notional": 0.018847206737472044,
+              "sampling_gap_notional": 0.001682984600715363,
+              "fee_drag": 2.0530036415141195e-05,
+              "budget_adjustment": 0.24192523375437652,
+              "clamped": 0.3796775885001025
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.0006180765933313792,
+                "mean_path_risk": -0.00037539327281063684,
+                "sampling_risk": 0.0009934698661419705,
+                "notional": 0.0006205911692498539,
+                "notional_without_fee": 0.0006206052243518355,
+                "mean_gap_notional": -0.0010528083318676502,
+                "sampling_gap_notional": 0.0016734135562195026,
+                "fee_drag": 6.206124246035878e-07,
+                "budget_adjustment": -0.003483847296052417,
+                "clamped": -0.004393032535298047
+              },
+              "improvement_pct": {
+                "risk": 0.470929254976535,
+                "sampling_risk": 45.10740981870354,
+                "notional": 2.934438759256157,
+                "fee_drag": 2.9342476881247137
+              },
+              "risk_waves_lower": 8,
+              "notional_waves_lower": 9
+            }
+          },
+          "2026_Jul_Oct": {
+            "14": {
+              "mean_exposure": 0.6000000000000001,
+              "risk": 0.128351604781318,
+              "mean_path_risk": 0.1267947396670819,
+              "sampling_risk": 0.0015568651142361058,
+              "notional": 0.019528064658288633,
+              "notional_without_fee": 0.019529849987216203,
+              "mean_gap_notional": 0.016351105638976567,
+              "sampling_gap_notional": 0.003178744348239632,
+              "fee_drag": 1.9530027260717464e-05,
+              "budget_adjustment": 0.22015630250808307,
+              "clamped": 0.3806129554351099
+            },
+            "84": {
+              "mean_exposure": 0.6000000000000002,
+              "risk": 0.1279359221038713,
+              "mean_path_risk": 0.12703906330549622,
+              "sampling_risk": 0.0008968587983750766,
+              "notional": 0.018661595462053458,
+              "notional_without_fee": 0.018663340349546663,
+              "mean_gap_notional": 0.017057883734357154,
+              "sampling_gap_notional": 0.001605456615189511,
+              "fee_drag": 1.866352171472322e-05,
+              "budget_adjustment": 0.22373085850318036,
+              "clamped": 0.38468270099367663
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": -1.1102230246251565e-16,
+                "risk": 0.00041568267744668264,
+                "mean_path_risk": -0.00024432363841431215,
+                "sampling_risk": 0.0006600063158610292,
+                "notional": 0.0008664691962351756,
+                "notional_without_fee": 0.0008665096376695401,
+                "mean_gap_notional": -0.000706778095380587,
+                "sampling_gap_notional": 0.0015732877330501209,
+                "fee_drag": 8.665055459942458e-07,
+                "budget_adjustment": -0.0035745559950972894,
+                "clamped": -0.004069745558566706
+              },
+              "improvement_pct": {
+                "risk": 0.32386246993554274,
+                "sampling_risk": 42.39328827050435,
+                "notional": 4.437045920305294,
+                "fee_drag": 4.436786157165934
+              },
+              "risk_waves_lower": 10,
+              "notional_waves_lower": 11
+            }
+          },
+          "2026_Nov": {
+            "14": {
+              "mean_exposure": 0.6,
+              "risk": 0.16805037998948233,
+              "mean_path_risk": 0.1652509562411807,
+              "sampling_risk": 0.0027994237483016126,
+              "notional": 0.023699116038765383,
+              "notional_without_fee": 0.023701347782175204,
+              "mean_gap_notional": 0.019494795873448212,
+              "sampling_gap_notional": 0.0042065519087269776,
+              "fee_drag": 2.3700999883319916e-05,
+              "budget_adjustment": 0.1845552063040202,
+              "clamped": 0.317380401234568
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999999,
+              "risk": 0.16613588422740214,
+              "mean_path_risk": 0.16417213316669105,
+              "sampling_risk": 0.001963751060711052,
+              "notional": 0.022936788901288904,
+              "notional_without_fee": 0.022938966399606544,
+              "mean_gap_notional": 0.020647400407373777,
+              "sampling_gap_notional": 0.002291565992232763,
+              "fee_drag": 2.29386467086355e-05,
+              "budget_adjustment": 0.18703154473600786,
+              "clamped": 0.3210262345679012
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 1.1102230246251565e-16,
+                "risk": 0.0019144957620801928,
+                "mean_path_risk": 0.0010788230744896432,
+                "sampling_risk": 0.0008356726875905604,
+                "notional": 0.0007623271374764783,
+                "notional_without_fee": 0.0007623813825686603,
+                "mean_gap_notional": -0.001152604533925565,
+                "sampling_gap_notional": 0.0019149859164942144,
+                "fee_drag": 7.623531746844173e-07,
+                "budget_adjustment": -0.0024763384319876625,
+                "clamped": -0.0036458333333331816
+              },
+              "improvement_pct": {
+                "risk": 1.1392391747046418,
+                "sampling_risk": 29.851596711557374,
+                "notional": 3.2166901762475697,
+                "fee_drag": 3.216544358624041
+              },
+              "risk_waves_lower": 12,
+              "notional_waves_lower": 7
+            }
+          },
+          "pooled": {
+            "14": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.1595687746504532,
+              "mean_path_risk": 0.15722443121066407,
+              "sampling_risk": 0.002344343439789061,
+              "notional": 0.02233717629145959,
+              "notional_without_fee": 0.02233911961586745,
+              "mean_gap_notional": 0.01858131825493666,
+              "sampling_gap_notional": 0.0037578013609307743,
+              "fee_drag": 2.2339111052572944e-05,
+              "budget_adjustment": 0.1978195115071166,
+              "clamped": 0.3326506438078703
+            },
+            "84": {
+              "mean_exposure": 0.5999999999999985,
+              "risk": 0.15863280211900585,
+              "mean_path_risk": 0.15730338482703435,
+              "sampling_risk": 0.0013294172919713816,
+              "notional": 0.02158937701163039,
+              "notional_without_fee": 0.02159128816928393,
+              "mean_gap_notional": 0.019716356982719854,
+              "sampling_gap_notional": 0.0018749311865640834,
+              "fee_drag": 2.159127880324898e-05,
+              "budget_adjustment": 0.2005985724762536,
+              "clamped": 0.3359293619791667
+            },
+            "date_spread": {
+              "differences_14_minus_84": {
+                "mean_exposure": 0.0,
+                "risk": 0.0009359725314473377,
+                "mean_path_risk": -7.895361637028087e-05,
+                "sampling_risk": 0.0010149261478176795,
+                "notional": 0.0007477992798291984,
+                "notional_without_fee": 0.0007478314465835176,
+                "mean_gap_notional": -0.0011350387277831928,
+                "sampling_gap_notional": 0.0018828701743666908,
+                "fee_drag": 7.478322493239624e-07,
+                "budget_adjustment": -0.0027790609691369927,
+                "clamped": -0.0032787181712963798
+              },
+              "improvement_pct": {
+                "risk": 0.5865637142966426,
+                "sampling_risk": 43.29255392328525,
+                "notional": 3.347778922777775,
+                "fee_drag": 3.3476365624577062
+              },
+              "risk_waves_lower": 11,
+              "notional_waves_lower": 10,
+              "month_wave_interval_95_pct": {
+                "risk": [
+                  0.22395875421438619,
+                  0.9886101087817359
+                ],
+                "notional": [
+                  1.5756694304297683,
+                  5.123795208163821
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "fixed_location_diagnostic": {
+    "ridge": {
+      "14": {
+        "2025_Mar_Jun": {
+          "raw_dispersion": 0.09563809154329968,
+          "centered_dispersion": 0.08506310059883665,
+          "centered_mse": 1.2501941721270704
+        },
+        "2025_Jul_Dec": {
+          "raw_dispersion": 0.11824698115478885,
+          "centered_dispersion": 0.10780169095013299,
+          "centered_mse": 1.4703503749545002
+        },
+        "2026_Jan_Jun": {
+          "raw_dispersion": 0.12090260174799475,
+          "centered_dispersion": 0.11750775432032248,
+          "centered_mse": 1.5226066283322393
+        },
+        "2026_Jul_Oct": {
+          "raw_dispersion": 0.11971454363317319,
+          "centered_dispersion": 0.11587556373274781,
+          "centered_mse": 1.4555738940084078
+        },
+        "2026_Nov": {
+          "raw_dispersion": 0.1137682099749104,
+          "centered_dispersion": 0.09882557419279352,
+          "centered_mse": 1.433842042731801
+        },
+        "pooled": {
+          "raw_dispersion": 0.11476030903637245,
+          "centered_dispersion": 0.10734308516370734,
+          "centered_mse": 1.438610637444147
+        }
+      },
+      "84": {
+        "2025_Mar_Jun": {
+          "raw_dispersion": 0.02974911340150478,
+          "centered_dispersion": 0.030292701708040697,
+          "centered_mse": 1.1973048836483389
+        },
+        "2025_Jul_Dec": {
+          "raw_dispersion": 0.041457182715401254,
+          "centered_dispersion": 0.04261254421661377,
+          "centered_mse": 1.408669963607481
+        },
+        "2026_Jan_Jun": {
+          "raw_dispersion": 0.04234983689141606,
+          "centered_dispersion": 0.04451343659127448,
+          "centered_mse": 1.4474880228731912
+        },
+        "2026_Jul_Oct": {
+          "raw_dispersion": 0.04278497845988675,
+          "centered_dispersion": 0.045079054774378555,
+          "centered_mse": 1.3884765199584619
+        },
+        "2026_Nov": {
+          "raw_dispersion": 0.04206770139516774,
+          "centered_dispersion": 0.0436688567149933,
+          "centered_mse": 1.381453282275327
+        },
+        "pooled": {
+          "raw_dispersion": 0.03976158956935128,
+          "centered_dispersion": 0.041325217509307725,
+          "centered_mse": 1.3742000182376126
+        }
+      }
+    },
+    "mlp": {
+      "14": {
+        "2025_Mar_Jun": {
+          "raw_dispersion": 0.1113093609704132,
+          "centered_dispersion": 0.09918301487329075,
+          "centered_mse": 1.2610827333738472
+        },
+        "2025_Jul_Dec": {
+          "raw_dispersion": 0.12258988946396701,
+          "centered_dispersion": 0.11374126021113341,
+          "centered_mse": 1.4763127462528973
+        },
+        "2026_Jan_Jun": {
+          "raw_dispersion": 0.12407699571220251,
+          "centered_dispersion": 0.12450978783142191,
+          "centered_mse": 1.5388216083360493
+        },
+        "2026_Jul_Oct": {
+          "raw_dispersion": 0.12246987387343312,
+          "centered_dispersion": 0.12226872471000771,
+          "centered_mse": 1.4767070103146056
+        },
+        "2026_Nov": {
+          "raw_dispersion": 0.12608421812772394,
+          "centered_dispersion": 0.11434196747103463,
+          "centered_mse": 1.4537694415428632
+        },
+        "pooled": {
+          "raw_dispersion": 0.12100084211552027,
+          "centered_dispersion": 0.11567859914740523,
+          "centered_mse": 1.4519818678217964
+        }
+      },
+      "84": {
+        "2025_Mar_Jun": {
+          "raw_dispersion": 0.03974893480475587,
+          "centered_dispersion": 0.04056241091588922,
+          "centered_mse": 1.201890578529917
+        },
+        "2025_Jul_Dec": {
+          "raw_dispersion": 0.04675170685689867,
+          "centered_dispersion": 0.04862933618404669,
+          "centered_mse": 1.412748928194898
+        },
+        "2026_Jan_Jun": {
+          "raw_dispersion": 0.048359817192998915,
+          "centered_dispersion": 0.05223462757303717,
+          "centered_mse": 1.4643107609668455
+        },
+        "2026_Jul_Oct": {
+          "raw_dispersion": 0.04827174704041923,
+          "centered_dispersion": 0.05210302813846357,
+          "centered_mse": 1.4090972711998906
+        },
+        "2026_Nov": {
+          "raw_dispersion": 0.04888769112910311,
+          "centered_dispersion": 0.05131110462893493,
+          "centered_mse": 1.3939324683271639
+        },
+        "pooled": {
+          "raw_dispersion": 0.04626385412441725,
+          "centered_dispersion": 0.048904508094096674,
+          "centered_mse": 1.3855525617357993
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "sources": {
+    "DBMF": "https://www.imgp.com/us/fund/US53700T8273/",
+    "CTA": "https://www.simplify.us/etfs/cta-simplify-managed-futures-strategy-etf",
+    "CTA NAV": "https://www.simplify.us/api/etfs/976/historical-growth",
+    "CTA distributions": "https://www.simplify.us/api/etfs/976/distributions"
+  },
+  "column_order": [
+    "DBMF NAV total return",
+    "Simplify CTA NAV total return",
+    "SG CTA Index",
+    "Bloomberg US Aggregate Bond Index"
+  ],
+  "coverage": {
+    "first_level": "2022-03-07",
+    "last_level": "2026-11-20",
+    "aligned_levels": 1182,
+    "cta_duplicate_rows_same_nav": 5,
+    "cta_only_dates": [
+      "2026-04-02",
+      "2026-11-10"
+    ],
+    "dbmf_only_dates": [],
+    "multisession_interval_end_dates": [
+      "2026-04-06",
+      "2026-11-11"
+    ],
+    "cta_reinvested_distributions": 42
+  },
+  "disclosure_crosschecks": {
+    "DBMF 2026 H1": {
+      "reconstructed": 0.10111279870136891,
+      "reported": 0.1011,
+      "difference_bps": 0.127987013689157
+    },
+    "SG CTA 2026 H1": {
+      "reconstructed": 0.0940127494630365,
+      "reported": 0.094,
+      "difference_bps": 0.12749463036504372
+    },
+    "Simplify CTA fiscal 2026": {
+      "reconstructed": 0.015649438956046646,
+      "reported": 0.0162,
+      "difference_bps": -5.505610439533529
+    },
+    "Simplify CTA 2026 Q3": {
+      "reconstructed": 0.1295295934020284,
+      "reported": 0.129,
+      "difference_bps": 5.295934020284054
+    },
+    "SG CTA fiscal 2026": {
+      "reconstructed": 0.1822388753556352,
+      "reported": 0.1823,
+      "difference_bps": -0.6112464436477949
+    }
+  },
+  "train": {
+    "n": 457,
+    "first": "2022-03-08",
+    "last": "2023-12-29"
+  },
+  "test": {
+    "n": 724,
+    "first": "2024-01-02",
+    "last": "2026-11-20"
+  },
+  "covariance_part_order": [
+    "common-common",
+    "common-residual",
+    "residual-common",
+    "residual-residual"
+  ],
+  "test_frozen_sg": {
+    "betas": [
+      [
+        1.1001304111725878,
+        1.0598564476296524
+      ]
+    ],
+    "raw_correlation": 0.41644406303842585,
+    "residual_correlation": 0.0909571343420295,
+    "covariance_bps_squared": [
+      3906.810534344905,
+      81.81846213817724,
+      -1008.9630276532029,
+      500.7263820094387
+    ],
+    "covariance_fractions": [
+      1.122520147305448,
+      0.023508401895678863,
+      -0.2898992199571653,
+      0.1438706707560386
+    ],
+    "residual_variance_fractions": [
+      0.5968901724026469,
+      0.7269255270182056
+    ]
+  },
+  "test_refit_sg": {
+    "betas": [
+      [
+        0.8160135079565015,
+        1.0820525136712398
+      ]
+    ],
+    "raw_correlation": 0.41644406303842585,
+    "residual_correlation": 0.09955375251690388,
+    "covariance_bps_squared": [
+      2958.535739311158,
+      7.198022721895466e-13,
+      5.3985170414216e-13,
+      521.8566115281598
+    ],
+    "covariance_fractions": [
+      0.850058108706534,
+      2.0681641597561892e-16,
+      1.551123119817142e-16,
+      0.14994189129346605
+    ],
+    "residual_variance_fractions": [
+      0.5412810370281872,
+      0.7268105743052617
+    ]
+  },
+  "both_raw_realized_equal_vol_variance_reduction": 0.2917779684807871,
+  "train_vol_scaled_raw_mix_reduction": 0.30095319709030843,
+  "train_vol_scaled_residual_mix_reduction": 0.4579483350854331,
+  "frozen_hedge_mix_variance_reduction": 0.47194554798905375,
+  "test_circular_block_95_correlation_ranges": {
+    "5": {
+      "raw": [
+        0.3423765239577674,
+        0.4862527357282349
+      ],
+      "residual": [
+        -0.03671041931450485,
+        0.23429259016396053
+      ],
+      "raw_minus_residual_paired": [
+        0.18568737464176432,
+        0.4444880924017694
+      ]
+    },
+    "20": {
+      "raw": [
+        0.3362845140712256,
+        0.49251270390540225
+      ],
+      "residual": [
+        -0.044654856042353044,
+        0.24922105128746574
+      ],
+      "raw_minus_residual_paired": [
+        0.16786475757445493,
+        0.4531216385846921
+      ]
+    }
+  },
+  "strict_single_session_n": 722,
+  "strict_single_session": {
+    "betas": [
+      [
+        1.1001304111725878,
+        1.0598564476296524
+      ]
+    ],
+    "raw_correlation": 0.4147922027426117,
+    "residual_correlation": 0.09718500905656155,
+    "covariance_bps_squared": [
+      3871.387666291554,
+      22.07282079849314,
+      -1014.4443095830045,
+      530.3317720774212
+    ],
+    "covariance_fractions": [
+      1.135521432115312,
+      0.006474205955183719,
+      -0.297547896132645,
+      0.15555225806214898
+    ],
+    "residual_variance_fractions": [
+      0.602908651700168,
+      0.7310780296678654
+    ]
+  },
+  "weekly_n": 151,
+  "weekly_frozen": {
+    "betas": [
+      [
+        1.104713396343484,
+        0.8944758792599233
+      ]
+    ],
+    "raw_correlation": 0.35731443420838105,
+    "residual_correlation": 0.029310196588486843,
+    "covariance_bps_squared": [
+      14368.967249932637,
+      1957.4081183763044,
+      -4389.467456555858,
+      731.6140389342459
+    ],
+    "covariance_fractions": [
+      1.1342260214620419,
+      0.15450958888460584,
+      -0.3464861547102349,
+      0.05775054436358711
+    ],
+    "residual_variance_fractions": [
+      0.6405303939027966,
+      0.773813105085543
+    ]
+  },
+  "test_frozen_sg_and_bonds": {
+    "betas": [
+      [
+        0.831228429480183,
+        1.0061652498413227
+      ],
+      [
+        -0.5415167126050563,
+        -0.10812371384983799
+      ]
+    ],
+    "raw_correlation": 0.41644406303842585,
+    "residual_correlation": 0.02073627140638094,
+    "covariance_bps_squared": [
+      3090.5075021746043,
+      568.0390640427792,
+      -287.6323626104519,
+      109.47814723238687
+    ],
+    "covariance_fractions": [
+      0.8879767539511197,
+      0.16321121493839427,
+      -0.08264366014397416,
+      0.03145569125446031
+    ],
+    "residual_variance_fractions": [
+      0.556906757744267,
+      0.7165854606136389
+    ]
+  },
+  "test_by_year": {
+    "2024": {
+      "n": 252,
+      "betas": [
+        [
+          1.1001304111725878,
+          1.0598564476296524
+        ]
+      ],
+      "raw_correlation": 0.2953988607501951,
+      "residual_correlation": 0.11516486420832457,
+      "covariance_bps_squared": [
+        3471.882946321412,
+        -1508.3964916289221,
+        -851.9827298130584,
+        435.96746250378476
+      ],
+      "covariance_fractions": [
+        2.243584872292447,
+        -0.9747493225897351,
+        -0.5505645189127996,
+        0.28172896921008844
+      ],
+      "residual_variance_fractions": [
+        0.5594322737965777,
+        0.9334544439934731
+      ]
+    },
+    "2025": {
+      "n": 250,
+      "betas": [
+        [
+          1.1001304111725878,
+          1.0598564476296524
+        ]
+      ],
+      "raw_correlation": 0.3072402852836765,
+      "residual_correlation": 0.1561683921295286,
+      "covariance_bps_squared": [
+        4220.940040812259,
+        -1254.8120677293302,
+        -1997.2472983456266,
+        764.9790013103773
+      ],
+      "covariance_fractions": [
+        2.434418482142604,
+        -0.7237102777484653,
+        -1.1519082691272555,
+        0.4412000647331169
+      ],
+      "residual_variance_fractions": [
+        0.9382212728042799,
+        0.8030376377165944
+      ]
+    },
+    "2026": {
+      "n": 222,
+      "betas": [
+        [
+          1.1001304111725878,
+          1.0598564476296524
+        ]
+      ],
+      "raw_correlation": 0.534859808077402,
+      "residual_correlation": 0.03751102484489546,
+      "covariance_bps_squared": [
+        4067.2483881164817,
+        3418.0976754478475,
+        -72.12263083458917,
+        278.10015997439103
+      ],
+      "covariance_fractions": [
+        0.528809942670285,
+        0.444409552432588,
+        -0.009377141653876528,
+        0.03615764655100359
+      ],
+      "residual_variance_fractions": [
+        0.40889222276579684,
+        0.6500601277049121
+      ]
+    }
+  },
+  "exploratory_march_2026_strategy_change": {
+    "through February 2026": {
+      "n": 541,
+      "betas": [
+        [
+          1.1001304111725878,
+          1.0598564476296524
+        ]
+      ],
+      "raw_correlation": 0.3358353788908023,
+      "residual_correlation": 0.12215795181467676,
+      "covariance_bps_squared": [
+        4069.3648797277256,
+        -1298.5131445785914,
+        -1308.25404843442,
+        537.5623448064313
+      ],
+      "covariance_fractions": [
+        2.03451964622697,
+        -0.6492046256874041,
+        -0.6540746879335837,
+        0.2687596673940179
+      ],
+      "residual_variance_fractions": [
+        0.666392018484105,
+        0.819233699734788
+      ],
+      "segment_refit_betas": [
+        0.7464511253970003,
+        0.7216617736967615
+      ]
+    },
+    "from April 2026": {
+      "n": 161,
+      "betas": [
+        [
+          1.1001304111725878,
+          1.0598564476296524
+        ]
+      ],
+      "raw_correlation": 0.6044757317197377,
+      "residual_correlation": 0.06816560674036057,
+      "covariance_bps_squared": [
+        3445.707371495032,
+        4271.696007581669,
+        -267.91956168120146,
+        455.1755456511525
+      ],
+      "covariance_fractions": [
+        0.4359083944342126,
+        0.5404022882442401,
+        -0.033893878202227626,
+        0.05758319552377479
+      ],
+      "residual_variance_fractions": [
+        0.39262409875256754,
+        0.6641125713115386
+      ],
+      "segment_refit_betas": [
+        1.0145902228235015,
+        2.3737766584410886
+      ]
+    }
+  }
+}

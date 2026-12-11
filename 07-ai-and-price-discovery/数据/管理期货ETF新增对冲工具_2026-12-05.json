@@ -1,0 +1,2333 @@
+{
+  "short_leg_order": [
+    "DBMF",
+    "KMLM"
+  ],
+  "n": 723,
+  "first": "2024-01-03",
+  "last": "2026-11-20",
+  "same_sample_marginal_regression": {
+    "full": {
+      "extra_r_squared": 0.030175555449752103,
+      "standalone_kmlm_hindsight_r_squared": 0.3216462922153358,
+      "unconstrained_full_sample_weights": [
+        0.33486017178401634,
+        0.7692379817517778
+      ]
+    },
+    "ovx_high": {
+      "extra_r_squared": 0.0045785488111771,
+      "standalone_kmlm_hindsight_r_squared": 0.5442351322140917,
+      "unconstrained_full_sample_weights": [
+        0.17822391366555407,
+        1.215049213937444
+      ]
+    },
+    "vix_at_least_20": {
+      "extra_r_squared": 0.01796557849530225,
+      "standalone_kmlm_hindsight_r_squared": 0.4018123369883233,
+      "unconstrained_full_sample_weights": [
+        0.2891563336468958,
+        0.9734685918375855
+      ]
+    },
+    "2024": {
+      "extra_r_squared": 0.0575214398606429,
+      "standalone_kmlm_hindsight_r_squared": 0.05199176429520547,
+      "unconstrained_full_sample_weights": [
+        0.30602471832905237,
+        0.15690825388805443
+      ]
+    },
+    "2025": {
+      "extra_r_squared": 0.06948917303793897,
+      "standalone_kmlm_hindsight_r_squared": 0.058287338734805405,
+      "unconstrained_full_sample_weights": [
+        0.3951120436642432,
+        0.25148488070680325
+      ]
+    },
+    "2026": {
+      "extra_r_squared": 4.7364591938428986e-06,
+      "standalone_kmlm_hindsight_r_squared": 0.6761812247472653,
+      "unconstrained_full_sample_weights": [
+        -0.0061349997504843,
+        1.546564497492924
+      ]
+    }
+  },
+  "cases_by_total_short_budget": {
+    "1.0": {
+      "KMLM_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.39361827115872683,
+          "expected_shortfall_10pct_bps": 170.77822052281002,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            5.512223208004778
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.5327796990632803
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.05516297061649073,
+            "trade_5_borrow_100": 0.045667737628163646,
+            "trade_15_borrow_100": 0.037312411625101786,
+            "trade_15_borrow_300": 0.026677271651509404
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5466884994721213,
+          "expected_shortfall_10pct_bps": 207.41118412187524,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            4.797588596525687
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.7594470627150927
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.12177575650779904,
+            "trade_5_borrow_100": -0.13357513369916646,
+            "trade_15_borrow_100": -0.1420950968862487,
+            "trade_15_borrow_300": -0.15717388808190141
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.46254245431862817,
+          "expected_shortfall_10pct_bps": 200.21424141156925,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            6.840534743421903
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.5032548341131471
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.13750843978653232,
+            "trade_5_borrow_100": -0.1480566666047311,
+            "trade_15_borrow_100": -0.15906567373049985,
+            "trade_15_borrow_300": -0.1691531202411289
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.01069031872338344,
+          "expected_shortfall_10pct_bps": 122.60984541516889,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            5.827432046693605
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.35530934188718705
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.22302428037625763,
+            "trade_5_borrow_100": 0.21526240807609853,
+            "trade_15_borrow_100": 0.20683819126729538,
+            "trade_15_borrow_300": 0.19973866347578034
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.03594886447202683,
+          "expected_shortfall_10pct_bps": 165.46550452472272,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            6.035926109155109
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.355504312129522
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.020208126256553702,
+            "trade_5_borrow_100": 0.012802277880085755,
+            "trade_15_borrow_100": 0.005049110180540693,
+            "trade_15_borrow_300": -0.0020094188728501305
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.5899184535760116,
+          "expected_shortfall_10pct_bps": 219.6164035312224,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            4.568125750589343
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.9330675656607529
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.0940438150661578,
+            "trade_5_borrow_100": -0.10784018593665086,
+            "trade_15_borrow_100": -0.11679647344432309,
+            "trade_15_borrow_300": -0.1354329276776369
+          }
+        }
+      },
+      "DBMF_and_KMLM_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.40952607891651216,
+          "expected_shortfall_10pct_bps": 171.90504775017303,
+          "annual_turnover_per_short_leg": [
+            4.974313788787159,
+            4.966963887359207
+          ],
+          "short_nominal_mean_per_leg": [
+            0.2906476277054619,
+            0.4080358896340046
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.012866979216650072,
+            "trade_5_borrow_100": -0.0005037411511499918,
+            "trade_15_borrow_100": -0.01328812162235341,
+            "trade_15_borrow_300": -0.027245181886750187
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5378844881138076,
+          "expected_shortfall_10pct_bps": 212.1806647293296,
+          "annual_turnover_per_short_leg": [
+            2.690066518814375,
+            4.50619452765657
+          ],
+          "short_nominal_mean_per_leg": [
+            0.12131995339702725,
+            0.6871534386910907
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.15250981284391008,
+            "trade_5_borrow_100": -0.16603169821428598,
+            "trade_15_borrow_100": -0.1769503338513135,
+            "trade_15_borrow_300": -0.1930754689550378
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.42828204758312993,
+          "expected_shortfall_10pct_bps": 207.26879760710472,
+          "annual_turnover_per_short_leg": [
+            5.59248815591914,
+            7.395274972019818
+          ],
+          "short_nominal_mean_per_leg": [
+            0.23551102001888052,
+            0.378723396243152
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.17061763329816196,
+            "trade_5_borrow_100": -0.18536329531070858,
+            "trade_15_borrow_100": -0.2025195308209943,
+            "trade_15_borrow_300": -0.21485461933580163
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.07517086711218812,
+          "expected_shortfall_10pct_bps": 120.74475595802592,
+          "annual_turnover_per_short_leg": [
+            5.618495748999243,
+            5.081000220957491
+          ],
+          "short_nominal_mean_per_leg": [
+            0.4156442091679451,
+            0.15251928228245695
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.15380388583518337,
+            "trade_5_borrow_100": 0.14146927815233193,
+            "trade_15_borrow_100": 0.1281729974202656,
+            "trade_15_borrow_300": 0.11680006278662913
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.09319764399242403,
+          "expected_shortfall_10pct_bps": 162.94866163662138,
+          "annual_turnover_per_short_leg": [
+            7.030730524997451,
+            5.197398299084491
+          ],
+          "short_nominal_mean_per_leg": [
+            0.31679055972140074,
+            0.2749659098292016
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.01098809292241794,
+            "trade_5_borrow_100": -0.02383748206702267,
+            "trade_15_borrow_100": -0.03778285248149452,
+            "trade_15_borrow_300": -0.04953626035623216
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.581565926152466,
+          "expected_shortfall_10pct_bps": 222.27226702447948,
+          "annual_turnover_per_short_leg": [
+            1.9339608806576605,
+            4.579254672206432
+          ],
+          "short_nominal_mean_per_leg": [
+            0.11988242522317376,
+            0.8467843734017483
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.11859577596355451,
+            "trade_5_borrow_100": -0.13371782631218057,
+            "trade_15_borrow_100": -0.1446192036221276,
+            "trade_15_borrow_300": -0.1639619270094327
+          }
+        }
+      },
+      "matched_total_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.40820585412060817,
+          "expected_shortfall_10pct_bps": 169.63856672311658,
+          "annual_turnover_per_short_leg": [
+            3.3232393014847053,
+            4.888451136227808
+          ],
+          "short_nominal_mean_per_leg": [
+            0.17549954124826556,
+            0.35728015781501476
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.035023632479129395,
+            "trade_5_borrow_100": 0.02417866587594842,
+            "trade_15_borrow_100": 0.013123872643178875,
+            "trade_15_borrow_300": 0.0024887326695864583
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5422495673558656,
+          "expected_shortfall_10pct_bps": 207.5807926019671,
+          "annual_turnover_per_short_leg": [
+            2.323395613375684,
+            4.799882339207756
+          ],
+          "short_nominal_mean_per_leg": [
+            0.09286775098943595,
+            0.6665793117256565
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.14383503882807028,
+            "trade_5_borrow_100": -0.15679726069746658,
+            "trade_15_borrow_100": -0.16764291324060657,
+            "trade_15_borrow_300": -0.18272170443625926
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.435844538769538,
+          "expected_shortfall_10pct_bps": 206.33104921156806,
+          "annual_turnover_per_short_leg": [
+            3.7469001455397453,
+            7.338518702634166
+          ],
+          "short_nominal_mean_per_leg": [
+            0.17276586405501734,
+            0.3304889700581296
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.17216053715980606,
+            "trade_5_borrow_100": -0.1848312060303809,
+            "trade_15_borrow_100": -0.2000850972609016,
+            "trade_15_borrow_300": -0.21017254377153066
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.08349072841275318,
+          "expected_shortfall_10pct_bps": 115.79217961527121,
+          "annual_turnover_per_short_leg": [
+            4.225580345940837,
+            4.410084927987087
+          ],
+          "short_nominal_mean_per_leg": [
+            0.24764530193709144,
+            0.10766403995009549
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.20151807027764368,
+            "trade_5_borrow_100": 0.19235208136386742,
+            "trade_15_borrow_100": 0.18111963132783,
+            "trade_15_borrow_300": 0.17402010353631495
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.0791497946713613,
+          "expected_shortfall_10pct_bps": 163.35423913294557,
+          "annual_turnover_per_short_leg": [
+            3.691995023290016,
+            5.220361944836519
+          ],
+          "short_nominal_mean_per_leg": [
+            0.15941603260538173,
+            0.19608827952414026
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.006628904162215368,
+            "trade_5_borrow_100": -0.015472967968169025,
+            "trade_15_borrow_100": -0.02610256652668545,
+            "trade_15_borrow_300": -0.03316109558007634
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.5821890461019364,
+          "expected_shortfall_10pct_bps": 219.33430453143936,
+          "annual_turnover_per_short_leg": [
+            1.8940788735804863,
+            5.05196303331868
+          ],
+          "short_nominal_mean_per_leg": [
+            0.11204139362585849,
+            0.8210261720348944
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.10510229185595811,
+            "trade_5_borrow_100": -0.12008762080460604,
+            "trade_15_borrow_100": -0.13142182446858813,
+            "trade_15_borrow_300": -0.15005827870190194
+          }
+        }
+      },
+      "KMLM_every_21": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.3844247391216158,
+          "expected_shortfall_10pct_bps": 173.48973709700445,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.6867260291707966
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.5240481630294445
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.053518292722439,
+            "trade_5_borrow_100": 0.045517758846611064,
+            "trade_15_borrow_100": 0.03998793002238323,
+            "trade_15_borrow_300": 0.029516691094955146
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5379501975348465,
+          "expected_shortfall_10pct_bps": 209.76108918598803,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.774637715015859
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.7562521764187621
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.12049932791475158,
+            "trade_5_borrow_100": -0.13125637702297901,
+            "trade_15_borrow_100": -0.13775338932855144,
+            "trade_15_borrow_300": -0.15277047523943404
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.4275815526395864,
+          "expected_shortfall_10pct_bps": 205.3446294008141,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            3.700734402317689
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.4650183190909767
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.13674269657086682,
+            "trade_5_borrow_100": -0.14535955596365213,
+            "trade_15_borrow_100": -0.1532287627483166,
+            "trade_15_borrow_300": -0.1625932747492227
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.017617534904847076,
+          "expected_shortfall_10pct_bps": 123.4541709789566,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.3620378183777104
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.37940186077080984
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.21942241246230648,
+            "trade_5_borrow_100": 0.2131330851836437,
+            "trade_15_borrow_100": 0.20817426260315647,
+            "trade_15_borrow_300": 0.20055443062631823
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.024742581694898513,
+          "expected_shortfall_10pct_bps": 167.7219803309114,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.4052909949723653
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.31801126362933224
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.01219505319063369,
+            "trade_5_borrow_100": 0.006963941695318576,
+            "trade_15_borrow_100": 0.0028414091099563583,
+            "trade_15_borrow_300": -0.003498281295311565
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.577235380210687,
+          "expected_shortfall_10pct_bps": 223.058255060757,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            3.36854793105694
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.9196132383310006
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.0863154022041129,
+            "trade_5_borrow_100": -0.09935827672887712,
+            "trade_15_borrow_100": -0.10711498641701693,
+            "trade_15_borrow_300": -0.12544402577840538
+          }
+        }
+      },
+      "DBMF_and_KMLM_every_21": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.39438518848761195,
+          "expected_shortfall_10pct_bps": 173.31218942253008,
+          "annual_turnover_per_short_leg": [
+            1.7985692542258982,
+            2.4922037383504088
+          ],
+          "short_nominal_mean_per_leg": [
+            0.2901077069606262,
+            0.4008418421282003
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.018236561558349074,
+            "trade_5_borrow_100": 0.007765742484566697,
+            "trade_15_borrow_100": 0.0006318666969333446,
+            "trade_15_borrow_300": -0.013175895662998073
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5229876400367207,
+          "expected_shortfall_10pct_bps": 214.35307930906177,
+          "annual_turnover_per_short_leg": [
+            1.0666732638556624,
+            2.8690911211732057
+          ],
+          "short_nominal_mean_per_leg": [
+            0.13860578946626093,
+            0.6725010589649472
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.1471714620446885,
+            "trade_5_borrow_100": -0.15907710217435822,
+            "trade_15_borrow_100": -0.16673524114994365,
+            "trade_15_borrow_300": -0.18288838243369776
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.3719475325936028,
+          "expected_shortfall_10pct_bps": 212.6621308679752,
+          "annual_turnover_per_short_leg": [
+            1.8927793434036717,
+            4.112962558378126
+          ],
+          "short_nominal_mean_per_leg": [
+            0.27900001076889536,
+            0.3275845570628212
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.178641676134203,
+            "trade_5_borrow_100": -0.18985328757526557,
+            "trade_15_borrow_100": -0.20002750185939416,
+            "trade_15_borrow_300": -0.21227651045739057
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.058074401128106246,
+          "expected_shortfall_10pct_bps": 120.921995153213,
+          "annual_turnover_per_short_leg": [
+            2.9689226358925795,
+            1.7974108965917768
+          ],
+          "short_nominal_mean_per_leg": [
+            0.40214767043073496,
+            0.17835854725401787
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.16948273657792445,
+            "trade_5_borrow_100": 0.15997938510170712,
+            "trade_15_borrow_100": 0.1526162668071132,
+            "trade_15_borrow_300": 0.14097268214927244
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.10160678393424183,
+          "expected_shortfall_10pct_bps": 162.4988675167296,
+          "annual_turnover_per_short_leg": [
+            1.2772207425316102,
+            2.250021506389548
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3070582077844719,
+            0.2518667717570605
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.021026457845194094,
+            "trade_5_borrow_100": -0.02921250316512529,
+            "trade_15_borrow_100": -0.0344569870044364,
+            "trade_15_borrow_300": -0.0455845938049877
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.5603366557235192,
+          "expected_shortfall_10pct_bps": 227.14324868200777,
+          "annual_turnover_per_short_leg": [
+            1.0710494265769557,
+            3.5456022231215694
+          ],
+          "short_nominal_mean_per_leg": [
+            0.14434349057792775,
+            0.8201529890029952
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.10745049283928111,
+            "trade_5_borrow_100": -0.12158211631327756,
+            "trade_15_borrow_100": -0.13058692972005903,
+            "trade_15_borrow_300": -0.1498453632612705
+          }
+        }
+      },
+      "matched_total_every_21": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.3889103826256428,
+          "expected_shortfall_10pct_bps": 172.06207032635027,
+          "annual_turnover_per_short_leg": [
+            1.3627471179298247,
+            2.4636675676584594
+          ],
+          "short_nominal_mean_per_leg": [
+            0.17162801525264088,
+            0.35242014777680336
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.03862101187206935,
+            "trade_5_borrow_100": 0.030050633668032657,
+            "trade_15_borrow_100": 0.02338111618738736,
+            "trade_15_borrow_300": 0.012909877259959252
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5252312203503465,
+          "expected_shortfall_10pct_bps": 209.88969841960213,
+          "annual_turnover_per_short_leg": [
+            0.9611030968070094,
+            2.879449253208147
+          ],
+          "short_nominal_mean_per_leg": [
+            0.1171024779929134,
+            0.6391496984258486
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.13843869688210667,
+            "trade_5_borrow_100": -0.14972870330783378,
+            "trade_15_borrow_100": -0.15729163024840548,
+            "trade_15_borrow_300": -0.17230871615928806
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.3666802591943106,
+          "expected_shortfall_10pct_bps": 216.3124864155031,
+          "annual_turnover_per_short_leg": [
+            1.8357673584986414,
+            4.207578148469589
+          ],
+          "short_nominal_mean_per_leg": [
+            0.1897501396146677,
+            0.27526817947630877
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.1681204303447295,
+            "trade_5_borrow_100": -0.17790859528984004,
+            "trade_15_borrow_100": -0.18812041317915507,
+            "trade_15_borrow_300": -0.1974849251800612
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.07245266316570831,
+          "expected_shortfall_10pct_bps": 116.87711658607336,
+          "annual_turnover_per_short_leg": [
+            1.8370349531197268,
+            1.743748095136381
+          ],
+          "short_nominal_mean_per_leg": [
+            0.24046320913865407,
+            0.13893865163215535
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.20388874754144828,
+            "trade_5_borrow_100": 0.19699004764784628,
+            "trade_15_borrow_100": 0.1908124798374807,
+            "trade_15_borrow_300": 0.18319264786064238
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.060889904111458226,
+          "expected_shortfall_10pct_bps": 165.43868192606047,
+          "annual_turnover_per_short_leg": [
+            1.224561633077001,
+            2.122863677780733
+          ],
+          "short_nominal_mean_per_leg": [
+            0.13309654936291898,
+            0.18491471426641248
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.00943599394004241,
+            "trade_5_borrow_100": -0.015138172593300166,
+            "trade_15_borrow_100": -0.020202839494547813,
+            "trade_15_borrow_300": -0.026542529899815717
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.5604623411454166,
+          "expected_shortfall_10pct_bps": 223.5710206313413,
+          "annual_turnover_per_short_leg": [
+            0.9855771486772191,
+            3.6563962954467497
+          ],
+          "short_nominal_mean_per_leg": [
+            0.13719212699607022,
+            0.7824211113349303
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.09291185436939091,
+            "trade_5_borrow_100": -0.10659144165068862,
+            "trade_15_borrow_100": -0.1156215768518955,
+            "trade_15_borrow_300": -0.1339506162132839
+          }
+        }
+      },
+      "KMLM_penalized_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.39294711625698875,
+          "expected_shortfall_10pct_bps": 171.33523244447434,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            1.8965622956461583
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.547896000213879
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.0544598419476756,
+            "trade_5_borrow_100": 0.04661892613240678,
+            "trade_15_borrow_100": 0.04187926104170359,
+            "trade_15_borrow_300": 0.030937094501869093
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5430718808983324,
+          "expected_shortfall_10pct_bps": 208.90782319360676,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.6358187576436896
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.7598259629585635
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.11591166562993847,
+            "trade_5_borrow_100": -0.12662203988101142,
+            "trade_15_borrow_100": -0.13298023322921163,
+            "trade_15_borrow_300": -0.14804278838315738
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.4465028331396259,
+          "expected_shortfall_10pct_bps": 202.87257561626404,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            3.3343888927164715
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.48136498200089883
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.14825519694779285,
+            "trade_5_borrow_100": -0.15682525546546547,
+            "trade_15_borrow_100": -0.16432811674052866,
+            "trade_15_borrow_300": -0.17396537250081057
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.02593129985646836,
+          "expected_shortfall_10pct_bps": 122.70902430660443,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            1.5752305787704417
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.42532547048840763
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.21666157314885298,
+            "trade_5_borrow_100": 0.21032138232109057,
+            "trade_15_borrow_100": 0.20614936698021055,
+            "trade_15_borrow_300": 0.19764100066556567
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.043636463935051606,
+          "expected_shortfall_10pct_bps": 164.14579487465872,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            1.1824747728999603
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.340005020175974
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.018089401001564986,
+            "trade_5_borrow_100": 0.013250471368843716,
+            "trade_15_borrow_100": 0.010350755005553887,
+            "trade_15_borrow_300": 0.0035726121034011637
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.5827974891757874,
+          "expected_shortfall_10pct_bps": 221.30796630739655,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            3.0620150448595016
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.9205894595407623
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.08679392105201017,
+            "trade_5_borrow_100": -0.09970270369469322,
+            "trade_15_borrow_100": -0.10715288049663563,
+            "trade_15_borrow_300": -0.1255202689800593
+          }
+        }
+      },
+      "DBMF_and_KMLM_penalized_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.4006496589838425,
+          "expected_shortfall_10pct_bps": 172.1477490753256,
+          "annual_turnover_per_short_leg": [
+            1.0680437020984175,
+            1.4334305315066662
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3187345951611063,
+            0.3839876025981668
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.009289378181954355,
+            "trade_5_borrow_100": -0.0004005184562648237,
+            "trade_15_borrow_100": -0.005745095484926936,
+            "trade_15_borrow_300": -0.019780311732703133
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5217010914980562,
+          "expected_shortfall_10pct_bps": 213.24196859139911,
+          "annual_turnover_per_short_leg": [
+            0.8083308829405377,
+            2.437871299362128
+          ],
+          "short_nominal_mean_per_leg": [
+            0.1824426549517628,
+            0.6376919363422411
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.13292030028141297,
+            "trade_5_borrow_100": -0.14457149211928935,
+            "trade_15_borrow_100": -0.15154006889214852,
+            "trade_15_borrow_300": -0.16787387579504218
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.40876499708962577,
+          "expected_shortfall_10pct_bps": 209.0830661988305,
+          "annual_turnover_per_short_leg": [
+            1.257734099349884,
+            2.621000010436882
+          ],
+          "short_nominal_mean_per_leg": [
+            0.30294843340094463,
+            0.31692258743149454
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.19412994375749018,
+            "trade_5_borrow_100": -0.20437390016887294,
+            "trade_15_borrow_100": -0.21242110666100655,
+            "trade_15_borrow_300": -0.22486181299163863
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.07646794279713442,
+          "expected_shortfall_10pct_bps": 119.18247812539957,
+          "annual_turnover_per_short_leg": [
+            1.671778747280605,
+            0.6346125246007578
+          ],
+          "short_nominal_mean_per_leg": [
+            0.4294885647031252,
+            0.15349393581879517
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.1557879075699073,
+            "trade_5_borrow_100": 0.14749888949818504,
+            "trade_15_borrow_100": 0.14259571346419417,
+            "trade_15_borrow_300": 0.13092085335474066
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.12284428451994334,
+          "expected_shortfall_10pct_bps": 160.92045854233496,
+          "annual_turnover_per_short_leg": [
+            0.6722194085963227,
+            0.796960810016439
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3321350845922682,
+            0.24491803594154668
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.047254847914266006,
+            "trade_5_borrow_100": -0.054582572890461686,
+            "trade_15_borrow_100": -0.05776899469946433,
+            "trade_15_borrow_300": -0.06923802284285305
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.5591397573662757,
+          "expected_shortfall_10pct_bps": 227.04209992291024,
+          "annual_turnover_per_short_leg": [
+            0.8356866363019643,
+            3.0478786884748272
+          ],
+          "short_nominal_mean_per_leg": [
+            0.17842212348166,
+            0.801200674786351
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.09159587543562102,
+            "trade_5_borrow_100": -0.10552068705792501,
+            "trade_15_borrow_100": -0.1137924141397847,
+            "trade_15_borrow_300": -0.13337031030253288
+          }
+        }
+      },
+      "matched_total_penalized_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.39809961588525766,
+          "expected_shortfall_10pct_bps": 170.23200898313087,
+          "annual_turnover_per_short_leg": [
+            0.5874372942979157,
+            1.6434827766369353
+          ],
+          "short_nominal_mean_per_leg": [
+            0.18117425491710773,
+            0.3667217452967682
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.04026823250194623,
+            "trade_5_borrow_100": 0.03226013779903302,
+            "trade_15_borrow_100": 0.027186114933041152,
+            "trade_15_borrow_300": 0.01624394839320668
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5303748328537192,
+          "expected_shortfall_10pct_bps": 209.63317753755487,
+          "annual_turnover_per_short_leg": [
+            0.48126906706510436,
+            2.6094955435144516
+          ],
+          "short_nominal_mean_per_leg": [
+            0.12010331005398737,
+            0.6397226529045764
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.12439246251265168,
+            "trade_5_borrow_100": -0.1353303096901926,
+            "trade_15_borrow_100": -0.14214344889132868,
+            "trade_15_borrow_300": -0.1572060040452744
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.4067848728051442,
+          "expected_shortfall_10pct_bps": 208.8180470861436,
+          "annual_turnover_per_short_leg": [
+            0.38235678492620645,
+            3.0347351202842883
+          ],
+          "short_nominal_mean_per_leg": [
+            0.1861031395302658,
+            0.29526184247063336
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.1643589609050781,
+            "trade_5_borrow_100": -0.1729703709289977,
+            "trade_15_borrow_100": -0.18055593521655489,
+            "trade_15_borrow_300": -0.19019319097683676
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.08485863694614937,
+          "expected_shortfall_10pct_bps": 114.57796383603848,
+          "annual_turnover_per_short_leg": [
+            0.8878501777857977,
+            0.9192703655680018
+          ],
+          "short_nominal_mean_per_leg": [
+            0.27733240119992636,
+            0.14799306928847952
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.19178968261423557,
+            "trade_5_borrow_100": 0.1853335468041814,
+            "trade_15_borrow_100": 0.1809296414987181,
+            "trade_15_borrow_300": 0.1724212751840732
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.07720606314900069,
+          "expected_shortfall_10pct_bps": 162.3630473055472,
+          "annual_turnover_per_short_leg": [
+            0.3053805606653155,
+            0.9737569083414289
+          ],
+          "short_nominal_mean_per_leg": [
+            0.14772827024702329,
+            0.19227674992895125
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.005226689088944451,
+            "trade_5_borrow_100": -0.010113950069719083,
+            "trade_15_borrow_100": -0.013110329129115748,
+            "trade_15_borrow_300": -0.019888472031268402
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.5664223276871987,
+          "expected_shortfall_10pct_bps": 224.21904891414022,
+          "annual_turnover_per_short_leg": [
+            0.567685498576648,
+            3.211579256750983
+          ],
+          "short_nominal_mean_per_leg": [
+            0.11011930649608813,
+            0.8104701530446741
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.07870757447397421,
+            "trade_5_borrow_100": -0.09197498197189131,
+            "trade_15_borrow_100": -0.10014240848430192,
+            "trade_15_borrow_300": -0.11850979696772551
+          }
+        }
+      }
+    },
+    "2.0": {
+      "KMLM_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.4363459330126356,
+          "expected_shortfall_10pct_bps": 163.33224541474354,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            6.736246031486472
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.6718791927586723
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.0555271200950044,
+            "trade_5_borrow_100": 0.04404175747426401,
+            "trade_15_borrow_100": 0.03446240864772047,
+            "trade_15_borrow_300": 0.021071032232783157
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.6081286310796892,
+          "expected_shortfall_10pct_bps": 189.61750559733446,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            7.8160804773833386
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            1.1062364901004997
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.12087774854322081,
+            "trade_5_borrow_100": -0.13758486930117186,
+            "trade_15_borrow_100": -0.14912332436911177,
+            "trade_15_borrow_300": -0.170999110817074
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.4966686440891359,
+          "expected_shortfall_10pct_bps": 187.50837943818786,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            9.052835128621197
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.5659177694429803
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.058412186971784685,
+            "trade_5_borrow_100": -0.07062224877339529,
+            "trade_15_borrow_100": -0.08384355628436331,
+            "trade_15_borrow_300": -0.09504237237661668
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.01069031872338344,
+          "expected_shortfall_10pct_bps": 122.60984541516889,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            5.827432046693605
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.35530934188718705
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.22302428037625763,
+            "trade_5_borrow_100": 0.21526240807609853,
+            "trade_15_borrow_100": 0.20683819126729538,
+            "trade_15_borrow_300": 0.19973866347578034
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.03594886447202683,
+          "expected_shortfall_10pct_bps": 165.46550452472272,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            6.035926109155109
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.355504312129522
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.020208126256553702,
+            "trade_5_borrow_100": 0.012802277880085755,
+            "trade_15_borrow_100": 0.005049110180540693,
+            "trade_15_borrow_300": -0.0020094188728501305
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.6551635386072681,
+          "expected_shortfall_10pct_bps": 197.49579849689457,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            8.546199926904825
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            1.3860807816146632
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.09286032926098839,
+            "trade_5_borrow_100": -0.11312462143682465,
+            "trade_15_borrow_100": -0.12605898312081237,
+            "trade_15_borrow_300": -0.15365320578849712
+          }
+        }
+      },
+      "DBMF_and_KMLM_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.4511483385337346,
+          "expected_shortfall_10pct_bps": 164.62754231566612,
+          "annual_turnover_per_short_leg": [
+            6.135245277753896,
+            6.42029744140982
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3223307302201051,
+            0.5353740784185648
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.012240473567723262,
+            "trade_5_borrow_100": -0.004009208913211187,
+            "trade_15_borrow_100": -0.01940785442743196,
+            "trade_15_borrow_300": -0.03650857387508017
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5982543617634898,
+          "expected_shortfall_10pct_bps": 193.88699361155557,
+          "annual_turnover_per_short_leg": [
+            5.362174233881306,
+            7.884896686100023
+          ],
+          "short_nominal_mean_per_leg": [
+            0.1978049837301774,
+            1.001658953009297
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.15554732768793866,
+            "trade_5_borrow_100": -0.17592583165795533,
+            "trade_15_borrow_100": -0.1928952771684932,
+            "trade_15_borrow_300": -0.21668283959798854
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.4635651986636041,
+          "expected_shortfall_10pct_bps": 194.67416808629963,
+          "annual_turnover_per_short_leg": [
+            5.9340122788544996,
+            9.731014738487055
+          ],
+          "short_nominal_mean_per_leg": [
+            0.24274078676067606,
+            0.44042949756417055
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.0957605950014242,
+            "trade_5_borrow_100": -0.11245404014869367,
+            "trade_15_borrow_100": -0.13228753954838204,
+            "trade_15_borrow_300": -0.14584093044323268
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.07390280546640049,
+          "expected_shortfall_10pct_bps": 120.74475595802592,
+          "annual_turnover_per_short_leg": [
+            5.735209135504012,
+            5.086268752869367
+          ],
+          "short_nominal_mean_per_leg": [
+            0.41695963238725525,
+            0.152541724341352
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.1535029398176405,
+            "trade_5_borrow_100": 0.14109473000077372,
+            "trade_15_borrow_100": 0.12767646735029076,
+            "trade_15_borrow_300": 0.11627831036704028
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.09221823175016186,
+          "expected_shortfall_10pct_bps": 163.1187180452711,
+          "annual_turnover_per_short_leg": [
+            7.1413788477640505,
+            5.413280675708039
+          ],
+          "short_nominal_mean_per_leg": [
+            0.31844380724592897,
+            0.27863514615022156
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.009150767484735697,
+            "trade_5_borrow_100": -0.022210152233483712,
+            "trade_15_borrow_100": -0.0364820533473457,
+            "trade_15_borrow_300": -0.04832892173097972
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.6457693035590033,
+          "expected_shortfall_10pct_bps": 199.1155932210261,
+          "annual_turnover_per_short_leg": [
+            5.451215656535539,
+            9.05346892940327
+          ],
+          "short_nominal_mean_per_leg": [
+            0.21971756039843562,
+            1.2573364835557994
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.12236364597185181,
+            "trade_5_borrow_100": -0.14652306524898612,
+            "trade_15_borrow_100": -0.16541591159200786,
+            "trade_15_borrow_300": -0.19484190380325456
+          }
+        }
+      },
+      "matched_total_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.45023374702148733,
+          "expected_shortfall_10pct_bps": 162.16450633535135,
+          "annual_turnover_per_short_leg": [
+            3.885798088936745,
+            6.268347123716968
+          ],
+          "short_nominal_mean_per_leg": [
+            0.19031723214928695,
+            0.48156196060938533
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.036505043982978116,
+            "trade_5_borrow_100": 0.023310731771654113,
+            "trade_15_borrow_100": 0.010313483763943367,
+            "trade_15_borrow_300": -0.003077892650993974
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.602618122144962,
+          "expected_shortfall_10pct_bps": 189.47199332551796,
+          "annual_turnover_per_short_leg": [
+            3.710689297654368,
+            8.202764013273532
+          ],
+          "short_nominal_mean_per_leg": [
+            0.12980978727025802,
+            0.9764267028302421
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.14018181561131915,
+            "trade_5_borrow_100": -0.1589376227860425,
+            "trade_15_borrow_100": -0.17457345068752697,
+            "trade_15_borrow_300": -0.1964492371354892
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.46847860421705434,
+          "expected_shortfall_10pct_bps": 194.09468497211813,
+          "annual_turnover_per_short_leg": [
+            3.8614464508310045,
+            9.783632112471551
+          ],
+          "short_nominal_mean_per_leg": [
+            0.17669953866724122,
+            0.38921823077573925
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.09568310509128979,
+            "trade_5_borrow_100": -0.11018928861024113,
+            "trade_15_borrow_100": -0.12800283955589045,
+            "trade_15_borrow_300": -0.13920165564814393
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.08349072841275318,
+          "expected_shortfall_10pct_bps": 115.79217961527121,
+          "annual_turnover_per_short_leg": [
+            4.225580345940837,
+            4.410084927987087
+          ],
+          "short_nominal_mean_per_leg": [
+            0.24764530193709144,
+            0.10766403995009549
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.20151807027764368,
+            "trade_5_borrow_100": 0.19235208136386742,
+            "trade_15_borrow_100": 0.18111963132783,
+            "trade_15_borrow_300": 0.17402010353631495
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.0791497946713613,
+          "expected_shortfall_10pct_bps": 163.35423913294557,
+          "annual_turnover_per_short_leg": [
+            3.691995023290016,
+            5.220361944836519
+          ],
+          "short_nominal_mean_per_leg": [
+            0.15941603260538173,
+            0.19608827952414026
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.006628904162215368,
+            "trade_5_borrow_100": -0.015472967968169025,
+            "trade_15_borrow_100": -0.02610256652668545,
+            "trade_15_borrow_300": -0.03316109558007634
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.6463133245689594,
+          "expected_shortfall_10pct_bps": 196.50147066113394,
+          "annual_turnover_per_short_leg": [
+            3.7223949327996166,
+            9.536624992658453
+          ],
+          "short_nominal_mean_per_leg": [
+            0.16029900858729274,
+            1.2257817730273706
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.10028770446844976,
+            "trade_5_borrow_100": -0.1229084066435626,
+            "trade_15_borrow_100": -0.14055558832610357,
+            "trade_15_borrow_300": -0.1681498109937883
+          }
+        }
+      },
+      "KMLM_every_21": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.4246222327636535,
+          "expected_shortfall_10pct_bps": 166.58776852043675,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            3.6905186400671246
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.656357943903025
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.058346227552102524,
+            "trade_5_borrow_100": 0.04852848277883459,
+            "trade_15_borrow_100": 0.041994861343710436,
+            "trade_15_borrow_300": 0.02889299323229871
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5955034721243218,
+          "expected_shortfall_10pct_bps": 192.89329095944416,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            5.250032607928818
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            1.0861141473553075
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.10859343710530037,
+            "trade_5_borrow_100": -0.12383180489035286,
+            "trade_15_borrow_100": -0.13280421208883825,
+            "trade_15_borrow_300": -0.15430854046045794
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.4416638742812765,
+          "expected_shortfall_10pct_bps": 197.77049820362924,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            5.9970271392126895
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.5227046285779167
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.0511899131402752,
+            "trade_5_borrow_100": -0.061454715965108084,
+            "trade_15_borrow_100": -0.0716202154866676,
+            "trade_15_borrow_300": -0.08198432161477395
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.017617534904847076,
+          "expected_shortfall_10pct_bps": 123.4541709789566,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.3620378183777104
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.37940186077080984
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.21942241246230648,
+            "trade_5_borrow_100": 0.2131330851836437,
+            "trade_15_borrow_100": 0.20817426260315647,
+            "trade_15_borrow_300": 0.20055443062631823
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.024742581694898513,
+          "expected_shortfall_10pct_bps": 167.7219803309114,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.4052909949723653
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.31801126362933224
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.01219505319063369,
+            "trade_5_borrow_100": 0.006963941695318576,
+            "trade_15_borrow_100": 0.0028414091099563583,
+            "trade_15_borrow_300": -0.003498281295311565
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.6384111698103085,
+          "expected_shortfall_10pct_bps": 201.96709148455636,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            6.630873916470004
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            1.3505140111760374
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.07062461400770655,
+            "trade_5_borrow_100": -0.08957342394915055,
+            "trade_15_borrow_100": -0.10059245962270356,
+            "trade_15_borrow_300": -0.12747104383203875
+          }
+        }
+      },
+      "DBMF_and_KMLM_every_21": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.4319625735664865,
+          "expected_shortfall_10pct_bps": 166.3296087625575,
+          "annual_turnover_per_short_leg": [
+            2.159234286605612,
+            3.4865807884636095
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3224354218430997,
+            0.5198320550067556
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.024857010601294603,
+            "trade_5_borrow_100": 0.012204509894953775,
+            "trade_15_borrow_100": 0.0037155920248275296,
+            "trade_15_borrow_300": -0.013100491517727882
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5763747247880916,
+          "expected_shortfall_10pct_bps": 196.08031296634397,
+          "annual_turnover_per_short_leg": [
+            1.9527671254424934,
+            5.306611809880392
+          ],
+          "short_nominal_mean_per_leg": [
+            0.2176140826860437,
+            0.9685797541989098
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.13106288301640556,
+            "trade_5_borrow_100": -0.1483205455174664,
+            "trade_15_borrow_100": -0.1593022990433458,
+            "trade_15_borrow_300": -0.18283587051958816
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.3853365861838114,
+          "expected_shortfall_10pct_bps": 204.9843114266998,
+          "annual_turnover_per_short_leg": [
+            1.9866090843233857,
+            6.298193577064416
+          ],
+          "short_nominal_mean_per_leg": [
+            0.28567058987861116,
+            0.38285148895455445
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.09399760583871827,
+            "trade_5_borrow_100": -0.10688048652268722,
+            "trade_15_borrow_100": -0.1193337615664218,
+            "trade_15_borrow_300": -0.13264624789062512
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.058074401128106246,
+          "expected_shortfall_10pct_bps": 120.921995153213,
+          "annual_turnover_per_short_leg": [
+            2.9689226358925795,
+            1.7974108965917768
+          ],
+          "short_nominal_mean_per_leg": [
+            0.40214767043073496,
+            0.17835854725401787
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.16948273657792445,
+            "trade_5_borrow_100": 0.15997938510170712,
+            "trade_15_borrow_100": 0.1526162668071132,
+            "trade_15_borrow_300": 0.14097268214927244
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.10265544773756397,
+          "expected_shortfall_10pct_bps": 162.52349819556156,
+          "annual_turnover_per_short_leg": [
+            1.2812036534485671,
+            2.267197028164278
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3089924456548966,
+            0.2525686013891122
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.020850058481103648,
+            "trade_5_borrow_100": -0.029071616467338867,
+            "trade_15_borrow_100": -0.03433725873934167,
+            "trade_15_borrow_300": -0.045514732439809365
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.6171673779491664,
+          "expected_shortfall_10pct_bps": 204.22646147687607,
+          "annual_turnover_per_short_leg": [
+            2.238723860561985,
+            6.7579786685580645
+          ],
+          "short_nominal_mean_per_leg": [
+            0.2474487986519027,
+            1.206884820098409
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.08613275495555076,
+            "trade_5_borrow_100": -0.1073148371822728,
+            "trade_15_borrow_100": -0.12069970146847578,
+            "trade_15_borrow_300": -0.14967900163571676
+          }
+        }
+      },
+      "matched_total_every_21": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.426907725868385,
+          "expected_shortfall_10pct_bps": 165.31657469384265,
+          "annual_turnover_per_short_leg": [
+            1.5367411140488318,
+            3.4613609421120466
+          ],
+          "short_nominal_mean_per_leg": [
+            0.18673351764035112,
+            0.46962442626267453
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.04670722689322812,
+            "trade_5_borrow_100": 0.036235690411913324,
+            "trade_15_borrow_100": 0.028394485560695414,
+            "trade_15_borrow_300": 0.015292617449283688
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5794365029130233,
+          "expected_shortfall_10pct_bps": 192.49211342209745,
+          "annual_turnover_per_short_leg": [
+            1.3901796258780026,
+            5.339803171942641
+          ],
+          "short_nominal_mean_per_leg": [
+            0.15476205808365104,
+            0.9313520892716589
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.11849774976903832,
+            "trade_5_borrow_100": -0.1344760926490368,
+            "trade_15_borrow_100": -0.14492845003741392,
+            "trade_15_borrow_300": -0.16643277840903364
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.37976076093086675,
+          "expected_shortfall_10pct_bps": 208.7383552183182,
+          "annual_turnover_per_short_leg": [
+            1.85771844977664,
+            6.384081292348492
+          ],
+          "short_nominal_mean_per_leg": [
+            0.1927127721165079,
+            0.3299918564614085
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.08412098283024244,
+            "trade_5_borrow_100": -0.09550817195653155,
+            "trade_15_borrow_100": -0.10791844408100348,
+            "trade_15_borrow_300": -0.11828255020910988
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.07245266316570831,
+          "expected_shortfall_10pct_bps": 116.87711658607336,
+          "annual_turnover_per_short_leg": [
+            1.8370349531197268,
+            1.743748095136381
+          ],
+          "short_nominal_mean_per_leg": [
+            0.24046320913865407,
+            0.13893865163215535
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.20388874754144828,
+            "trade_5_borrow_100": 0.19699004764784628,
+            "trade_15_borrow_100": 0.1908124798374807,
+            "trade_15_borrow_300": 0.18319264786064238
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.060889904111458226,
+          "expected_shortfall_10pct_bps": 165.43868192606047,
+          "annual_turnover_per_short_leg": [
+            1.224561633077001,
+            2.122863677780733
+          ],
+          "short_nominal_mean_per_leg": [
+            0.13309654936291898,
+            0.18491471426641248
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.00943599394004241,
+            "trade_5_borrow_100": -0.015138172593300166,
+            "trade_15_borrow_100": -0.020202839494547813,
+            "trade_15_borrow_300": -0.026542529899815717
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.6181601077736998,
+          "expected_shortfall_10pct_bps": 201.70164522846522,
+          "annual_turnover_per_short_leg": [
+            1.5510576360639912,
+            6.898899762420913
+          ],
+          "short_nominal_mean_per_leg": [
+            0.18638707396144855,
+            1.1641269372145915
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.06663165555062489,
+            "trade_5_borrow_100": -0.08649000723307648,
+            "trade_15_borrow_100": -0.09932812638864433,
+            "trade_15_borrow_300": -0.12620671059797953
+          }
+        }
+      },
+      "KMLM_penalized_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.43731975221138797,
+          "expected_shortfall_10pct_bps": 163.81580852749516,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            2.5017708328107386
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.6771809245626137
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.052173364265982854,
+            "trade_5_borrow_100": 0.04274962942154765,
+            "trade_15_borrow_100": 0.03740475579367987,
+            "trade_15_borrow_300": 0.023902159732677175
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.6070274663148238,
+          "expected_shortfall_10pct_bps": 190.69599201899612,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            4.128288522595219
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            1.082146653662487
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.12155021597846884,
+            "trade_5_borrow_100": -0.1361638886785165,
+            "trade_15_borrow_100": -0.1440145517916683,
+            "trade_15_borrow_300": -0.16539123407861187
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.4644244499656852,
+          "expected_shortfall_10pct_bps": 193.76109103782505,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            4.961992644240543
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.5330976231893589
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.07446032080814535,
+            "trade_5_borrow_100": -0.08429445149024069,
+            "trade_15_borrow_100": -0.093424916516828,
+            "trade_15_borrow_300": -0.10396271285443136
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.02593129985646836,
+          "expected_shortfall_10pct_bps": 122.70902430660443,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            1.5752305787704417
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.42532547048840763
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.21666157314885298,
+            "trade_5_borrow_100": 0.21032138232109057,
+            "trade_15_borrow_100": 0.20614936698021055,
+            "trade_15_borrow_300": 0.19764100066556567
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.043636463935051606,
+          "expected_shortfall_10pct_bps": 164.14579487465872,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            1.1824747728999603
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            0.340005020175974
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.018089401001564986,
+            "trade_5_borrow_100": 0.013250471368843716,
+            "trade_15_borrow_100": 0.010350755005553887,
+            "trade_15_borrow_300": 0.0035726121034011637
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.6506869770103585,
+          "expected_shortfall_10pct_bps": 198.4470263182213,
+          "annual_turnover_per_short_leg": [
+            0.0,
+            5.028942790644387
+          ],
+          "short_nominal_mean_per_leg": [
+            0.0,
+            1.3416390104603027
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.0942249735175116,
+            "trade_5_borrow_100": -0.11227791800498539,
+            "trade_15_borrow_100": -0.12169502255271274,
+            "trade_15_borrow_300": -0.148383806979933
+          }
+        }
+      },
+      "DBMF_and_KMLM_penalized_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.44956620656655377,
+          "expected_shortfall_10pct_bps": 163.72224432829128,
+          "annual_turnover_per_short_leg": [
+            1.1323916835429986,
+            1.9127305030013704
+          ],
+          "short_nominal_mean_per_leg": [
+            0.37326136612615524,
+            0.4839465300819963
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.0005369136067049488,
+            "trade_5_borrow_100": -0.012030408905302045,
+            "trade_15_borrow_100": -0.017918633886903443,
+            "trade_15_borrow_300": -0.03501739950249619
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5925447629792046,
+          "expected_shortfall_10pct_bps": 192.85865224963706,
+          "annual_turnover_per_short_leg": [
+            0.9670157177441536,
+            3.6198452337507057
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3183835356680774,
+            0.886899883138134
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.15715235005531983,
+            "trade_5_borrow_100": -0.17325129221960825,
+            "trade_15_borrow_100": -0.18156052776165968,
+            "trade_15_borrow_300": -0.20544917654818518
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.43096370087416414,
+          "expected_shortfall_10pct_bps": 198.35015127773553,
+          "annual_turnover_per_short_leg": [
+            1.4431050755532098,
+            4.106534932553026
+          ],
+          "short_nominal_mean_per_leg": [
+            0.31596893388816205,
+            0.3576948500165205
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.1316238804172525,
+            "trade_5_borrow_100": -0.1431564341193483,
+            "trade_15_borrow_100": -0.15287454650980137,
+            "trade_15_borrow_300": -0.16622154152353974
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.07646794279713442,
+          "expected_shortfall_10pct_bps": 119.18247812539957,
+          "annual_turnover_per_short_leg": [
+            1.671778747280605,
+            0.6346125246007578
+          ],
+          "short_nominal_mean_per_leg": [
+            0.4294885647031252,
+            0.15349393581879517
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.1557879075699073,
+            "trade_5_borrow_100": 0.14749888949818504,
+            "trade_15_borrow_100": 0.14259571346419417,
+            "trade_15_borrow_300": 0.13092085335474066
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.12284428451994334,
+          "expected_shortfall_10pct_bps": 160.92045854233496,
+          "annual_turnover_per_short_leg": [
+            0.6722194085963227,
+            0.796960810016439
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3321350845922682,
+            0.24491803594154668
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.047254847914266006,
+            "trade_5_borrow_100": -0.054582572890461686,
+            "trade_15_borrow_100": -0.05776899469946433,
+            "trade_15_borrow_300": -0.06923802284285305
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.634235386596841,
+          "expected_shortfall_10pct_bps": 201.74996125469806,
+          "annual_turnover_per_short_leg": [
+            1.0448175759968528,
+            4.605603595832612
+          ],
+          "short_nominal_mean_per_leg": [
+            0.3560025532462164,
+            1.1267425872674726
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.1235313237487637,
+            "trade_5_borrow_100": -0.14331783101729595,
+            "trade_15_borrow_100": -0.1533564139462084,
+            "trade_15_borrow_300": -0.1828908455543604
+          }
+        }
+      },
+      "matched_total_penalized_daily": {
+        "full": {
+          "n": 723,
+          "variance_reduction": 0.44159186176392773,
+          "expected_shortfall_10pct_bps": 162.34473838497382,
+          "annual_turnover_per_short_leg": [
+            0.6583186928570433,
+            1.994052630717847
+          ],
+          "short_nominal_mean_per_leg": [
+            0.233411050987523,
+            0.4437698735750909
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.034115526614602584,
+            "trade_5_borrow_100": 0.024616491524785268,
+            "trade_15_borrow_100": 0.01912101740615334,
+            "trade_15_borrow_300": 0.005618421345150689
+          }
+        },
+        "ovx_high": {
+          "n": 290,
+          "variance_reduction": 0.5932755042335498,
+          "expected_shortfall_10pct_bps": 190.67989535262467,
+          "annual_turnover_per_short_leg": [
+            0.6560655838865597,
+            3.4740155817982923
+          ],
+          "short_nominal_mean_per_leg": [
+            0.25033504646402255,
+            0.831811607198467
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.13956529459549213,
+            "trade_5_borrow_100": -0.1541798636170846,
+            "trade_15_borrow_100": -0.16203231937332602,
+            "trade_15_borrow_300": -0.1834090016602696
+          }
+        },
+        "vix_at_least_20": {
+          "n": 131,
+          "variance_reduction": 0.41936561243188,
+          "expected_shortfall_10pct_bps": 200.695959531666,
+          "annual_turnover_per_short_leg": [
+            0.9480309889884297,
+            4.097089411857561
+          ],
+          "short_nominal_mean_per_leg": [
+            0.2076285577101092,
+            0.3254690654792501
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.100677599151903,
+            "trade_5_borrow_100": -0.11055329371230102,
+            "trade_15_borrow_100": -0.11976688649549383,
+            "trade_15_borrow_300": -0.1303046828330971
+          }
+        },
+        "2024": {
+          "n": 251,
+          "variance_reduction": 0.08485863694614937,
+          "expected_shortfall_10pct_bps": 114.57796383603848,
+          "annual_turnover_per_short_leg": [
+            0.8878501777857977,
+            0.9192703655680018
+          ],
+          "short_nominal_mean_per_leg": [
+            0.27733240119992636,
+            0.14799306928847952
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": 0.19178968261423557,
+            "trade_5_borrow_100": 0.1853335468041814,
+            "trade_15_borrow_100": 0.1809296414987181,
+            "trade_15_borrow_300": 0.1724212751840732
+          }
+        },
+        "2025": {
+          "n": 250,
+          "variance_reduction": 0.07720606314900069,
+          "expected_shortfall_10pct_bps": 162.3630473055472,
+          "annual_turnover_per_short_leg": [
+            0.3053805606653155,
+            0.9737569083414289
+          ],
+          "short_nominal_mean_per_leg": [
+            0.14772827024702329,
+            0.19227674992895125
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.005226689088944451,
+            "trade_5_borrow_100": -0.010113950069719083,
+            "trade_15_borrow_100": -0.013110329129115748,
+            "trade_15_borrow_300": -0.019888472031268402
+          }
+        },
+        "2026": {
+          "n": 222,
+          "variance_reduction": 0.63312051212131,
+          "expected_shortfall_10pct_bps": 200.91733598534861,
+          "annual_turnover_per_short_leg": [
+            0.798050043893813,
+            4.3509312825139475
+          ],
+          "short_nominal_mean_per_leg": [
+            0.2802418450497373,
+            1.061397165410567
+          ],
+          "net_pnl_per_long_dollar_by_fee_and_borrow": {
+            "trade_0_borrow_0": -0.09870386860784108,
+            "trade_5_borrow_100": -0.11681683236319657,
+            "trade_15_borrow_100": -0.12635397544668728,
+            "trade_15_borrow_300": -0.15304275987390759
+          }
+        }
+      }
+    }
+  },
+  "paired_block_20_by_total_short_budget": {
+    "1.0": {
+      "full": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "DBMF_and_KMLM_daily_vs_KMLM_daily": [
+            -0.011298651164358915,
+            0.049445225386602676
+          ],
+          "DBMF_and_KMLM_every_21_vs_KMLM_every_21": [
+            -0.02649313801145216,
+            0.05049742449202196
+          ],
+          "DBMF_and_KMLM_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.031048378451636528,
+            0.05300415228425267
+          ],
+          "matched_total_daily_vs_KMLM_daily": [
+            -0.007442383618337369,
+            0.04150690948461182
+          ],
+          "matched_total_every_21_vs_KMLM_every_21": [
+            -0.02638952924650857,
+            0.03692657079885917
+          ],
+          "matched_total_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.02103457931385218,
+            0.03643621242532084
+          ]
+        }
+      },
+      "ovx_high": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "DBMF_and_KMLM_daily_vs_KMLM_daily": [
+            -0.029266143887615455,
+            0.010095606296391942
+          ],
+          "DBMF_and_KMLM_every_21_vs_KMLM_every_21": [
+            -0.05018401545731318,
+            0.018092664467215257
+          ],
+          "DBMF_and_KMLM_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.058331593954983336,
+            0.016707723451498513
+          ],
+          "matched_total_daily_vs_KMLM_daily": [
+            -0.024184797839036532,
+            0.0172441841036149
+          ],
+          "matched_total_every_21_vs_KMLM_every_21": [
+            -0.04925282295148118,
+            0.02379728399164872
+          ],
+          "matched_total_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.04024128328190096,
+            0.019166999182231224
+          ]
+        }
+      },
+      "vix_at_least_20": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "DBMF_and_KMLM_daily_vs_KMLM_daily": [
+            -0.0797810202514841,
+            0.04249008438822618
+          ],
+          "DBMF_and_KMLM_every_21_vs_KMLM_every_21": [
+            -0.11083180165858982,
+            0.05959356260700621
+          ],
+          "DBMF_and_KMLM_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.09389542339579471,
+            0.08769457889063181
+          ],
+          "matched_total_daily_vs_KMLM_daily": [
+            -0.06264345787472328,
+            0.047053402309534774
+          ],
+          "matched_total_every_21_vs_KMLM_every_21": [
+            -0.10936580215593557,
+            0.03941746284774873
+          ],
+          "matched_total_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.07650267828060447,
+            0.03898810484906222
+          ]
+        }
+      }
+    },
+    "2.0": {
+      "full": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "DBMF_and_KMLM_daily_vs_KMLM_daily": [
+            -0.012955110869860339,
+            0.04867707327710771
+          ],
+          "DBMF_and_KMLM_every_21_vs_KMLM_every_21": [
+            -0.0287688817381768,
+            0.04990846750848765
+          ],
+          "DBMF_and_KMLM_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.023670952426424512,
+            0.054763133178616544
+          ],
+          "matched_total_daily_vs_KMLM_daily": [
+            -0.008198811014855163,
+            0.042015646629635084
+          ],
+          "matched_total_every_21_vs_KMLM_every_21": [
+            -0.02829870183454522,
+            0.035260872861468395
+          ],
+          "matched_total_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.021263251026597096,
+            0.03700576769624533
+          ]
+        }
+      },
+      "ovx_high": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "DBMF_and_KMLM_daily_vs_KMLM_daily": [
+            -0.02986553712697946,
+            0.009320119066238418
+          ],
+          "DBMF_and_KMLM_every_21_vs_KMLM_every_21": [
+            -0.053185681450868424,
+            0.013809494150449837
+          ],
+          "DBMF_and_KMLM_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.04358391895594946,
+            0.019874608473984354
+          ],
+          "matched_total_daily_vs_KMLM_daily": [
+            -0.026120902351832693,
+            0.018574277588829232
+          ],
+          "matched_total_every_21_vs_KMLM_every_21": [
+            -0.050548453416873376,
+            0.021091721767358206
+          ],
+          "matched_total_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.03957084106157988,
+            0.02085767866212121
+          ]
+        }
+      },
+      "vix_at_least_20": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "DBMF_and_KMLM_daily_vs_KMLM_daily": [
+            -0.07886417168541184,
+            0.04174434229465614
+          ],
+          "DBMF_and_KMLM_every_21_vs_KMLM_every_21": [
+            -0.11135915306285234,
+            0.060268949018477985
+          ],
+          "DBMF_and_KMLM_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.08374460646374295,
+            0.08382826514401466
+          ],
+          "matched_total_daily_vs_KMLM_daily": [
+            -0.0632720826357655,
+            0.045433745460043994
+          ],
+          "matched_total_every_21_vs_KMLM_every_21": [
+            -0.10948117879357762,
+            0.03734730015552345
+          ],
+          "matched_total_penalized_daily_vs_KMLM_penalized_daily": [
+            -0.07745703662300538,
+            0.031011026641474787
+          ]
+        }
+      }
+    }
+  }
+}

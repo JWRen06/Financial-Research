@@ -1,0 +1,792 @@
+{
+  "sources": {
+    "Cboe_VIX_History.csv": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "Cboe_OVX_History.csv": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/OVX_History.csv"
+  },
+  "reference_intervals": 249,
+  "first_trade": "2024-01-02",
+  "last": "2026-11-20",
+  "vix_thresholds": [
+    20.0,
+    25.0
+  ],
+  "ovx_2023_q80": 40.132,
+  "dbmf_daily_vol_21_2023_q80_annualized": 0.1224202499975907,
+  "reference_dbmf_daily_vol_21_median_2023_annualized": 0.08455971273571902,
+  "adaptive_width_quantiles": [
+    0.05,
+    0.05,
+    0.15527742841102168,
+    0.35393329120016287,
+    0.4
+  ],
+  "state_overlap_counts": {
+    "vix_at_least_20_and_dbmf_variance_high": 49,
+    "vix_at_least_20_and_ovx_high": 88,
+    "ovx_high_and_dbmf_variance_high": 67
+  },
+  "state_outcomes": {
+    "all": {
+      "n": 723,
+      "episodes": 1,
+      "calendar_days": 1053,
+      "left_tail_observations": 73,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.1888538354809453,
+          "gross_expected_shortfall_10_pct_in_bps": 216.0303842570821,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": 3.4057137247699107,
+          "net_stress_surcharge_bps_per_interval": 3.375090555388577
+        },
+        "daily": {
+          "gross_variance_reduction": 0.22069488763613798,
+          "gross_annualized_volatility": 0.16671687921068595,
+          "gross_expected_shortfall_10_pct_in_bps": 195.14623716772596,
+          "short_trade_dollars_per_100_long_dollar_intervals": 3.090166428534933,
+          "net_flat_cost_bps_per_interval": -1.0557749173634652,
+          "net_stress_surcharge_bps_per_interval": -1.2247112287322892
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.2255598266163743,
+          "gross_annualized_volatility": 0.166195685904589,
+          "gross_expected_shortfall_10_pct_in_bps": 192.23888475978202,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.4144861963438222,
+          "net_flat_cost_bps_per_interval": -0.47797625036511626,
+          "net_stress_surcharge_bps_per_interval": -0.6192085219074659
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.224739192554691,
+          "gross_annualized_volatility": 0.16628371706201395,
+          "gross_expected_shortfall_10_pct_in_bps": 192.61964488055332,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.0333970640374783,
+          "net_flat_cost_bps_per_interval": -0.7209911539652045,
+          "net_stress_surcharge_bps_per_interval": -0.8532004575103845
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.22832311514947434,
+          "gross_annualized_volatility": 0.1658989186124562,
+          "gross_expected_shortfall_10_pct_in_bps": 193.59603016328154,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.0967307191334548,
+          "net_flat_cost_bps_per_interval": -0.5661074576763373,
+          "net_stress_surcharge_bps_per_interval": -0.6967734157295266
+        }
+      }
+    },
+    "vix_at_least_20": {
+      "n": 131,
+      "episodes": 32,
+      "calendar_days": 194,
+      "left_tail_observations": 14,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.2105159790132575,
+          "gross_expected_shortfall_10_pct_in_bps": 261.83532596291,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": -7.281655298902054,
+          "net_stress_surcharge_bps_per_interval": -7.450667142128805
+        },
+        "daily": {
+          "gross_variance_reduction": 0.21348191876847666,
+          "gross_annualized_volatility": 0.18669789513084656,
+          "gross_expected_shortfall_10_pct_in_bps": 232.8210881472874,
+          "short_trade_dollars_per_100_long_dollar_intervals": 3.838705571992968,
+          "net_flat_cost_bps_per_interval": -7.135868919764593,
+          "net_stress_surcharge_bps_per_interval": -8.06824260770093
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.2102453902386101,
+          "gross_annualized_volatility": 0.18708163247113696,
+          "gross_expected_shortfall_10_pct_in_bps": 227.874971356628,
+          "short_trade_dollars_per_100_long_dollar_intervals": 2.1429296922738756,
+          "net_flat_cost_bps_per_interval": -6.696713511284694,
+          "net_stress_surcharge_bps_per_interval": -7.476186277125299
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.21677928964860027,
+          "gross_annualized_volatility": 0.1863061312341842,
+          "gross_expected_shortfall_10_pct_in_bps": 231.19878166097402,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.722501594282698,
+          "net_flat_cost_bps_per_interval": -7.375375767292116,
+          "net_stress_surcharge_bps_per_interval": -8.105050015102542
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.21356566608917305,
+          "gross_annualized_volatility": 0.18668795520377926,
+          "gross_expected_shortfall_10_pct_in_bps": 233.79079917971075,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.6131097470212523,
+          "net_flat_cost_bps_per_interval": -7.180921131761386,
+          "net_stress_surcharge_bps_per_interval": -7.902077526207616
+        }
+      }
+    },
+    "vix_below_20": {
+      "n": 592,
+      "episodes": 32,
+      "calendar_days": 859,
+      "left_tail_observations": 60,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.18369984496703604,
+          "gross_expected_shortfall_10_pct_in_bps": 203.33982935852663,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": 5.770655181021646,
+          "net_stress_surcharge_bps_per_interval": 5.770655181021646
+        },
+        "daily": {
+          "gross_variance_reduction": 0.22173984994795104,
+          "gross_annualized_volatility": 0.1620582655529251,
+          "gross_expected_shortfall_10_pct_in_bps": 184.92404499404907,
+          "short_trade_dollars_per_100_long_dollar_intervals": 2.924526854560266,
+          "net_flat_cost_bps_per_interval": 0.2896512892489448,
+          "net_stress_surcharge_bps_per_interval": 0.2896512892489448
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.2289879007374508,
+          "gross_annualized_volatility": 0.16130186413001568,
+          "gross_expected_shortfall_10_pct_in_bps": 182.46090615881585,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.253293463291733,
+          "net_flat_cost_bps_per_interval": 0.8981294610883712,
+          "net_stress_surcharge_bps_per_interval": 0.8981294610883712
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.22615797050064324,
+          "gross_annualized_volatility": 0.16159761495492664,
+          "gross_expected_shortfall_10_pct_in_bps": 182.1274111582237,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.8809094061622696,
+          "net_flat_cost_bps_per_interval": 0.7515162520243647,
+          "net_stress_surcharge_bps_per_interval": 0.7515162520243647
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.23170149947083218,
+          "gross_annualized_volatility": 0.1610177607121061,
+          "gross_expected_shortfall_10_pct_in_bps": 182.831746748659,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.9824644139758509,
+          "net_flat_cost_bps_per_interval": 0.8976435411499147,
+          "net_stress_surcharge_bps_per_interval": 0.8976435411499147
+        }
+      }
+    },
+    "vix_at_least_25": {
+      "n": 41,
+      "episodes": 14,
+      "calendar_days": 65,
+      "left_tail_observations": 5,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.22304149095508202,
+          "gross_expected_shortfall_10_pct_in_bps": 196.72885501544113,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": 18.75594648747668,
+          "net_stress_surcharge_bps_per_interval": 18.63962511736753
+        },
+        "daily": {
+          "gross_variance_reduction": 0.06615645588013774,
+          "gross_annualized_volatility": 0.21553743980141768,
+          "gross_expected_shortfall_10_pct_in_bps": 219.7558247915521,
+          "short_trade_dollars_per_100_long_dollar_intervals": 3.1171056340917125,
+          "net_flat_cost_bps_per_interval": 2.9866200810267287,
+          "net_stress_surcharge_bps_per_interval": 2.0854226492568952
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.049279696406983375,
+          "gross_annualized_volatility": 0.2174763542569703,
+          "gross_expected_shortfall_10_pct_in_bps": 221.46305605929524,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.4259140104141956,
+          "net_flat_cost_bps_per_interval": 1.9730503119492206,
+          "net_stress_surcharge_bps_per_interval": 1.2193109679271867
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.0679588509250213,
+          "gross_annualized_volatility": 0.2153293368229256,
+          "gross_expected_shortfall_10_pct_in_bps": 213.352831956149,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.5386799060253121,
+          "net_flat_cost_bps_per_interval": 2.262350616693737,
+          "net_stress_surcharge_bps_per_interval": 1.628184920375484
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.0651411304978452,
+          "gross_annualized_volatility": 0.2156545799708304,
+          "gross_expected_shortfall_10_pct_in_bps": 217.45039161396886,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.7571950140159723,
+          "net_flat_cost_bps_per_interval": 3.017529718667456,
+          "net_stress_surcharge_bps_per_interval": 2.35120652695249
+        }
+      }
+    },
+    "ovx_high": {
+      "n": 290,
+      "episodes": 11,
+      "calendar_days": 427,
+      "left_tail_observations": 29,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.24888564590024803,
+          "gross_expected_shortfall_10_pct_in_bps": 301.4235570972553,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": -2.7596434918092405,
+          "net_stress_surcharge_bps_per_interval": -2.8256522597617986
+        },
+        "daily": {
+          "gross_variance_reduction": 0.2733436086964065,
+          "gross_annualized_volatility": 0.21216043585726518,
+          "gross_expected_shortfall_10_pct_in_bps": 249.46563173135172,
+          "short_trade_dollars_per_100_long_dollar_intervals": 3.850034433066051,
+          "net_flat_cost_bps_per_interval": -8.501965990980006,
+          "net_stress_surcharge_bps_per_interval": -8.830250705583676
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.28238195713461156,
+          "gross_annualized_volatility": 0.21083685280896555,
+          "gross_expected_shortfall_10_pct_in_bps": 244.19421893963766,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.9978981453508928,
+          "net_flat_cost_bps_per_interval": -7.431323383466884,
+          "net_stress_surcharge_bps_per_interval": -7.723018301040012
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.2835186640576852,
+          "gross_annualized_volatility": 0.21066980385228826,
+          "gross_expected_shortfall_10_pct_in_bps": 245.907074871238,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.617812669160453,
+          "net_flat_cost_bps_per_interval": -7.102447776279714,
+          "net_stress_surcharge_bps_per_interval": -7.36230018995235
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.2816724804988878,
+          "gross_annualized_volatility": 0.21094104951156564,
+          "gross_expected_shortfall_10_pct_in_bps": 247.5216889943185,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.8702428245381177,
+          "net_flat_cost_bps_per_interval": -7.764432463194844,
+          "net_stress_surcharge_bps_per_interval": -8.034326531386105
+        }
+      }
+    },
+    "ovx_below": {
+      "n": 433,
+      "episodes": 11,
+      "calendar_days": 626,
+      "left_tail_observations": 44,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.13439459583627392,
+          "gross_expected_shortfall_10_pct_in_bps": 143.75782472486816,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": 7.534936802848328,
+          "net_stress_surcharge_bps_per_interval": 7.528012995096682
+        },
+        "daily": {
+          "gross_variance_reduction": 0.1035592918950019,
+          "gross_annualized_volatility": 0.12724554628911142,
+          "gross_expected_shortfall_10_pct_in_bps": 140.0928932849564,
+          "short_trade_dollars_per_100_long_dollar_intervals": 2.5812479035602807,
+          "net_flat_cost_bps_per_interval": 3.9312814598854864,
+          "net_stress_surcharge_bps_per_interval": 3.8690680975654055
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.09782892518244812,
+          "gross_annualized_volatility": 0.12765159773103996,
+          "gross_expected_shortfall_10_pct_in_bps": 140.58951180811323,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.0237484013968239,
+          "net_flat_cost_bps_per_interval": 4.178999889587568,
+          "net_stress_surcharge_bps_per_interval": 4.138539367118947
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.09136419326527712,
+          "gross_annualized_volatility": 0.1281081410078077,
+          "gross_expected_shortfall_10_pct_in_bps": 142.19638201264428,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.6419870744632002,
+          "net_flat_cost_bps_per_interval": 3.5529636277234964,
+          "net_stress_surcharge_bps_per_interval": 3.5062427813075585
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.10904548528663638,
+          "gross_annualized_volatility": 0.12685557903951677,
+          "gross_expected_shortfall_10_pct_in_bps": 140.52310335788638,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.5786741127423407,
+          "net_flat_cost_bps_per_interval": 4.254941622232131,
+          "net_stress_surcharge_bps_per_interval": 4.217523128243701
+        }
+      }
+    },
+    "dbmf_variance_high": {
+      "n": 144,
+      "episodes": 8,
+      "calendar_days": 207,
+      "left_tail_observations": 15,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.20688989192146665,
+          "gross_expected_shortfall_10_pct_in_bps": 243.51454366871218,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": 2.9344513958566596,
+          "net_stress_surcharge_bps_per_interval": 2.8240628831832395
+        },
+        "daily": {
+          "gross_variance_reduction": 0.22410646024862524,
+          "gross_annualized_volatility": 0.18223858752415056,
+          "gross_expected_shortfall_10_pct_in_bps": 225.9454002287618,
+          "short_trade_dollars_per_100_long_dollar_intervals": 3.115225865766496,
+          "net_flat_cost_bps_per_interval": -3.230399478131725,
+          "net_stress_surcharge_bps_per_interval": -3.708620266827971
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.2054106020560259,
+          "gross_annualized_volatility": 0.1844211202417924,
+          "gross_expected_shortfall_10_pct_in_bps": 227.6230311705707,
+          "short_trade_dollars_per_100_long_dollar_intervals": 2.3469933363188975,
+          "net_flat_cost_bps_per_interval": -3.4520184643789515,
+          "net_stress_surcharge_bps_per_interval": -3.9267746539783523
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.21270628887971366,
+          "gross_annualized_volatility": 0.18357251752399645,
+          "gross_expected_shortfall_10_pct_in_bps": 224.88278644671615,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.6230387473867867,
+          "net_flat_cost_bps_per_interval": -3.104282721686686,
+          "net_stress_surcharge_bps_per_interval": -3.528817712554107
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.214535636804412,
+          "gross_annualized_volatility": 0.18335911984150594,
+          "gross_expected_shortfall_10_pct_in_bps": 226.6071359462031,
+          "short_trade_dollars_per_100_long_dollar_intervals": 2.050840783698831,
+          "net_flat_cost_bps_per_interval": -3.021242507259684,
+          "net_stress_surcharge_bps_per_interval": -3.446355192479936
+        }
+      }
+    },
+    "dbmf_variance_below": {
+      "n": 579,
+      "episodes": 8,
+      "calendar_days": 846,
+      "left_tail_observations": 58,
+      "policies": {
+        "unhedged": {
+          "gross_variance_reduction": 0.0,
+          "gross_annualized_volatility": 0.18428626994837072,
+          "gross_expected_shortfall_10_pct_in_bps": 208.782016654896,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.0,
+          "net_flat_cost_bps_per_interval": 3.5229188635669906,
+          "net_stress_surcharge_bps_per_interval": 3.512133707025139
+        },
+        "daily": {
+          "gross_variance_reduction": 0.21973829690200408,
+          "gross_annualized_volatility": 0.16278452831462606,
+          "gross_expected_shortfall_10_pct_in_bps": 187.1809363760788,
+          "short_trade_dollars_per_100_long_dollar_intervals": 3.083934029637964,
+          "net_flat_cost_bps_per_interval": -0.5149356483641062,
+          "net_stress_surcharge_bps_per_interval": -0.6069514679623804
+        },
+        "every_21": {
+          "gross_variance_reduction": 0.23203592395708061,
+          "gross_annualized_volatility": 0.16149661812846505,
+          "gross_expected_shortfall_10_pct_in_bps": 182.99341120095423,
+          "short_trade_dollars_per_100_long_dollar_intervals": 1.18256732215313,
+          "net_flat_cost_bps_per_interval": 0.26168191685075975,
+          "net_stress_surcharge_bps_per_interval": 0.20339859902208088
+        },
+        "fixed_band": {
+          "gross_variance_reduction": 0.22861500603629414,
+          "gross_annualized_volatility": 0.16185591409957817,
+          "gross_expected_shortfall_10_pct_in_bps": 184.16079439760807,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.8867504277640754,
+          "net_flat_cost_bps_per_interval": -0.12825542727799602,
+          "net_stress_surcharge_bps_per_interval": -0.1877619692093554
+        },
+        "adaptive_band": {
+          "gross_variance_reduction": 0.2327529881394046,
+          "gross_annualized_volatility": 0.16142120412884367,
+          "gross_expected_shortfall_10_pct_in_bps": 185.0586752194225,
+          "short_trade_dollars_per_100_long_dollar_intervals": 0.859439096858128,
+          "net_flat_cost_bps_per_interval": 0.044496077971334765,
+          "net_stress_surcharge_bps_per_interval": -0.012939605967767137
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "5": {
+      "all": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.010305349747518601,
+            0.017684802488756077
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.0037047693222830858,
+            0.012128905047502529
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.14691840217745633,
+            0.301536234272556
+          ]
+        }
+      },
+      "vix_at_least_20": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.008519144819633982,
+            0.026347733044066797
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.014345325334883816,
+            0.004537504555001045
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.06244252891420351,
+            0.36651989660442136
+          ]
+        }
+      },
+      "vix_below_20": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.013658324758573495,
+            0.02117905974137768
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.003339123048074011,
+            0.01587736747594242
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.1436276437347523,
+            0.3055977794496012
+          ]
+        }
+      },
+      "ovx_high": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.003639219495411327,
+            0.026241762966232908
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.007916218712407176,
+            0.003844758526125413
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.1818415106776734,
+            0.3730477668027793
+          ]
+        }
+      },
+      "ovx_below": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.04537775113693112,
+            0.01607041535649087
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.0018345553946923425,
+            0.041506276213817514
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.015253445852926309,
+            0.19339723115750404
+          ]
+        }
+      },
+      "dbmf_variance_high": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.04029024246121541,
+            0.018640228444192334
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.01781530387064975,
+            0.022970105516805457
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.11879956970617694,
+            0.30768115150544956
+          ]
+        }
+      },
+      "dbmf_variance_below": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.007058457873131841,
+            0.023779372558375953
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.003688906179418452,
+            0.013868086659146848
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.12642484703187115,
+            0.3232442290223168
+          ]
+        }
+      }
+    },
+    "20": {
+      "all": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.01360212198476809,
+            0.02151920652924228
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.005277891149048556,
+            0.014385663681345248
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.14469738583763825,
+            0.3009165462167024
+          ]
+        }
+      },
+      "vix_at_least_20": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.008355401420985871,
+            0.03450462993312368
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.01785867390134077,
+            0.005209544892188479
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.06268509361616581,
+            0.39207730622405124
+          ]
+        }
+      },
+      "vix_below_20": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.01860940552537924,
+            0.025301227684624093
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.005096786362949446,
+            0.019218978488929783
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.1410338004249125,
+            0.2997610375966596
+          ]
+        }
+      },
+      "ovx_high": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.00960317333258026,
+            0.03265617659754002
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.011065069499022669,
+            0.006593497786152844
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.18020133747638195,
+            0.3655323421193945
+          ]
+        }
+      },
+      "ovx_below": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.0498282487516887,
+            0.017093538228584455
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.002256331851058313,
+            0.04293608870223338
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.013795185905697683,
+            0.19587239311359317
+          ]
+        }
+      },
+      "dbmf_variance_high": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.048784204054445494,
+            0.034597185660345996
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.02980654889811589,
+            0.030132602690513443
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.109812801946991,
+            0.3056651278651464
+          ]
+        }
+      },
+      "dbmf_variance_below": {
+        "bootstrap_draws_with_at_least_10_state_intervals": 2500,
+        "variance_reduction_diff_95_intervals_vs_unhedged_variance": {
+          "fixed_band_vs_daily": [
+            -0.010421362589207004,
+            0.02602924224137917
+          ],
+          "adaptive_band_vs_fixed_band": [
+            -0.00492448255280613,
+            0.016353280646999452
+          ],
+          "adaptive_band_vs_unhedged": [
+            0.12300971596789023,
+            0.317244794725809
+          ]
+        }
+      }
+    }
+  },
+  "exploratory_downside_check": {
+    "vix_at_least_20": {
+      "bootstrap_draws_with_at_least_20_state_intervals": 2500,
+      "left_tail_fractions": {
+        "0.1": {
+          "expected_shortfall_bps": {
+            "unhedged": 261.83532596291,
+            "daily": 232.8210881472874,
+            "fixed_band": 231.19878166097402,
+            "adaptive_band": 233.79079917971075
+          },
+          "fixed_minus_unhedged_95_interval_bps": [
+            -94.12742723311649,
+            3.689711277010038
+          ],
+          "worst_endpoint_dates": {}
+        },
+        "0.2": {
+          "expected_shortfall_bps": {
+            "unhedged": 185.18557382505523,
+            "daily": 169.76972854601206,
+            "fixed_band": 168.92413241711327,
+            "adaptive_band": 170.1501329417479
+          },
+          "fixed_minus_unhedged_95_interval_bps": [
+            -48.66488299196132,
+            2.6928010564768976
+          ],
+          "worst_endpoint_dates": {}
+        }
+      }
+    },
+    "vix_at_least_25": {
+      "bootstrap_draws_with_at_least_20_state_intervals": 2258,
+      "left_tail_fractions": {
+        "0.1": {
+          "expected_shortfall_bps": {
+            "unhedged": 196.72885501544113,
+            "daily": 219.7558247915521,
+            "fixed_band": 213.352831956149,
+            "adaptive_band": 217.45039161396886
+          },
+          "fixed_minus_unhedged_95_interval_bps": [
+            2.164634537291647,
+            32.33126685122872
+          ],
+          "worst_endpoint_dates": {
+            "unhedged": [
+              "2025-04-07",
+              "2026-04-01",
+              "2026-03-16",
+              "2026-11-09",
+              "2026-03-31"
+            ],
+            "daily": [
+              "2026-04-01",
+              "2025-04-07",
+              "2026-03-16",
+              "2026-11-11",
+              "2025-04-09"
+            ],
+            "fixed_band": [
+              "2026-04-01",
+              "2025-04-07",
+              "2026-03-16",
+              "2026-11-11",
+              "2025-04-09"
+            ],
+            "adaptive_band": [
+              "2026-04-01",
+              "2025-04-07",
+              "2026-03-16",
+              "2026-11-11",
+              "2025-04-09"
+            ]
+          }
+        },
+        "0.2": {
+          "expected_shortfall_bps": {
+            "unhedged": 146.54644504752156,
+            "daily": 168.4886616274546,
+            "fixed_band": 164.4818663272571,
+            "adaptive_band": 167.4105733496703
+          },
+          "fixed_minus_unhedged_95_interval_bps": [
+            5.207830156810349,
+            30.44069055263605
+          ],
+          "worst_endpoint_dates": {}
+        }
+      }
+    },
+    "ovx_high": {
+      "bootstrap_draws_with_at_least_20_state_intervals": 2500,
+      "left_tail_fractions": {
+        "0.1": {
+          "expected_shortfall_bps": {
+            "unhedged": 301.4235570972553,
+            "daily": 249.46563173135175,
+            "fixed_band": 245.907074871238,
+            "adaptive_band": 247.5216889943185
+          },
+          "fixed_minus_unhedged_95_interval_bps": [
+            -95.7615271205608,
+            -23.071110785072023
+          ],
+          "worst_endpoint_dates": {}
+        },
+        "0.2": {
+          "expected_shortfall_bps": {
+            "unhedged": 218.36218523578643,
+            "daily": 194.01455058444645,
+            "fixed_band": 189.85222995697717,
+            "adaptive_band": 191.78755817987772
+          },
+          "fixed_minus_unhedged_95_interval_bps": [
+            -49.24720457403814,
+            -10.072290600715819
+          ],
+          "worst_endpoint_dates": {}
+        }
+      }
+    }
+  },
+  "vix_25_episode_sensitivity": {
+    "drop_each_contiguous_vix_episode_bps_range": [
+      12.63216026894453,
+      28.26741347525627
+    ],
+    "drop_multiday_intervals": {
+      "n": 39,
+      "fixed_minus_unhedged_bps": 4.199780222356557
+    }
+  }
+}

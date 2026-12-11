@@ -1,0 +1,725 @@
+\documentclass[UTF8,fontset=windows,11pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,geometry,float,hyperref}
+\geometry{left=28mm,right=28mm,top=25mm,bottom=25mm}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=blue,urlcolor=blue,
+  pdftitle={公开信息处理与跨资产价格发现}}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.14}
+\allowdisplaybreaks[2]
+\DeclareMathSizes{10}{10}{8}{6}
+\pagestyle{plain}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begin{center}
+    {\LARGE\@title\par}
+    \vspace{0.9em}
+    {\normalsize\@date\par}
+  \end{center}
+  \vspace{0.6em}}
+\makeatother
+\newtheorem{theorem}{命题}
+\renewcommand{\proofname}{证明}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\mse}{\operatorname{MSE}}
+\newcommand{\ind}{\mathbf 1}
+\input{model_results.tex}
+
+\title{\heiti 公开信息处理与跨资产价格发现\\[4pt]
+  \large 生成式 AI、共同研究成本与私人信息采集}
+\author{}
+\date{2026 年 12 月 4 日}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+生成式 AI 可以提高公开信息的有效精度，也可以降低私人研究成本。本文建立一个高斯理性预期模型，分析这两种变化如何通过共同研究成本影响价格发现。投资者可以付费启动覆盖多个资产的研究方案，重叠的覆盖集合使研究决策相互影响。均衡参与由严格凸优化问题刻画。单独提高一类资产的公开精度，总会提高结合公开信息和价格后对该资产未来支付的估计精度。对其他资产的影响则可以有不同方向。作为例子，若两组分别研究 A、B 和 B、C，改善 A 的公开信息会减少第一组参与，增加第二组参与，使 B 的估计精度下降、C 的估计精度上升。当公开精度不断提高时，成本下降速度决定私人研究参与能否维持，固定私人信号带来的净研究盈余仍趋近于零。公开 A 股研报的核查显示，按券商署名构造的网络中约 $99.7\%$ 的样本股票对相隔至多两步。在同一组 20 只股票中，按券商共享来源得到 101 对，按分析师得到 6 对，按完全相同的共同署名得到 4 对。网络粒度会实质影响经验设计。
+
+分批披露的分析进一步给出了仅看终点价格时第一阶段误差降幅的取值范围。使用议息会议和 CPI 的价格核查，说明分批公布、预期测量误差和资产间相关性怎样限制公告反应速度的识别。
+
+\smallskip
+\noindent\textbf{关键词}\quad 生成式人工智能，价格发现，私人信息采集，研究覆盖，理性预期
+\end{abstract}
+
+\section{引言}
+
+假设公开财报可以在几秒内被准确地解析，跨市场研究团队原本依靠读财报获得的交易收益就更难维持。接下来的影响取决于团队还在研究什么。例如，某些团队用一套供应链调查同时覆盖一家大型上市公司及其小型供应商。若大型公司的公开披露变得更容易解读，团队缩减调查时，小型供应商也可能失去一条由交易向价格传递的信息渠道。与此同时，以该小型供应商为研究对象的另一批投资者可能重新发现研究价值。这个过程可以发生在彼此没有现金流联系的资产之间，因为联系来自研究部门如何分配固定成本。
+
+本文的研究问题是，局部公开信息的改善如何通过共同研究成本传导到其他市场。本文把技术冲击表示为投资者能从公开材料中提取出的有效信号变得更精确，同时允许技术降低获取私人信号的成本。模型区分两项指标。一项是价格在现有公开信息之外揭示的私人信息精度，另一项是结合公开信息与价格后的未来支付估计精度。提高公开信号精度可以改善后一项指标，同时降低前一项。市场效率的测量需要明确投资者或评价者掌握的公开信息集合。
+
+本文得到三个结果。第一，从单市场定价和信息购买的最优选择出发，可把跨市场研究参与写成严格凸优化问题，均衡唯一。单独提高资产自身的公开信号精度会改善其总信息精度，即使内生研究参与下降。第二，公开信息改善可以削弱共享方案中的其他资产，也可以经由重叠研究方案改善更远资产。如果研究团队可以在两类研究之间切换，同一个初始覆盖状态可产生相反的外溢。本文给出局部响应式，以及二分研究竞争结构上研究参与按图距离交替变化的条件。第三，若公开精度和研究成本随技术共同变化，本文给出成本下降抵消公开信息挤出的阈值。在固定私人信号技术下，研究参与增加与私人研究盈余趋零可以同时发生。
+
+对这些结果的经验检验需要单独辨认信息到达、价格反应和支付预测质量。本文给出分批披露时的识别范围，并用议息会议和 CPI 说明，即使事前预期估得更好或同期价格观测更多，反应发生在哪一阶段仍可能缺乏可比证据。
+
+\section{相关研究}
+
+Grossman 和 Stiglitz \cite{grossman} 说明，价格可以从知情交易中学习，同时仍须留下激励投资者获取成本性信息的空间。Veldkamp \cite{veldkamp} 将高固定成本和低复制成本纳入信息市场，说明共同使用信息如何引起资产价格联动。本文沿用有成本信息与噪声供给的定价框架。每个研究方案覆盖一组资产，而每种私人信号只包含对应资产的信息。跨资产联动发生在研究参与和价格信息含量上，基本设定中的两种资产支付、订单供给和同一期价格创新在给定公开信息时相互独立。
+
+Goldstein 和 Yang \cite{goldstein} 已表明，在多个基本面维度下，公开披露可能降低价格对实体决策者有用的信息含量。Davis、Korenok 和 Lightle \cite{davis} 从实验角度研究一个多属性资产在公开披露后的信息采集。本文的跨资产机制来自分别交易的资产共用固定研究成本。其可验证增量是对研究方案交叠结构下响应方向和相对大小的约束。Bramoullé、Kranton 和 D'Amours \cite{bramoulle} 与 Bimpikis、Ehsani 和 İlkılıç \cite{bimpikis} 为网络竞争和路径作用提供一般工具。本文的竞争网络由共享研究覆盖内生确定边权，边权反映已有知情交易怎样压低私人研究价值。
+
+Dugast 和 Foucault \cite{dugast} 区分数据可达精度上升与研究搜索成本下降，说明两种变化可能对量化管理者获得的资金产生不同影响。本文分析公开精度和研究成本变化在不同资产间的传导。关于实证，Weller \cite{weller} 与 McClure、Shi 和 Watts \cite{mcclure} 分别研究算法交易和电子披露系统引入后的信息采集。Xiang、Qiu 和 Li \cite{xiang} 在沪深港通标的上发现，生成式 AI 可用性提高之后，盈余公告时的价格跳跃比率上升。Cheng、Lin 和 Zhao \cite{cheng} 使用 ChatGPT 中断观察投资者的交易反应。要识别本文的跨资产机制，还需同时观察研究方案的覆盖关系与参与变化。
+
+Wang \cite{wangllm} 发现难读的公开披露在 ChatGPT 发布后伴随更同步的交易与更快的价格反应，并以内生模型采用解释。本文的边际变化发生在付费取得额外私人观测的决策上。两种机制都能改变跨股票交易关系。区分它们需要独立观察原有研究或数据采购量，并检验沿既有覆盖关系的价格信息是否同向变化。
+
+\section{市场与研究选择}
+
+\subsection{信息和交易}
+
+有 $n$ 个风险资产，投资者总质量为 $1$，无风险资产总回报归一为 $1$，所有投资者具有共同的常数绝对风险厌恶系数 $\gamma>0$。设全市场在交易前能使用的公开信息为 $\mathcal P$。给定 $\mathcal P$，资产 $i$ 的终值 $V_i$ 的均值为 $\mu_i$，条件方差为 $1/h_i$，其中 $h_i>0$ 是有效公开精度。记 $v_i=V_i-\mu_i$。本文把 AI 使公开内容更容易解读约化为 $h_i$ 提高。例如，若所有投资者原来使用披露中的一个统计量，工具改善后可以使用一个更精确的统计量，模型中的 $h_i$ 就提高。本文不把该变化解释为披露文本在物理意义上产生了额外信息。
+
+资产 $i$ 的私人信号为 $s_i=v_i+\eta_i$，误差 $\eta_i$ 的方差为 $1/k_i$，其中 $k_i>0$。成功购买任何覆盖 $i$ 的研究方案，都会获得同一个 $s_i$。资产随机净供给为 $u_i$，其标准差为 $\tau_i>0$。给定公开信息，所有 $v_i$、$\eta_i$、$u_i$ 均为居中的独立高斯随机变量。各研究组的质量、成本分布及基础信号精度为共同知识。交易阶段投资者观察全部资产价格，按条件期望和方差选择头寸。购买决策在私人信号实现前作出。即使投资者已经观察到公开信号，以下研究价值也由其精度决定。本文构造各资产价格只依赖本资产信号和供给的线性交易均衡，并在这个交易均衡下分析研究参与。
+
+记知情质量为 $m_i\in[0,1]$，并用 $p_i=P_i-\mu_i$ 表示实际价格相对于公开条件均值的偏离。若 $m_i>0$，定义
+\begin{equation}
+ L_i=s_i-\frac{\gamma u_i}{m_i k_i}, \qquad
+ j_i(m_i)=\left(\frac{1}{k_i}+
+       \frac{\gamma^2\tau_i^2}{m_i^2 k_i^2}\right)^{-1}
+       =\frac{k_i^2m_i^2}{k_i m_i^2+\gamma^2\tau_i^2}.
+ \label{eq:signal}
+\end{equation}
+市场出清价格与 $L_i$ 一一对应。已购信息者的后验精度是 $h_i+k_i$，未购者的后验精度是 $h_i+j_i(m_i)$。当 $m_i=0$ 时，价格只反映供给冲击，取 $j_i(0)=0$。证明见附录 A。
+
+因此 $j_i$ 是价格在公开信息之外贡献的精度，$T_i=h_i+j_i(m_i)$ 是使用公开信息与价格的总精度。设评价者观察 $\mathcal P$ 与所有价格但不购买私人信号。其最小均方预测误差为
+\begin{equation}
+ \mse_i=\Var(V_i\mid \mathcal P,P_1,\ldots,P_n)=T_i^{-1}.
+ \label{eq:mse}
+\end{equation}
+这个指标描述了基于价格与公开信息的最优预测，区别于实际成交价与最终支付之差的均方误差，因为成交价还包含风险承担所需的折价或溢价。
+
+\subsection{研究方案和私人价值}
+
+投资者属于互不重叠的研究组 $g=1,\ldots,G$，各组质量 $\omega_g>0$，总和等于 $1$。第 $g$ 组的每名投资者拥有同一个可选研究方案，资产范围 $S_g$ 非空。一旦启动，投资者就获得该集合内全部私人信号。每人最多采用所属组的方案，仍可交易所有资产。这个约束描述短期内数据合同、调查流程或研究团队范围固定。不同组的方案可重叠，也允许 $S_g$ 只含单个资产。由矩阵 $B\in\{0,1\}^{n\times G}$ 记录覆盖，$B_{ig}=1$ 当且仅当 $i\in S_g$。
+
+组内投资者的基准研究成本 $C_g$ 服从连续分布 $F_g$，在紧支撑区间上的分位函数 $F_g^{-1}$ 严格递增且连续。必要时用 $b_g$ 表示技术带来的单位成本减免，实际支付 $C_g-b_g\geq 0$。此设定的 $x_g$ 表示采用方案的投资者质量，$m=Bx$ 表示每只资产的知情质量。
+
+给定价格函数，投资者在资产 $i$ 上从知道 $s_i$ 得到的事前确定性等价增量为
+\begin{equation}
+ Q_i(m_i,h_i)=\frac{1}{2\gamma}
+              \log\!\frac{h_i+k_i}{h_i+j_i(m_i)}.
+ \label{eq:value}
+\end{equation}
+确定性等价以单位确定财富衡量信息价值。式 \eqref{eq:value} 等于知情和未购信息两种交易最优选择的差。因为资产和信号在给定公开信息后独立，组合交易的确定性等价按资产相加。投资者采用方案，当且仅当 $\sum_i B_{ig}Q_i + b_g\ge C_g$。令 $Q$ 为按资产排列的价值向量。均衡采用满足
+\begin{equation}
+ x_g=\omega_g F_g\big((B^\top Q(Bx,h))_g+b_g\big).
+ \label{eq:eq}
+\end{equation}
+在有限 $m_i$ 下，$j_i<k_i$，因此 $Q_i>0$。更多知情交易使原先未购信息者从价格学得更多，降低私人研究价值。提高 $h_i$ 也会在固定参与率时降低该价值。共同研究成本使这个下降影响方案覆盖的其他资产。
+
+\section{研究参与和跨资产信息的均衡响应}
+
+\begin{theorem}[存在与唯一性]
+\label{prop:unique}
+式 \eqref{eq:eq} 在 $0\le x_g\le\omega_g$ 上有唯一解。它也是以下严格凸问题的唯一解：
+\begin{equation}
+ \min_{0\le x_g\le\omega_g}
+ \left[
+  \sum_g\int_0^{x_g}\!\!
+          \big(F_g^{-1}(z/\omega_g)-b_g\big)\,dz
+   - \sum_i\int_0^{(Bx)_i}\!\! Q_i(t,h_i)\,dt
+ \right].
+ \label{eq:potential}
+\end{equation}
+\end{theorem}
+
+第一项是启动研究方案的成本，第二项的导数对应一个新增采用者能获得的研究价值。私人成本的边际分位数递增，而资产上的边际信息价值随知情质量下降。最优条件给出逐组一致的采购门槛，包括全不买或全买的边界。仅为了计算最优条件而构造的目标函数在本文不作社会福利解释。
+
+{\interlinepenalty=10000
+为求公开信息冲击的响应，记 $a_g=\omega_g f_g((B^\top Q)_g+b_g)$ 为采用门槛处的质量密度，并作如下定义。
+\par}
+\begin{equation}
+\begin{aligned}
+ g_i&=-\partial_{m_i}Q_i
+       =\frac{j_i'(m_i)}{2\gamma(h_i+j_i)}, \qquad
+ \ell_i=-\partial_{h_i}Q_i
+       =\frac{k_i-j_i}{2\gamma(h_i+k_i)(h_i+j_i)},\\
+ D&=\diag(a_g),\qquad G_m=\diag(g_i),\qquad L_h=\diag(\ell_i),\\
+ H&=BDB^\top,\qquad K=(I+HG_m)^{-1}H.
+\end{aligned}
+\label{eq:grad}
+\end{equation}
+这里的 $H_{ij}$ 是同时覆盖 $i$ 和 $j$ 的研究组在购买门槛处的质量密度之和。$K$ 进一步计入研究参与变化反馈到私人信息价值的作用。以下结果在成本分布函数于门槛附近连续可微时成立。严格处在支撑外的组取 $a_g=0$。位于密度跳点的门槛需作单侧判断。
+
+\begin{theorem}[局部响应矩阵]
+\label{prop:matrix}
+公开精度和研究成本减免的联合变化满足
+\begin{equation}
+ dm=-K L_h\,dh+(I+HG_m)^{-1}BD\,db.
+ \label{eq:full}
+\end{equation}
+矩阵 $K$ 对称且半正定。固定 $b$ 时，单独提高 $h_j$，弱减少该资产的知情质量，并严格提高它的总信息精度：
+\begin{equation}
+ \frac{\partial m_j}{\partial h_j}=-K_{jj}\ell_j\le 0,
+ \qquad
+ \frac{\partial T_j}{\partial h_j}
+  =1-j'_j K_{jj}\ell_j
+  \ge \frac{h_j+j_j}{h_j+k_j}>0.
+ \label{eq:own}
+\end{equation}
+对 $i\ne j$ 有
+\begin{equation}
+ \frac{\partial T_i}{\partial h_j}=-j'_i K_{ij}\ell_j,\qquad
+ \frac{\partial\mse_i}{\partial h_j}=
+       \frac{j'_i K_{ij}\ell_j}{T_i^2}.
+ \label{eq:cross}
+\end{equation}
+因此在两个资产都有正的知情质量时，交叉精度响应的方向相同。在其他条件相同时，交叉响应大小经由 $j'_i$ 与 $\ell_j$ 归一化后相等。
+\end{theorem}
+
+如果只有单资产研究方案，$H$ 是对角矩阵，公开信息改善只改变相应资产的信息采集。式 \eqref{eq:own} 说明，观察到研究缩减后便断言直接受冲击的资产更难定价，在本模型中会得出错误判断。公开信息带来的直接收益大于该资产减少知情研究所带来的损失。这个界对任意重叠结构成立，不依赖同一个方案的成本恰好越过退出阈值。
+
+\subsection{共同覆盖和间接传导}
+
+若市场上只有一个覆盖 A 与 B 的研究方案，$K_{\mathrm{BA}}>0$，提高 $h_{\mathrm A}$ 会使 B 的总信息精度下降。直接改善和间接损失叠加后，聚合误差的方向取决于评价者对各资产的权重。对给定正权重 $w_i$，以 $\mathcal L=\sum_i w_i\mse_i$ 为损失，改善 $h_j$ 后其局部上升的充要条件为
+\begin{equation}
+ \ell_j\sum_i\frac{w_i j'_i K_{ij}}{T_i^2}>
+                 \frac{w_j}{T_j^2}.
+ \label{eq:aggregate}
+\end{equation}
+这是相对于给定估计目标的误差比较。风险分担、研究成本和实体决策收益需另行计量。
+
+若两个不同组分别覆盖 $\{\mathrm A,\mathrm B\}$ 与 $\{\mathrm B,\mathrm C\}$，只改变 $h_{\mathrm A}$。用 $x_1,x_2$ 表示两组的采用质量，设两组购买门槛处密度均为正，且 $m_{\mathrm B}>0$，则
+\begin{equation}
+\begin{split}
+ U&=a_1^{-1}+g_{\mathrm A}+g_{\mathrm B},\qquad
+ V=a_2^{-1}+g_{\mathrm B}+g_{\mathrm C},\qquad \Delta=UV-g_{\mathrm B}^2>0,\\
+ \frac{\partial x_1}{\partial h_{\mathrm A}}&=-\frac{\ell_{\mathrm A}V}{\Delta}<0,\qquad
+ \frac{\partial x_2}{\partial h_{\mathrm A}}=\frac{\ell_{\mathrm A}g_{\mathrm B}}{\Delta}>0.
+\end{split}
+ \label{eq:chain}
+\end{equation}
+两式相加得到 $\partial m_{\mathrm B}/\partial h_{\mathrm A}<0$，因为 $V>g_{\mathrm B}$。只要 C 的边际价格信息精度为正，C 的总信息精度就上升。原因是 A 的公开信号改善压低第一组研究的回报。研究 B 的第一组变少后，第二组能从研究 B 获得更大的信息优势。第二组扩大投入时也增加了 C 的知情交易。
+
+\begin{theorem}[二分竞争结构下的交替响应]
+\label{prop:parity}
+保留所有 $a_g>0$ 的研究组。当两个研究组 $g$、$r$ 满足 $(B^\top G_m B)_{gr}>0$ 时连边。假设被直接冲击的资产 $j$ 只由一个保留组 $g_0$ 覆盖，且 $g_0$ 所在的连通分量是二分图。固定成本，单独提高 $h_j$，则距离 $g_0$ 为偶数的组减少参与，距离为奇数的组增加参与。其他连通分量的一阶响应为零。若某个未受直接冲击的资产只由一个可调整组覆盖，其知情质量的响应继承该组的符号。
+\end{theorem}
+
+这里的距离以研究组之间的连边数计量。真实市场可能有环、互相替代的多个研究组或同时影响多个资产的技术变动。在这些情况下，可计算式 \eqref{eq:full}，仅用最短路径的奇偶性通常不足以判断符号。附录 D 给出证明。
+
+\subsection{AI 同时降低研究成本时}
+
+对于单一研究方案，若只有 $h_j$ 和该方案的成本减免 $b$ 变化，响应为
+\begin{equation}
+ dx=\frac{a}{1+a\sum_{i\in S}g_i}\big(db-\ell_j\,dh_j\big).
+ \label{eq:threshold}
+\end{equation}
+成本下降超过 $\ell_j\,dh_j$ 时，研究参与增加。由于 $\ell_j$ 的单位是每单位公开精度对应的事前确定财富，式 \eqref{eq:threshold} 可以比较两条渠道。一个有限变化版本也成立。若把初始参与固定在 $x_0$，抵消新的公开信息所需的精确成本减免等于 $Q_j(x_0,h_j^{\mathrm{old}})-Q_j(x_0,h_j^{\mathrm{new}})$。固定参与下新旧方案价值相等，由命题 \ref{prop:unique} 得到新的均衡参与仍为 $x_0$。
+
+定义第 $g$ 组的净研究盈余为
+\begin{equation}
+ \mathcal R_g=\omega_g\,
+  \E\!\left[\left((B^\top Q)_g+b_g-C_g\right)_+\right].
+ \label{eq:rent}
+\end{equation}
+这是相对不购买该方案做同样交易的事前确定性等价增量，扣除了购买成本。它能衡量该组通过特定信号得到的净优势。基金管理费、风险承担报酬、其他业务价值与就业均未进入该指标。局部变化满足 $d\mathcal R_g=x_g\,d((B^\top Q)_g+b_g)$，因此在采用门槛有正密度的内部区域，单组净盈余和参与质量同向变化。这个符号结论比较同一个组，对跨期总盈余的极限仍需考察信息价值的量级。
+
+\begin{theorem}[高精度极限下的私人研究参与与盈余]
+\label{prop:scaling}
+令 $s\to\infty$ 表示技术进步，且 $h_i(s)=s\bar h_i$，$\bar h_i>0$。保持私人信号精度、随机供给、覆盖关系和组规模固定。第 $g$ 组的实际成本为 $s^{-\alpha_g}\widetilde C_g$，其中 $\widetilde C_g$ 的支撑紧且下界严格为正。若 $\alpha_g<1$，该组最终无人采用。若 $\alpha_g>1$，该组最终所有人都采用。若 $\alpha_g=1$，该组的极限采用取决于其成本分布和其他组的极限采用，可以为内部解。所有组的净研究盈余均为 $O(s^{-1})$。
+\end{theorem}
+
+因此，AI 可以让一类量化研究采用者变多，每个采用者从这类固定私人信号得到的新增价值却很小。若 AI 还能创造更高质量的专有数据、改变覆盖网络或降低融资成本，私人信号技术固定的极限结论需要重新检验。
+
+\subsection{可切换的研究菜单}
+
+基准模型用固定方案描绘共同采购。有些机构拥有另外一种选择，即将一个团队从 A 调到 B。为了区分这两种组织方式，允许每组投资者在有限菜单中选择一个方案，且总能选择不购买。方案 $r$ 的覆盖向量为 $d_{gr}\in\{0,1\}^n$，研究成本 $C_{gr}$ 可因投资者而异。对一组给定的资产私人研究价值 $q\in\mathbb R^n$，定义总体选择价值
+\begin{equation}
+ \mathcal U(q)=\sum_g\omega_g
+    \E\!\left[\max_{r}(d_{gr}^{\top}q-C_{gr})\right].
+ \label{eq:menu}
+\end{equation}
+外部选项有 $d_{g0}=0$、$C_{g0}=0$。设成本可积，在任意 $q$ 处最优方案几乎处处唯一。$\mathcal U$ 是仿射函数取最大值的期望，因此为凸函数。其梯度等于期望研究覆盖，均衡满足 $m=\nabla\mathcal U(Q(m,h))$。
+
+\begin{theorem}[研究可切换时的直接与间接响应]
+\label{prop:menu}
+菜单均衡的知情质量 $m$ 存在且唯一。若 $\mathcal U$ 在均衡研究价值附近二阶连续可微，令 $H=\nabla^2\mathcal U$，则给定成本时式 \eqref{eq:full} 的公开精度项及式 \eqref{eq:own}、\eqref{eq:cross} 仍然成立。菜单下 $H$ 依然半正定，非对角元则可为负。
+\end{theorem}
+
+例如，若所有投资者都在 A 与 B 中选一项研究，成本差 $C_{\mathrm A}-C_{\mathrm B}$ 的分布为 $F_\theta$，则 $m_{\mathrm A}=F_\theta(Q_{\mathrm A}-Q_{\mathrm B})$、$m_{\mathrm B}=1-m_{\mathrm A}$。以 $a=f_\theta(Q_{\mathrm A}-Q_{\mathrm B})$ 表示门槛处密度，若 $a>0$，有
+\begin{equation}
+ \frac{\partial m_{\mathrm B}}{\partial h_{\mathrm A}}
+   =\frac{a\,\ell_{\mathrm A}}{1+a(g_{\mathrm A}+g_{\mathrm B})}>0.
+ \label{eq:substitution}
+\end{equation}
+这与 A、B 通过共同采购覆盖时的符号相反。两种组织方式下，A 的研究都会缩减。B 获得的研究究竟变多还是变少，取决于研究退出是否同时撤掉 B 的覆盖，以及从 A 释放的研究能力能否转给 B。观察股票最初有多少分析师覆盖，甚至观察同一家机构是否同时发布两家公司的报告，仍不能区分这两种机制。
+
+\subsection{相关基本面与共同研究}
+\label{sec:correlated}
+
+基本面相关会多出一条传导路径。提高关于 A 的公开精度，可以直接帮助投资者估计 B。与此同时，共同购买的私人研究退出，减少了价格所揭示的私人信息。为比较两条路径，本节允许基本面任意相关，并设投资者只能选择购买同一套覆盖全部资产的信号，或不购买。
+
+公开信息给定后，支付向量的精度为 $H_0\succ0$。私人信号为支付向量加独立高斯误差，误差精度为 $K_0\succ0$。独立随机供给的协方差为 $\Omega\succ0$。令 $m$ 为共同采用质量，$c(m)$ 为成本分位数。新增公开信号观察非零方向 $a$ 上的支付，独立观测误差的精度为 $h$，因此公开精度矩阵为 $H(h)=H_0+haa^\top$。在 Admati \cite{admati} 的多资产含噪定价框架下，本设定的价格揭示精度 $J$、公众后验协方差 $V$ 和购买者后验协方差 $W$ 为
+\begin{equation}
+ J(m)=\left(K_0^{-1}+\frac{\gamma^2}{m^2}K_0^{-1}\Omega K_0^{-1}\right)^{-1},
+ \quad V=(H+J)^{-1},\qquad W=(H+K_0)^{-1}.
+ \label{eq:corrcov}
+\end{equation}
+
+\begin{theorem}[相关支付下的单一公开方向]
+\label{prop:correlated}
+设 $m$ 是内部均衡，且 $c$ 在门槛处可微。记 $v_a=a^\top Va$、$w_a=a^\top Wa$。则 $dm/dh<0$，且公开信号目标的估计方差满足 $dv_a/dh\le -v_aw_a<0$。对任意其他方向 $z$，
+\begin{equation}
+ \frac{d(z^\top Vz)}{dh}
+ =-(z^\top Va)^2
+  +\frac{v_a-w_a}{2\gamma c'(m)+\operatorname{tr}(VJ')}\, z^\top VJ'Vz .
+ \label{eq:corrresponse}
+\end{equation}
+\end{theorem}
+
+右端第一项由给定既有公开信息和价格后的协方差决定，表示新公开信号对另一支付组合的直接改善。第二项来自私人研究减少。直接改善很小时，共同研究缩减可以主导另一支付组合的估计误差。
+
+如果公开精度沿一般非零半正定矩阵 $D$ 提升，即 $H(s)=H_0+sD$，同一微分给出
+\[
+ \frac{dm}{ds}=-\frac{\operatorname{tr}(D(V-W))}{2\gamma c'(m)+\operatorname{tr}(VJ')},
+ \qquad
+ \frac{dV}{ds}=-VDV-\frac{dm}{ds}VJ'V .
+\]
+令 $A=V^{1/2}DV^{1/2}$、$M=V^{1/2}J'V^{1/2}$，则 $d\operatorname{tr}(DV)/ds=-\operatorname{tr}(A^2)-(dm/ds)\operatorname{tr}(AM)$。若 $A$ 的非零特征值全等于 $\lambda$，用 $\operatorname{tr}(A^2)=\lambda\operatorname{tr}(A)$、$\operatorname{tr}(AM)\le\lambda\operatorname{tr}(M)$ 及 $-dm/ds<\operatorname{tr}(A)/\operatorname{tr}(M)$ 得 $d\operatorname{tr}(DV)/ds<0$。这一条件取决于初始后验协方差。将各资产的原始公开精度乘以相同倍数并不足以保证它成立。
+
+\section{可复现的数值例子}
+
+以下例子用来展示理论允许哪些均衡结果。成本均匀分布，$\gamma=1$，所有输入均为合成设定。程序以一维精确最小化交替求解各组的参与，检查了均衡残差、不同起点的解、解析响应和中心差分的一致性。在两个基准情景中，各用每个资产 $750{,}000$ 次独立高斯抽样检验出清、后验均方误差和确定性等价增量。两组参数的最大均衡残差低于 $7\times 10^{-14}$，最大中心差分误差低于 $7\times10^{-9}$，抽样后验误差与解析值的最大相对差异低于 $0.29\%$。抽样得到的确定性等价增量最大绝对差异低于 $0.0012$ 个财富单位。
+
+\begin{table}[H]
+\centering
+\caption{A 的公开精度提高，B 的信息下降，C 的信息增加}
+\label{tab:chain}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+情景 & $x_{\mathrm{AB}}$ & $x_{\mathrm{BC}}$ & $\mse_{\mathrm A}$ & $\mse_{\mathrm B}$ & $\mse_{\mathrm C}$\\
+\midrule
+\ChainRows
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\small
+两组质量各为 $0.5$，研究成本均匀分布于 $[0.05,0.65]$。三资产的 $k_i$ 均为 $1.5$，$\tau_i$ 均为 $0.70$，基准公开精度均为 $0.75$。冲击将 $h_{\mathrm A}$ 提高到 $1.35$。$x_g$ 占全体投资者的比例，均方误差以支付单位的平方计量。
+\end{minipage}
+\end{table}
+
+表 \ref{tab:chain} 中第一组参与减少约 $4.52$ 个百分点，第二组增加约 $0.64$ 个百分点。B 同时失去第一组的一部分覆盖并得到第二组的新增覆盖，净结果是预测均方误差上升约 $2.49\%$。C 的预测均方误差下降约 $0.92\%$。同一冲击下，第一组的净研究盈余从 $0.07629$ 降到 $0.05818$，第二组从 $0.07629$ 升到 $0.07905$。图 \ref{fig:chain} 给出整个冲击区间的变化。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\linewidth]{chain_results.pdf}
+\caption{随着 A 的公开精度提高，研究参与与估计误差的变化}
+\label{fig:chain}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{两资产共同覆盖时，间接损失可以超过直接收益}
+\label{tab:bundle}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+情景 & $x_{\mathrm{AB}}$ & $\mse_{\mathrm A}$ & $\mse_{\mathrm B}$ & $\mse_{\mathrm A}+\mse_{\mathrm B}$\\
+\midrule
+\BundleRows
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\small
+单一研究组质量为 $1$，成本均匀分布于 $[0.70,1.10]$。$k=(1.00,0.30)$，$\tau=(1.40,0.15)$，基准公开精度为 $(0.50,0.05)$。冲击将 $h_{\mathrm A}$ 提高到 $0.60$，两资产使用同一支付计量单位，误差以等权加总。
+\end{minipage}
+\end{table}
+
+表 \ref{tab:bundle} 中 A 的估计误差下降，但 B 上升得更多，等权合计上升约 $1.90\%$。在同一设定中，若 AI 同时将该研究组的成本整体降低 $\BundleRelief$ 个财富单位，则公开精度提升后的研究参与恰好维持在原水平。这个例子说明，知道模型的文本解读能力提高了多少，仍不足以预测相邻市场的结果。
+
+\begin{table}[H]
+\centering
+\caption{在相同初始覆盖下，组织研究的方式决定跨资产响应的符号}
+\label{tab:menu}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+情景 & $m_{\mathrm A}$ & $m_{\mathrm B}$ & $\mse_{\mathrm A}$ & $\mse_{\mathrm B}$\\
+\midrule
+\MenuRows
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\small
+两资产的 $k_i=1.5$、$\tau_i=0.70$。基准公开精度均为 $0.75$，变化后 $h_{\mathrm A}=0.90$。共同采购成本均匀分布在宽度为 $0.60$ 的区间，以基准方案价值为中心，使双方起始知情质量均为 $0.50$。二选一时，成本分别为 $0.125+\theta/2$ 和 $0.125-\theta/2$，$\theta$ 均匀分布于 $[-0.15,0.15]$。在二选一情景的两个时期，两种研究的价值都高于各自的最高成本。
+\end{minipage}
+\end{table}
+
+\paragraph{相关性足以改变另一资产的响应方向。}
+取两只资产，基准 $V=v_0\begin{pmatrix}1&r\\r&1\end{pmatrix}$，$K_0=kI$、$J=jI$、$J'=gI$。校准不同 $r$ 下的成本水平，使基准采用率、成本斜率及两个边际估计方差相同。记 $t=(k-j)v_0$、$\eta=2\gamma c'(m)/(gv_0)$。由式 \eqref{eq:corrresponse}，提高 A 的公开精度后，B 的误差导数与下式同号：
+\[
+ [t+(1+\eta)t^2]r^4 + [2t-(2+\eta)(1+t)^2]r^2+t(1+t).
+\]
+当 $jv_0<1/2$ 时，任意 $|r|<1$ 都对应正定的 $H_0$。上式作为 $r^2$ 的二次式在零点取正、在一点取负，二次项系数为正，因此在 $(0,1)$ 有且仅有一个符号临界点。取 $v_0=0.65$、$k=1.5$、$\gamma=1$、供给标准差 $0.7$、$m=0.5$、$c'(m)=0.60$，得到 $|r|$ 的阈值约 $0.36118$。当 $r=0.20$、$0.45$，B 的估计误差导数分别约为 $0.03196$、$-0.02519$，A 的估计误差在两种情况下都下降。程序另用 120 组维度为 2 至 5 的合成正定矩阵核对式 \eqref{eq:corrresponse}，均衡中心差分与解析导数的协方差矩阵最大元素偏差为 $1.24\times10^{-9}$。
+
+\paragraph{同步提高公开精度可能先推高合计误差。}
+固定两只独立资产的公开精度为 $(0.10s,0.98s)$、私人精度均为 20、供给方差为 $(245,4995)$、$\gamma=1$。令成本分位数以 $c(0.5)=Q(0.5,1)$ 为中心，斜率为 $0.025$。在起点 $s=1$ 时，采用率为 $0.5$，两只股票的价格精度贡献为 $(0.40,0.02)$。若单独把 A 或 B 的公开精度按本身精度的比例增加，受冲击股票的局部误差导数都为负。同步提高 $s$ 时，误差导数分别为 $1.76686$ 和 $-0.95239$，等权误差上升。
+
+当 $s$ 从 1 增至 $1.1$，合计误差从 3 上升至 $3.08887$。解 $c(0)=Q(0,s)$，可得 $s$ 达到约 $2.36709$ 时，采用率降至零，合计误差为 $4.65568$。退出后，合计误差为 $(1/0.10+1/0.98)/s$，在 $s$ 约为 $3.67347$ 时回到基准值。该例中的所有公开精度都在上升，私人研究退出引起的损失可以在一段技术变化之后才由公开信息填补。
+
+\section{经验检验}
+
+\subsection{冲击、研究关系和可观察量}
+
+理想检验需要三组时间信息。第一，确定某项公开信息处理工具在哪些资产、文档类型或机构中先变得可用。工具部署日期比模型公开发布日期更接近实际采用。如果采用实际日期缺失，只能报告高、低暴露组的差异。第二，用冲击前若干季度的共同研究交易或覆盖关系构造 $B$ 的代理。适合的数据包括研究团队、付费数据库覆盖清单和稳定的共覆盖记录。卖方分析师共同覆盖可以提供可观测的市场联系，也会反映企业基本面联系。共同覆盖与价格的经验关系在 Muslu、Rebello 和 Xu \cite{muslu} 以及后续研究中已有讨论。第三，观察每个方案是否缩减或扩大，应优先使用研究报告数量、预测更新、调研记录或采购记录。只有股票价格时，研究参与变化只能间接推断。
+
+本文的主要结果是价格信息量。分别估计只用当时公开信息和加入同期价格路径后，对未来盈利意外或现金流的样本外误差 $R_{\rm pub}$ 与 $R_{\rm aug}$。后一误差的水平衡量联合预测的质量，差值衡量价格的预测收益。在本文的高斯设定下，市场从价格得到的附加精度为 $R_{\rm aug}^{-1}-R_{\rm pub}^{-1}$。例如，若公开精度从 1 提高到 2，价格附加精度一直是 1，误差差值仍会从 $0.5$ 降至约 $0.167$。若使用含独立噪声的支付代理，反推精度前需先扣除代理噪声方差。也可用两份支付代理交叉估计，但需假设给定支付与预测资料后，两份代理的测量误差均值均为零且相互不相关。固定公开基线的生成时点，并报告其覆盖的材料与模型。若基线只处理了部分公开信息，估出的价格增量也包含对公开材料的进一步解读。
+
+不同公司的公开精度不同时，先平均误差再取倒数会混入横截面的异质性。即使每家公司的价格附加精度固定，统一提高公开精度也可能使这一汇总统计下降。应固定样本构成和汇总权重，在同质组内先估计精度增量。公告后漂移可辅助区分在更早的可交易时点吸收信息与同向拥挤后的反转。公告跳跃比率可用于与既有研究比较，同时报告公告前和公告时的两个部分。
+
+同一份财报的新闻稿、监管披露和电话会有各自的时点。用 \href{https://historicaldata.net/stocks.html}{HistoricalData.net} 的公开分钟样本核查，特斯拉 2022 年 7 月财报的 \href{https://www.nasdaq.com/press-release/tesla-releases-second-quarter-2022-financial-results-2022-07-20}{Nasdaq 分发时点}为美东 16:07，\href{https://www.sec.gov/Archives/edgar/data/1318605/000156459022026048/0001564590-22-026048-index.htm}{EDGAR 接收}晚约 37 分钟。以前一根已结束的分钟线为标记，从两时点到次日开盘的相对 SPY 价格变化分别为 $-48$ 和 $+284$ 基点。分发时点提前一分钟时前者为 $+41$ 基点。这个时间差核查支持单独记录研究实际接收的渠道、材料时点与可成交价格。
+
+\subsection{怎样区分公告前剩余的信息与公告后的反应速度}
+
+固定一组可比公告和一个未来支付目标 $v$。设 $\mathcal G_-$ 为公告前的资料，公告内容中选定的标量信号为 $A=v+\xi$。例如，可先在同一行业内统一信号的单位和对目标的载荷。设 $\E[\xi\mid v,\mathcal G_-]=0$。令 $U=A-\E[A\mid\mathcal G_-]$ 为公告意外，$R_-=\E[(v-\E[v\mid\mathcal G_-])^2]$ 为公告前剩余预测误差。以 $P_-$ 表示公告前的风险调整价格，以 $P_t$ 表示公告后时点 $t$ 的同口径价格。用 $C_t=\E[(P_t-P_-)U]$ 衡量公告后的价格变化有多少沿公告意外的方向。
+
+令 $q$ 为较晚的基准时点，$\mathcal G_q\supseteq\mathcal G_-$ 且包含 $A$。若两时点的风险调整价格变化为 $\lambda(\E[v\mid\mathcal G_q]-\E[v\mid\mathcal G_-])+\eta$，$\lambda>0$ 为组内共同的价格载荷，且 $\E[\eta U]=0$，则
+\begin{equation}
+ C_q=\lambda R_-,\qquad S_t=C_t/C_q. \label{eq:ann-news-moments}
+\end{equation}
+因为 $U$ 可由 $\mathcal G_q$ 中的资料计算，条件期望的正交性给出 $\E[(\E[v\mid\mathcal G_q]-\E[v\mid\mathcal G_-])U]=\E[(v-\E[v\mid\mathcal G_-])U]$。再用公告误差的条件均值假设，右端为 $R_-$。基准时点可以包含其他新信息，等式也不要求正态性。
+
+若 $C_q>0$，$S_t$ 描述截至时点 $t$ 已出现的公告方向价格反应，占基准时点反应的比例。它可能高于 1，也可能为负。$C_q$ 的绝对大小只有在价格载荷已知时才可解释为误差。载荷未知但稳定时仍可比较同组的 $R_-$ 变化。可另用前述样本外预测误差交叉核对。只有进一步固定公告前的公开信息基线，才能把 $R_-$ 的变化和市场所揭示的私人精度联系起来。当公告噪声部分提前泄露时，等式右端还多出 $\lambda\E[(v-\E[v\mid\mathcal G_-])\xi]$，因此不能直接用基准矩反推 $R_-$。
+
+例如，取公开基线的误差方差为 1。两种高斯情景的公告前误差分别为 0.25 和 0.50，公告独立噪声方差分别为 0.75 和 0.50。首窗分别吸收基准公告方向反应的 $80\%$ 和 $40\%$，两种情景的首窗协方差同为 0.20。若两者叠加同分布、与公告意外独立的交易噪声，首窗价格变动与公告意外的联合分布也相同。每种情景用 75 万次独立抽样核对，首窗比例约为 $0.8001$ 和 $0.3998$。另一个反例让市场事前观察带额外噪声的公告副本，基准矩只为真实公告前误差的三分之一。
+
+经验上需用滚动样本外模型构造 $U$，并在固定公告类型和尺度下同时估计 $C_t$ 与 $C_q$。用多个较晚窗口及相邻非公告时段检查基准矩是否稳定，报告基准矩过小时的不确定性。公告诱发的同向资金流若仍与 $U$ 相关，也会改变此比率。此时需要报价、订单及独立支付预测辅助验证，不能只依据早窗反应判断信息生产。
+
+作为可测性检验，取 2021 至 2025 年 58 次美国 CPI 发布的季调环比首发值，减去克利夫兰联储在发布日前的最新预测。用 Coinbase 的 BTC/USD 分钟线计算各窗口收益。单独用总体 CPI 意外时，每高出预测 0.10 个百分点，首分钟和 30 分钟反应分别为 $-24.32$ 和 $-38.42$ 基点，首窗占比为 $63\%$，反演检验的近似 $95\%$ 置信集合为 $46\%$ 至 $170\%$。总体和核心 CPI 意外的样本相关系数为 0.895。联合回归下，两项各自的 30 分钟系数估计较弱，首窗占比均无有界置信集合。该检验展示了区分同一时点多个披露分项的难度。要由基准反应推断公告前误差，还需另行验证支付目标、价格载荷及市场事前预测。 \href{https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting}{联储预测}，\href{https://www.bls.gov/bls/news-release/cpi.htm}{BLS 公告}，\href{https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles}{Coinbase 分钟数据}。
+
+在同一联合回归中，也可以估计两个分项共同变化的价格反应。令 $U_h$、$U_c$ 为总体与核心 CPI 意外，改用 $(U_h+U_c)/2$ 与 $(U_h-U_c)/2$，两列的样本标准差分别为 0.194 和 0.046 个百分点。两项同时高于预测 0.10 个百分点时，首分钟和 30 分钟反应分别估计为 $-24.03$ 和 $-35.12$ 基点，首窗占比为 $68\%$。允许相隔至多三次发布的误差相关后，首窗占比的置信集合无界。两项反向变化时的占比也无界。该探索性结果说明，在多个分项同时发布的场合，式 \eqref{eq:ann-news-moments} 的实证对应量需注明在哪个公告方向上计算，并检验该方向的基准反应强度。
+
+\paragraph{多种价格与公告分项。}
+设未来支付是 $d$ 维向量，公告为 $A=Dv+\xi$，价格变化向量为 $\Delta P_{q,g}=\Lambda(M_{q,g}-M_{-,g})+\eta_g$，组别 $g=0,1$。$M_{q,g}$ 与 $M_{-,g}$ 分别为两时点的条件预测，$U_g$ 为公告意外向量。令 $\Sigma_g$ 为组内公告前预测误差协方差，假定正定。沿用上面的条件均值、价格噪声正交性和基准时点信息条件，逐项投影给出 $C_g=\E_g[\Delta P_{q,g}U_g^\top]=\Lambda\Sigma_gD^\top$。若价格载荷 $\Lambda$ 和披露载荷 $D$ 在两组都相同且满列秩，则即使载荷未知，仍有
+\begin{equation}
+C_0^+C_1=(D^\top)^+\Sigma_0^{-1}\Sigma_1D^\top,
+\end{equation}
+其中 $+$ 为 Moore--Penrose 伪逆。满秩因子的伪逆公式由两侧乘积的正交投影及伪逆定义得到。令 $T=D^\top$，上式在 $T$ 的行空间上经 $T$ 与 $\Sigma_0^{-1}\Sigma_1$ 相似。故其非零特征值给出两个误差协方差的广义特征值。最小值和最大值分别是同一个支付组合的误差方差比 $a^\top\Sigma_1a/(a^\top\Sigma_0a)$ 在 $a\ne0$ 上的极值。
+
+一个有两项支付、三种价格与三个分项的例子里，最小和最大方差比为 0.582 和 2.254，从每组 75 万个模拟事件的价格矩恢复为 0.581 和 2.260。若只观察一种价格，沿其载荷的零空间增加支付预测误差，公告价格矩可以完全不变。若允许价格载荷随组变化，第二组使用 $\Lambda\Sigma_1\Sigma_0^{-1}$ 和基准组的误差协方差，也得到同一个 $C_1$。实证中需要核对有效秩及前后载荷的可比性，才能将相对预测误差的变化用于检验研究退出。
+
+\subsection{分批披露时，终点价格不能识别信息进入的先后}
+
+前一小节的比率围绕一项事先定义的公告意外计算。当声明和记者会等信息依次公开时，整场净变动同时包含多次更新。即使有独立的终值观测，净变动也不能恢复在各阶段分别吸收了多少信息。
+
+\begin{theorem}[两阶段信息量的识别范围]\label{prop:staged-timing}
+令 $v$ 为平方可积的支付向量，$\mathcal F_0\subseteq\mathcal F_1\subseteq\mathcal F_2$ 为两阶段披露前后的信息集，$M_j=\E[v\mid\mathcal F_j]$ 为相同风险调整口径下的价格。记
+\[
+ \Sigma=\E[(M_2-M_0)(M_2-M_0)^\top],\qquad
+ Q=\E[(M_1-M_0)(M_1-M_0)^\top].
+\]
+第一阶段降低的支付误差协方差等于 $Q$，且 $0\preceq Q\preceq\Sigma$。给定任意正定 $\Sigma$ 和半正定 $\Omega$，可固定同一个 $(M_0,M_2,v)$ 联合高斯分布及终点误差协方差 $\Omega$，而使 $Q$ 取遍上述范围。
+\end{theorem}
+\begin{proof}
+令 $D_1=M_1-M_0$、$D_2=M_2-M_1$，由塔式法则 $\E[D_2\mid\mathcal F_1]=0$。两阶段增量正交，所以 $\Sigma=Q+\E[D_2D_2^\top]$。又因 $v-M_1$ 与 $D_1$ 正交，展开 $v-M_0=(v-M_1)+D_1$ 即得第一阶段误差协方差的降幅。为证明范围可达，取独立的中心高斯向量 $X_1,X_2,\varepsilon$，其协方差分别为 $Q,\Sigma-Q,\Omega$，允许边界上的退化分布。令 $v=X_1+X_2+\varepsilon$，逐阶段只公布 $X_1$ 和 $X_2$。此时 $M_0=0$、$M_1=X_1$、$M_2=X_1+X_2$。$(M_2,v)$ 的块协方差为
+$\left(\begin{smallmatrix}\Sigma&\Sigma\\\Sigma&\Sigma+\Omega\end{smallmatrix}\right)$，与 $Q$ 无关。
+\end{proof}
+
+对某个支付组合 $a$，第一阶段在两段总误差降幅中的比例是 $a^\top Qa/(a^\top\Sigma a)$。同一终点联合分布允许它从 0 到 1。这也说明，用全部公告窗口的价格变化和未来盈利验证终点评价，仍无法归因到哪一批信息。即使两阶段都立即吸收，涨跌也可能反向。在标量高斯构造中，令第一段占总方差的比重为 $\alpha$。如果用毛变动与净变动的平均值计算抵消比例，则
+\[
+ 1-\frac{\E|D_1+D_2|}{\E|D_1|+\E|D_2|}
+ = 1-\frac{1}{\sqrt{\alpha}+\sqrt{1-\alpha}}.
+\]
+当 $\alpha=1/2$ 时，抵消约 $29.3\%$。这一数值来自特定高斯构造，仅用于说明同一反应被净额压缩的可能量级。
+
+\paragraph{晚段意外应以届时已经公开的信息为基准。}
+若下一批信号为 $A_2$，可用 $U_2=A_2-\E[A_2\mid\mathcal F_1]$ 定义其意外。由于 $D_1$ 由 $\mathcal F_1$ 中的资料决定，$\E[D_1U_2^\top]=0$。若先用整场价格变化预测晚段变化，再把残差当作晚段意外，则会引入机械相关。用 $S,P$ 表示同一资产前后两段标量变动，$E=S+P$。令 $\widetilde P$ 是 $P$ 在常数项和 $E$ 上回归的残差。因 $\widetilde P$ 同时与 $E$ 和拟合值正交，
+\[
+ \operatorname{Cov}(S,\widetilde P)
+ =\operatorname{Cov}(E-P,\widetilde P)
+ =-\Var(\widetilde P).
+\]
+这个等式无需两段独立。即使两段为互相独立的有效价格创新，也会得到负的相关方向。实证上应从第一阶段真正可见的外部资料预测第二阶段信号。把当场净利率变化纳入回归可以研究同期解释力，但相应残差无法用作事前的晚段意外。
+
+\paragraph{议息会议的阶段抵消及样本外比较。}
+旧金山联储的 USMPD 可逐场匹配声明、记者会和整场窗口 \cite{acosta_fomc}。2023 年至 2026 年 10 月的 31 场排期会议中，标普 500 的两段对数收益在 15 场中反向，合并抵消了两段绝对涨跌总和的 $21.0\%$。逐场核对，两段之和等于整场变动。同一批会议中，一年期隔夜指数掉期两段的协方差为 $\operatorname{Cov}(S,P)=3.91$ 基点平方。用完整窗口构造残差后，$\operatorname{Cov}(S,\widetilde P)=-6.96$ 基点平方，符号反转来自投影。
+
+使用 2019 至 2022 年的 31 场会议拟合并冻结两个模型。基准模型以整场一年期掉期变化解释整场标普收益，扩展模型另加入记者会同期限掉期变化。留出期的样本外均方误差下降 $9.1\%$。仅对留出会议作四会议分块重抽，参考区间为 $[2.8\%,13.5\%]$。同时重抽训练会议并重新拟合后，参考区间为 $[-46.8\%,30.7\%]$。若改为在声明后预测尚未发生的记者会收益，使用前段标普变动的模型比仅用历史平均后段收益的基准多出 $12.0\%$ 均方误差。同期回归的改善不能作为可实时预测的交易收益。
+
+\paragraph{更精细的事前预期与更多价格。}
+以 Kalshi 阈值合约构造总体 CPI 的报价隐含预期 \cite{diercks_macro}。在 2026 年 11 次匹配公告中，将 BTC、ETH、LTC 的美元收益等权。第一分钟与第 30 分钟的公告意外协方差之比为 $72\%$。固定公告和成交价格，在各期可行的报价隐含均值内共同改变两窗的意外，比率落在 $60\%$ 至 $91\%$。把每个事件内三种资产配对，并计入不同公告的反应误差后，$95\%$ 比率集合无界。三种价格增加了观测维度，其首分钟收益的两两相关均超过 $0.90$。在先前的识别条件下，若希望知道基本面的不同成分各自何时进入价格，还要有足以区分支付方向的价格载荷，以及定义在各发布时点之前的独立预期。
+
+\paragraph{公告后的斜率与可执行进场时点。}
+在上述 11 次公告的同一篮子中，按 Kalshi 口径，总体 CPI 意外每高 0.10 个百分点，第 1 至第 30 分钟的对数收益估计减少 27.37 基点。若高于预期固定卖出、低于预期固定买入，按公告前的价格标记算至第 30 分钟，平均毛标记为 $+27.56$ 基点。若用第一分钟结束的价格作为进场价，则为 $-9.23$ 基点，分块参考区间为 $[-47.86,23.57]$。固定样本，允许预测市场隐含预期在各期报价界内变化，后一数值的范围为 $[-9.83,-1.11]$。同一时期的公开预期口径也出现负的第一分钟后平均毛标记。这里使用历史分钟收盘，公告前的价格只是衡量完整价格变化的基点。
+
+设 $U$ 为公告意外，$R$ 为第一分钟后收益，$Q=-\operatorname{sgn}(U)R$。因为 $UR=-|U|Q$，有
+\[
+-\operatorname{Cov}(U,R)=
+\mathbb E[|U|]\mathbb E[Q]+\operatorname{Cov}(|U|,Q)+\mathbb E[U]\mathbb E[R].
+\]
+市场预期下的三个样本矩分别为 $-0.39$、$1.44$ 和 $0.08$ 基点乘百分点。较大意外的反应可使幅度加权的斜率保留原方向，固定名义头寸的平均损益同时为负。去掉 7 月 14 日一场公告后，斜率从 $-27.37$ 改为 $+31.66$ 基点。用先前对照时段拟合的 BTC 套保比例构造 ETH 与 LTC 相对价格后，第一分钟入场的毛标记分别为 $+3.74$ 和 $+3.24$ 基点。假定单边 5 基点费用，两者净标记均为负。提高预测或公告解释精度后，还要单独检验信号生成时点、仓位规模及价格和交易的时间关系。
+
+\paragraph{一分钟以内的进场差异。}
+在同一批公告上取 Binance 的 BTC、ETH 等权秒级价格。按相同的市场预期口径，第 5、30、60 秒累计价格斜率为 $-31.62$、$-99.35$ 和 $-78.36$ 基点，第 30 分钟为 $-111.08$ 基点。单位均为每 0.10 个百分点意外。第 30 秒达到半小时估计的 89\%，后续反应有回移。若分别取延迟 1、5、10 秒后的首笔成交并在第 180 秒退出，单边 5 基点下的净标记为 $+35.42$、$+14.18$ 和 $+1.54$ 基点。第 10 秒用同秒内对持仓不利的成交价时为 $-5.07$ 基点。第 1 秒与第 5 秒的净差为 $+21.24$ 基点，扣除前一周同一时段差异后为 $+13.24$。按五组进场对照与两个退出时点计算的同时区间包含零，绝对策略收益的同时区间也包含零。秒线与分钟线均未提供订单深度或投资者收到消息的时间。 \href{https://www.bls.gov/schedule/2026/}{BLS 2026 年发布日历}，\href{https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md}{Binance 秒级行情接口}。
+
+\paragraph{成交量与退出期限。}
+同样的 11 次公告和前周窗口提供 51,630 条汇总成交。按主动方向逐笔回放，设两资产各投入 1 万 USDT，每笔使用同向历史成交量的至多 10\%，每次只在指定的进场秒成交。在市场预期口径下，第 1 秒进场平均完成目标的 95.35\%。第 180 秒只用一秒退出，未平部分平均占目标的 71.30\%。将退出延至第 185 秒末，未平部分降至 24.91\%，10 次非零信号中两腿完整进出的次数从 0 增至 4。单秒退出时，第 1 秒相对第 5 秒的净标记差为 $+25.33$ 基点，跨规模、份额与时点的同时区间为 $[-4.59,55.25]$。未平仓位按退出窗口末价估值。回放固定历史成交，缺少报价、排队和新增订单的冲击。\href{https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md\#compressedaggregate-trades-list}{Binance 汇总成交接口}。
+
+\paragraph{按退出容量事前定仓。}
+若两种入场时点持有相同数量，并按相同路径退出，净损益之差只取决于建仓价差和建仓费用。取每场两资产、两方向的最小退出容量，以前四场启动，再用历史中位数逐次设定预算。在预测市场口径下，后七场的一秒和六秒退出窗口分别支持平均 95.47 和 3,296.27 USDT 的两种入场共同仓位。第 1 秒相对第 5 秒的净差为每场 0.33 和 12.31 USDT，按共同名义额计分别为 34.79 和 37.34 基点。共同仓位由事后成交匹配。直接回放事前预算，六秒窗口下两种入场方式的已建仓位均能平掉，平均净差为 11.26 至 11.39 USDT，区间只反映部分成交价格的上下界。
+
+项目数据保留原始输入、校验值和固定公告时间。下列程序核查命题 \ref{prop:staged-timing} 及公告回放。实证核查均未观测机构采用 AI 的日期。
+\begin{quote}\small\ttfamily
+ \detokenize{python replicate.py --staged-disclosure}\\
+ \detokenize{python audit_fomc_communication.py}\\
+ \detokenize{python audit_cpi_cross_asset.py}\\
+ \detokenize{python audit_cpi_delayed_entry.py --output cpi-delay.json}\\
+ \detokenize{python audit_cpi_seconds.py --help}\\
+ \detokenize{python audit_cpi_trade_flow.py --help}\\
+ \detokenize{python audit_cpi_exit_budget.py --help}
+\end{quote}
+
+\subsection{公开研报能提供多细的覆盖关系}
+
+我们使用 Li \cite{lidata} 发布的东方财富股吧研报样本核查网络的可测性。原始文件有 $139{,}708$ 行。按报告链接去重，剔除同一链接对应日期冲突的 $86$ 个链接后，有 $139{,}531$ 份可区分的研报。文件提供机构署名、证券代码、标题和日期，缺少团队或分析师标识。2022 年 1 至 10 月样本中，按沪深常见 A 股代码筛选，规定一家机构至少发布两份研报才算重复覆盖。由此得到 $1{,}572$ 只有重复覆盖的股票和 $58$ 个机构署名。以是否有共同机构构造股票关系，计算直接共同覆盖，及两只股票无共同机构但存在中间股票的比例。
+
+\begin{table}[H]
+\centering
+\caption{机构署名构造的股票关联在两步内接近饱和}
+\label{tab:audit}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+覆盖条件 & 股票数 & 直接相连 & 仅两步相连 & 两步内合计\\
+\midrule
+至少两份报告 & 1,572 & 29.55\% & 70.15\% & 99.70\%\\
+至少三份报告 & 1,048 & 21.26\% & 77.86\% & 99.12\%\\
+至少两份，统一机构法律后缀 & 1,578 & 29.50\% & 70.20\% & 99.70\%\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\small
+使用 2022 年 1 至 10 月数据。分母是相应口径下有重复覆盖的全部无序股票对。主口径分母为 1,234,806。直接相连是共享至少一家机构。仅两步相连需要经同一中间股票连接。
+\end{minipage}
+\end{table}
+
+表 \ref{tab:audit} 显示，若按整个券商划分，简单排除两步以内潜在外溢几乎没有可用对照。这个结果是网络可测性的核查，关系稠密并不直接衡量真实冲击的大小。机构内部多个独立团队会被合并到同一个署名下，而且共同署名覆盖无法判断谁共用成本、谁可以调配研究资源。同月窗口中，2022 年重复覆盖的机构与股票组合有 $40.87\%$ 在 2023 年仍有重复覆盖，和前面两组年度转换的 $41.14\%$、$39.75\%$ 接近。平台收录与机构署名也会变化，因此这些统计用于选择数据粒度，未用于估计生成式 AI 的因果效应。
+
+
+进一步用固定行列边际的随机重排 \cite{strona} 保持每家券商和每只股票的覆盖数量，打散具体匹配。在 400 张重排网络中，两步以内相连的比例均值为 $99.79\%$，中间 $95\%$ 的范围为 $99.51\%$ 至 $99.97\%$。仅依靠覆盖数量形成的网络也近乎饱和，因此两步可达性不能单独判断哪些外溢具有实际分量。
+
+另取东方财富个股研报中心的作者级记录 \cite{eastmoney}。按 2022 年 1 至 10 月的券商覆盖广度分三档，每档按预先固定的散列顺序取 8 只股票。24 只股票在 2022 至 2025 年共有 1,118 份具有作者编号的唯一研报。在三种署名口径都满足重复覆盖条件的同一组 20 只股票中，比较 2022 年 1 至 10 月的 190 个无序股票对，见表 \ref{tab:authors}。
+
+\begin{table}[H]
+\centering
+\caption{固定股票样本后，共享来源的数量随署名粒度下降}
+\label{tab:authors}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+覆盖单位 & 直接共享来源 & 仅经中间股票相连\\
+\midrule
+券商 & 101 & 70\\
+同券商的同一分析师 & 6 & 0\\
+同券商且完全相同的作者集合 & 4 & 0\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\small
+每个覆盖单位须为对应股票发布至少两份报告。固定作者集合要求报告的全部作者编号相同。仅经中间股票相连一栏只在这 20 只股票中搜索路径。
+\end{minipage}
+\end{table}
+
+固定股票面板会漏掉由未入样股票连起的路径。为查看这种截断，取试样中重复覆盖最广的四家券商，扩取其 2022 年同一窗口的全部个股研报记录，共 6,288 份。对跨行业端点，要求两端没有达到覆盖门槛的共同作者，并要求组成边的每条作者与股票关系在前后两个五个月子窗口都出现。所得 8,270 条候选路径只涉及 12 只中间股票和 15 个按券商计的作者对。改用完全相同的共同署名定义边，全窗口得到的 176 条路径均经同一只中间股票。对共同署名也加上双窗要求后，四家券商均无合格路径。后续推断需估计有独立冲击的团队和中间股票的数量。署名仍需要与团队或合同记录核对，成员变化也会使完全一致的署名口径漏掉实际团队。
+
+
+\subsection{识别与反驳条件}
+
+可将实际分期部署前后的公告事件组成面板，用冲击前的固定网络区分直接暴露、同一研究方案的证券和隔一个重叠方案的证券。为了克制基本面外溢解释，可优先比较同行业暴露以外的共覆盖关系，并匹配营收相关性、供应链、共同机构持仓和对市场因子的暴露。若有充足样本，可限制在接近二分结构、冲击来源单一的局部网络。全网络上的符号检验需要模型估计，不能将所有二阶邻居一律归为同方向。分期事件用尚未采用或从未采用的可比组作为对照，展示事前趋势与安慰剂。若处理组和对照组通过同一研究组连通，统计对照也会被影响，应预先按网络暴露筛选。
+
+研究机制最有辨识度的预测是，直接受冲击资产的公开处理改善，覆盖该资产的共同采购组缩减，而竞争性重叠组扩张。未直接受益股票的公告前信息随可观察研究变化升降。同样的覆盖关系下，因共用固定成本形成的关联和因人员在资产之间调配形成的关联，应对同一冲击作出不同反应。可以用合同条款或团队变更记录区分两类关系。仅出现相邻资产联动而没有研究参与的相应变化时，模型机制得不到直接支持。若变化仅出现在存在直接供应链联系的资产，基本面传导解释更自然。若更快的价格反应随后反转，公告后速度的变化无法单独证明定价改善。实证还需报告可交易价格、成本和容量，才能讨论投资者实际可以获得的超额收益。
+
+更干净的检验是实验市场。先设定单资产、固定共同采购、重叠采购与可切换研究等处理组，同组内固定支付分布、噪声供给、私人信号和预算，只随机改变资产 A 所获公开信号的精度。以单场市场为随机化及统计推断单位。观察信息购买率和对终值的概率预测，可直接检验研究缩减、替代及外溢方向。实验用来辨认机制，外部效度由真实市场的研究覆盖关系和资金约束决定。
+
+\section{结论}
+
+AI 带来的公开信息处理改善会改变私人研究值得在哪些资产上做。对直接受冲击的资产，模型给出了总信息精度改善的下界。跨资产的响应取决于同一研究方案覆盖谁、还与哪些其他方案重叠。一个市场研究投入的减少可以让一个邻近市场损失信息，同时让替代研究者增加另一处的信息生产。量化研究参与和单个私人信号的经济价值也可以朝不同方向变化。
+
+在分批披露的市场，终点价格对支付的预测准确率与各阶段的信息进入速度应分别检验。用于识别较晚消息的意外基准，需要冻结在该消息公布之前。整场净价格变动和基于它构造的残差，会改变可识别的含义。
+
+研究网络的结果基于静态、价格接受者与独立基本面，研究范围可以固定也可以在已知菜单中切换。若所有购买者共用一套信号，直接改善还可以推广到相关基本面。其他资产的结果由它们对新公开信息与私人研究的相对依赖决定。公开研报没有工具采用强度与成交结果，因此不能估计 AI 已经使真实市场的定价或量化就业变化多少。在判断行业规模时，还需要观察风险承载、做市和执行等业务的需求、成本与利润。
+
+\appendix
+\section{交易均衡和私人信号的确定性等价}
+
+以下计算固定资产 $i$，省略下标，并给定公开信息。记偏离公开均值的价格为 $p$。已购信息者给定 $s$ 后，式 \eqref{eq:signal} 中价格的附加成分只揭示独立的供给，因此其后验均值和精度分别为 $ks/(h+k)$ 与 $h+k$。未购者从 $L$ 获得的后验均值和精度分别为 $jL/(h+j)$ 与 $h+j$。高斯条件下，一单位财富效用权重 $\gamma$ 对应的需求，等于期望超额支付除以条件方差与 $\gamma$ 的乘积。出清给出
+\begin{equation}
+ m[ks-(h+k)p]+(1-m)[jL-(h+j)p]=\gamma u,
+\end{equation}
+因而
+\begin{equation}
+ p=\frac{mk+(1-m)j}{h+mk+(1-m)j}L.
+\end{equation}
+当 $m>0$ 时，上式的系数严格为正，验证价格和 $L$ 含有相同信息。若 $m=0$，出清式为 $p=-\gamma u/h$，价格不揭示未来支付。在此均衡中一个无穷小的潜在购买者拥有 $s$ 与 $p$，仍使用相同的已购者后验。
+
+给定类型 $I\in\{\text{购},\text{未购}\}$ 的后验均值 $\nu_I$、方差 $z_I$，期末超额收入为 $q(v-p)$。选择最优头寸后，条件期望效用在忽略共有财富常数时等于
+\begin{equation}
+ -\exp\big(-(\nu_I-p)^2/(2z_I)\big).
+\end{equation}
+因为 $p$ 对所有类型可见，条件期望误差 $v-\nu_I$ 与 $\nu_I-p$ 正交。后一变量是居中的正态随机变量，方差等于 $\Var(v-p)-z_I$。利用居中正态的二次指数期望，事前效用为
+\begin{equation}
+ -\sqrt{\frac{z_I}{\Var(v-p)}}.
+\end{equation}
+两类投资者之间的确定性等价差为 $(2\gamma)^{-1}\log(z_{\text{未购}}/z_{\text{购}})$，代入 $z_{\text{购}}=1/(h+k)$ 和 $z_{\text{未购}}=1/(h+j)$ 得式 \eqref{eq:value}。跨资产独立性使事前效用因子相乘，取对数后确定性等价相加。
+
+\section{研究参与均衡}
+
+\begin{proof}[命题 \ref{prop:unique} 的证明]
+$F_g^{-1}$ 在 $[0,1]$ 上连续且严格递增，故其积分严格凸。$j_i(t)$ 非减，因此 $Q_i(t,h_i)$ 非增，其负积分为凸函数。与线性函数 $(Bx)_i$ 复合保持凸性。目标函数为紧盒子上的连续严格凸函数，有唯一最小值。第 $g$ 维偏导等于 $F_g^{-1}(x_g/\omega_g)-b_g-(B^\top Q)_g$，在内部必须为零，在下边界或上边界分别非负或非正。这与式 \eqref{eq:eq} 等价，故采用均衡存在且唯一。
+\end{proof}
+
+\section{局部比较静态}
+
+\begin{proof}[命题 \ref{prop:matrix} 的证明]
+微分式 \eqref{eq:eq} 得
+\[
+ dx=D\big(-B^\top G_m\,dm-B^\top L_h\,dh+db\big),\qquad dm=B\,dx.
+\]
+由矩阵乘积的非零特征值关系，$I+HG_m$ 可逆，因为 $G_m^{1/2} H G_m^{1/2}$ 半正定。也可由行列式恒等式直接得到同一结果。隐函数定理给出式 \eqref{eq:full}。矩阵平方根表达为
+\[
+ K=H^{1/2}(I+H^{1/2}G_mH^{1/2})^{-1}H^{1/2}.
+\]
+它对称且半正定。令 $M=G_m^{1/2}H G_m^{1/2}$，则
+$G_m^{1/2}K G_m^{1/2}=(I+M)^{-1}M$，其特征值均在 $[0,1)$。于是 $g_j K_{jj}\le 1$。如果 $g_j=0$ 则 $j_j'=0$，直接精度导数为 $1$。否则 $j_j'\ell_j/g_j=(k_j-j_j)/(h_j+k_j)<1$。合并这两个情况，得到式 \eqref{eq:own}。最后微分 $T_i=h_i+j_i(m_i)$ 与 $\mse_i=1/T_i$，得到式 \eqref{eq:cross} 和式 \eqref{eq:aggregate}。
+\end{proof}
+
+\begin{proof}[命题 \ref{prop:menu} 的证明]
+在固定 $q$ 处，几乎处处唯一的最优方案在其最优性严格保持的邻域内给出梯度 $d_{gr}$。价格变动方向上差商以有限的覆盖向量范数为界，因此可在期望内求导，且由同样的有界收敛论证梯度连续。$\nabla\mathcal U$ 的值位于 $[0,1]^n$，与 $Q$ 复合得到该盒子的连续自映射，由 Brouwer 不动点定理存在均衡。若 $m$、$\widehat m$ 是两组均衡，凸函数梯度的单调性给出
+\[
+ (m-\widehat m)^\top
+   (Q(m,h)-Q(\widehat m,h))\ge 0 .
+\]
+由于所有 $Q_i$ 对 $m_i$ 严格递减，当 $m\ne\widehat m$ 时左侧严格为负，矛盾。若 $\mathcal U$ 二阶连续可微，微分均衡给出 $(I+HG_m)dm=-HL_h\,dh$。只用 $H$ 半正定的矩阵论证与命题 \ref{prop:matrix} 相同。最后，由 $m_{\mathrm A}=F_\theta(Q_{\mathrm A}-Q_{\mathrm B})$ 和 $dm_{\mathrm B}=-dm_{\mathrm A}$ 直接求导，得到式 \eqref{eq:substitution}。
+\end{proof}
+
+\section{竞争网络与高精度极限}
+
+\begin{proof}[命题 \ref{prop:parity} 的证明]
+将 $B,D$ 限制在 $a_g>0$ 的组上，并固定 $b$。按组写出响应：
+\[
+ (D^{-1}+B^\top G_mB)\, dx=-B^\top L_h\,dh.
+\]
+记左侧矩阵为 $A$，它正定，非对角元非负。只冲击 $h_j$ 时，右侧仅在 $g_0$ 处非零，并且为负。连通分量以外的响应为零。对 $g_0$ 的分量，引入对角符号矩阵 $S$，偶数距离取 $+1$，奇数距离取 $-1$。二分性给出 $SAS$ 的非对角元非正。令 $D_0=\diag((SAS)_{gg})$，并写 $SAS=D_0^{1/2}(I-N)D_0^{1/2}$。$N$ 对称、元素非负，且 $I-N$ 正定。非负矩阵的谱半径等于其在实数轴上的最大特征值，因此 $\rho(N)<1$，有 $(I-N)^{-1}=\sum_{r=0}^{\infty}N^r$。对于连通图中任一组与 $g_0$，至少有一项沿一条路径给出严格正的矩阵元。将符号矩阵乘回，得到增减交替。
+\end{proof}
+
+\begin{proof}[命题 \ref{prop:scaling} 的证明]
+在 $m_i\in[0,1]$ 上，$k_i-j_i(m_i)$ 有严格正的下界，因为 $\tau_i>0$。由式 \eqref{eq:value} 得在该区间一致成立的极限：
+\[
+ sQ_i(m_i,s\bar h_i)\ \longrightarrow\
+        \frac{k_i-j_i(m_i)}{2\gamma\bar h_i}.
+\]
+每个非空方案的研究价值都夹在两个正的常数乘以 $s^{-1}$ 之间。于是，当 $\alpha_g<1$ 时，成本支撑下界最终高于任何可能的方案价值。当 $\alpha_g>1$ 时，成本支撑上界最终低于任何可能的方案价值。对于 $\alpha_g=1$ 的组，在边界组固定后，把各 $Q_i$ 换成上述极限后得到与式 \eqref{eq:eq} 同型的条件方程。极限价值连续且随 $m_i$ 非增，因而命题 \ref{prop:unique} 的严格凸论证给出唯一解。紧性和一致收敛保证任何均衡子序列的极限满足这一方程，从而原序列收敛。最后，由成本非负，$\mathcal R_g$ 夹在零与该组质量乘以方案总价值之间，上界为 $O(s^{-1})$。
+\end{proof}
+
+\section{相关支付下的共同研究}
+\label{app:correlated}
+
+\begin{proof}[命题 \ref{prop:correlated} 的证明]
+从给定公开均值的偏离出发。记私人信号为 $s$、供给为 $u$、价格为 $p$。对 $m>0$，定义 $L=s-\gamma K_0^{-1}u/m$。条件高斯更新给出公众精度 $H+J$，购买者给定 $s$ 后只从价格中观察到独立的供给噪声，精度为 $H+K_0$。以这两种精度计算最优需求并出清，可得
+\[
+ p=[H+mK_0+(1-m)J]^{-1}[mK_0+(1-m)J]L .
+\]
+两矩阵都可逆，验证了给定价格等价于给定 $L$。当 $m=0$ 时取 $J=0$，价格仅揭示供给。
+
+记 $S=\operatorname{Var}(v-p\mid\text{公开信息})$。投资者的条件最优指数效用对其条件超额支付均值积分，得到与 $\sqrt{\det(V)/\det(S)}$ 或 $\sqrt{\det(W)/\det(S)}$ 成比例的负值。这里使用了条件均值的高斯分布，其协方差分别为 $S-V$ 和 $S-W$。因此购买的确定性等价增量为
+\[
+ Q(m,H)=\frac{\log\det(H+K_0)-\log\det(H+J(m))}{2\gamma}.
+\]
+矩阵 $J'(m)$ 对 $m>0$ 正定，所以 $Q$ 随 $m$ 下降。对 $c(m)=Q(m,H(h))$ 微分，得
+\[
+ \frac{dm}{dh}=-\frac{v_a-w_a}{2\gamma c'(m)+\operatorname{tr}(VJ')}.
+\]
+因 $K_0-J\succ0$，分子严格为正。对 $V$ 微分即得式 \eqref{eq:corrresponse}。半正定矩阵 $V^{1/2}J'V^{1/2}$ 的最大特征值不超过其迹，故 $a^\top VJ'Va\le v_a\operatorname{tr}(VJ')$，代入式 \eqref{eq:corrresponse} 给出 $dv_a/dh\le-v_aw_a$。若采用率在边界保持不变，直接效应为 $-v_a^2$。
+\end{proof}
+
+两资产例子使用 $W=(V^{-1}+(k-j)I)^{-1}$，给出 $w_a/v_0=[1+t(1-r^2)]/[(1+t)^2-t^2r^2]$，其中 $a=(1,0)^\top$。把该比率和 $z=(0,1)^\top$ 代入式 \eqref{eq:corrresponse}，乘以正数 $(2+\eta)[(1+t)^2-t^2r^2]/v_0^2$ 后即得正文的多项式。
+
+\clearpage
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\setlength{\parsep}{0pt}
+\setlength{\parskip}{0pt}
+\small
+\bibitem{grossman} Grossman, S. J., and Stiglitz, J. E. (1980).
+ On the impossibility of informationally efficient markets.
+ \emph{American Economic Review}, 70(3), 393--408.
+ \href{https://www.pims.math.ca/files/Grossman_Stiglitz1980.pdf}{全文}
+\bibitem{veldkamp} Veldkamp, L. L. (2006).
+ Information markets and the comovement of asset prices.
+ \emph{Review of Economic Studies}, 73(3), 823--845.
+ \href{https://doi.org/10.1111/j.1467-937X.2006.00397.x}{DOI}
+\bibitem{goldstein} Goldstein, I., and Yang, L. (2019).
+ Good disclosure, bad disclosure.
+ \emph{Journal of Financial Economics}, 131(1), 118--138.
+ \href{https://finance.wharton.upenn.edu/~itayg/Files/goodbaddisclosure-published.pdf}{全文}
+\bibitem{davis} Davis, D., Korenok, O., and Lightle, J. (2025).
+ The effects of public disclosures and information acquisition on price informativeness in a multi-attribute asset market.
+ \emph{Journal of Behavioral and Experimental Finance}, 47, 101084.
+ \href{https://doi.org/10.1016/j.jbef.2025.101084}{DOI}
+\bibitem{bramoulle} Bramoullé, Y., Kranton, R., and D'Amours, M. (2014).
+ Strategic interaction and networks.
+ \emph{American Economic Review}, 104(3), 898--930.
+ \href{https://doi.org/10.1257/aer.104.3.898}{DOI}
+\bibitem{bimpikis} Bimpikis, K., Ehsani, S., and İlkılıç, R. (2019).
+ Cournot competition in networked markets.
+ \emph{Management Science}, 65(6), 2467--2481.
+ \href{https://doi.org/10.1287/mnsc.2018.3061}{DOI}
+\bibitem{dugast} Dugast, J., and Foucault, T. (2025).
+ Equilibrium data mining and data abundance.
+ \emph{Journal of Finance}, 80(1), 211--258.
+ \href{https://doi.org/10.1111/jofi.13397}{全文}
+\bibitem{weller} Weller, B. M. (2018).
+ Does algorithmic trading reduce information acquisition?
+ \emph{Review of Financial Studies}, 31(6), 2184--2226.
+ \href{https://academic.oup.com/rfs/article-abstract/31/6/2184/4708266}{期刊页面}
+\bibitem{mcclure} McClure, C. G., Shi, S. X., and Watts, E. M. (2025).
+ Information acquisition costs and price informativeness: Global evidence.
+ \emph{Review of Accounting Studies}, 30, 2468--2507.
+ \href{https://doi.org/10.1007/s11142-025-09906-3}{全文}
+\bibitem{xiang} Xiang, C., Qiu, Y., and Li, Z. (2026).
+ Generative AI adoption and information acquisition in capital markets: Evidence from a quasi-natural experiment in China.
+ \emph{Finance Research Letters}, 110, 110639.
+ \href{https://doi.org/10.1016/j.frl.2026.110639}{DOI}
+\bibitem{cheng} Cheng, Q., Lin, P., and Zhao, Y. (2025).
+ Does generative AI facilitate investor trading? Early evidence from ChatGPT outages.
+ \emph{Journal of Accounting and Economics}, 80(2--3), 101821.
+ \href{https://doi.org/10.1016/j.jacceco.2025.101821}{DOI}
+\bibitem{muslu} Muslu, V., Rebello, M., and Xu, Y. (2014).
+ Sell-side analyst research and stock comovement.
+ \emph{Journal of Accounting Research}, 52(4), 911--954.
+ \href{https://doi.org/10.1111/1475-679X.12057}{DOI}
+\bibitem{lidata} Li, J. (2026).
+ Dataset of financial analyst reports and firm announcement from Eastmoney's Guba forum (2005--2023).
+ \emph{Mendeley Data}, Version 1.
+ \href{https://doi.org/10.17632/tf3cc4bv7p.1}{数据}
+\bibitem{admati} Admati, A. R. (1985).
+ A noisy rational expectations equilibrium for multi-asset securities markets.
+ \emph{Econometrica}, 53(3), 629--657.
+ \href{https://doi.org/10.2307/1911659}{DOI}
+\bibitem{strona} Strona, G., Nappo, D., Boccacci, F., Fattorini, S., and San-Miguel-Ayanz, J. (2014).
+ A fast and unbiased procedure to randomize ecological binary matrices with fixed row and column totals.
+ \emph{Nature Communications}, 5, 4114.
+ \href{https://doi.org/10.1038/ncomms5114}{DOI}
+\bibitem{wangllm} Wang, J. (2026).
+ Large language models, price discovery, and synchronized trading.
+ \emph{HKIMR Working Paper}, No. 12/2026.
+ \href{https://www.aof.org.hk/docs/default-source/default-document-library/full-text-wp-no-12-2026.pdf}{全文}
+\bibitem{acosta_fomc} Acosta, M., Ajello, A., Bauer, M., Loria, F., and Miranda-Agrippino, S. (2026).
+ Financial market effects of FOMC communication: Evidence from a new event-study database.
+ \emph{Federal Reserve Bank of San Francisco Working Paper}, 2025-30.
+ \href{https://doi.org/10.24148/wp2025-30}{论文}，
+ \href{https://www.frbsf.org/research-and-insights/data-and-indicators/us-monetary-policy-event-study-database/}{USMPD 数据}
+\bibitem{diercks_macro} Diercks, A. M., Katz, J. D., and Wright, J. H. (2026).
+ Kalshi and the rise of macro markets.
+ \emph{Finance and Economics Discussion Series}, 2026-010.
+ \href{https://www.federalreserve.gov/econres/feds/kalshi-and-the-rise-of-macro-markets.htm}{论文}
++\bibitem{eastmoney} 东方财富。
+ 个股研报中心公开研报元数据。
+ \href{https://data.eastmoney.com/report/stock/}{数据入口}，访问于 2026 年 11 至 12 月。
+\end{thebibliography}
+\end{document}

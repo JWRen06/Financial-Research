@@ -1,0 +1,1607 @@
+{
+  "technology_order": [
+    "shared_strategy",
+    "specialized_strategy"
+  ],
+  "fixed_edge_fee_paths": {
+    "equal_own_impact": {
+      "impact": [
+        [
+          1.0,
+          0.7
+        ],
+        [
+          0.7,
+          1.0
+        ]
+      ],
+      "edge": [
+        1.0,
+        0.63
+      ],
+      "interior_total_quantity_sensitivity_to_shared_effective_edge": 0.5882352941176472,
+      "fees": [
+        {
+          "shared_fixed_cost": 0.16,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              1.122549019607843,
+              2.1568627450980395
+            ],
+            "quantity": [
+              0.4490196078431372,
+              0.215686274509804
+            ],
+            "total_quantity": 0.6647058823529413,
+            "fixed_research_outlay": 0.20117647058823526
+          },
+          "integer": [
+            {
+              "firms": [
+                0,
+                5
+              ],
+              "quantity": [
+                0.0,
+                0.525
+              ],
+              "total_quantity": 0.525,
+              "fixed_research_outlay": 0.05,
+              "net_profit_per_incumbent": [
+                null,
+                0.0010250000000000016
+              ],
+              "marginal_entrant_net_profit": [
+                -0.0020873879553740537,
+                -0.0019000000000000041
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "specialized_strategy": 0.0009712377168881979
+              },
+              "stable_if_incumbents_can_switch_technologies": false
+            },
+            {
+              "firms": [
+                1,
+                2
+              ],
+              "quantity": [
+                0.42191235059760956,
+                0.22310756972111553
+              ],
+              "total_quantity": 0.6450199203187251,
+              "fixed_research_outlay": 0.18,
+              "net_profit_per_incumbent": [
+                0.0180100315868002,
+                0.002444246916715607
+              ],
+              "marginal_entrant_net_profit": [
+                -0.06948790999483472,
+                -0.0026455586068774347
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.0032037815868001997,
+                "specialized_strategy": -0.06599811907747495
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.09,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              2.1503267973856204,
+              0.7843137254901978
+            ],
+            "quantity": [
+              0.6450980392156861,
+              0.07843137254901979
+            ],
+            "total_quantity": 0.7235294117647059,
+            "fixed_research_outlay": 0.20137254901960783
+          },
+          "integer": [
+            {
+              "firms": [
+                2,
+                0
+              ],
+              "quantity": [
+                0.6666666666666666,
+                0.0
+              ],
+              "total_quantity": 0.6666666666666666,
+              "fixed_research_outlay": 0.18,
+              "net_profit_per_incumbent": [
+                0.02111111111111111,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.027499999999999997,
+                -0.00047237345438960916
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.005656772266458875
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.04,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              4.0,
+              0.0
+            ],
+            "quantity": [
+              0.8,
+              0.0
+            ],
+            "total_quantity": 0.8,
+            "fixed_research_outlay": 0.16
+          },
+          "integer": [
+            {
+              "firms": [
+                3,
+                0
+              ],
+              "quantity": [
+                0.75,
+                0.0
+              ],
+              "total_quantity": 0.75,
+              "fixed_research_outlay": 0.12,
+              "net_profit_per_incumbent": [
+                0.0225,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                6.938893903907228e-18,
+                -0.00586312671636855
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.022972373454389607
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            },
+            {
+              "firms": [
+                4,
+                0
+              ],
+              "quantity": [
+                0.8,
+                0.0
+              ],
+              "total_quantity": 0.8,
+              "fixed_research_outlay": 0.16,
+              "net_profit_per_incumbent": [
+                6.938893903907228e-18,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.012222222222222218,
+                -0.008104935521397983
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.005863126716368557
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.02,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              6.0710678118654755,
+              0.0
+            ],
+            "quantity": [
+              0.8585786437626906,
+              0.0
+            ],
+            "total_quantity": 0.8585786437626906,
+            "fixed_research_outlay": 0.12142135623730951
+          },
+          "integer": [
+            {
+              "firms": [
+                6,
+                0
+              ],
+              "quantity": [
+                0.8571428571428571,
+                0.0
+              ],
+              "total_quantity": 0.8571428571428571,
+              "fixed_research_outlay": 0.12,
+              "net_profit_per_incumbent": [
+                0.0004081632653061204,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.004375,
+                -0.009639480852427496
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.009548537706796213
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.01,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              9.0,
+              0.0
+            ],
+            "quantity": [
+              0.9,
+              0.0
+            ],
+            "total_quantity": 0.9,
+            "fixed_research_outlay": 0.09
+          },
+          "integer": [
+            {
+              "firms": [
+                8,
+                0
+              ],
+              "quantity": [
+                0.8888888888888888,
+                0.0
+              ],
+              "total_quantity": 0.8888888888888888,
+              "fixed_research_outlay": 0.08,
+              "net_profit_per_incumbent": [
+                0.002345679012345678,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -1.734723475976807e-18,
+                -0.009975283283832645
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.01222163222645486
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            },
+            {
+              "firms": [
+                9,
+                0
+              ],
+              "quantity": [
+                0.8999999999999999,
+                0.0
+              ],
+              "total_quantity": 0.8999999999999999,
+              "fixed_research_outlay": 0.09,
+              "net_profit_per_incumbent": [
+                -1.734723475976807e-18,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.0017355371900826446,
+                -0.01
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.009975283283832643
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.0036,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              15.666666666666666,
+              0.0
+            ],
+            "quantity": [
+              0.94,
+              0.0
+            ],
+            "total_quantity": 0.94,
+            "fixed_research_outlay": 0.0564
+          },
+          "integer": [
+            {
+              "firms": [
+                15,
+                0
+              ],
+              "quantity": [
+                0.9375,
+                0.0
+              ],
+              "total_quantity": 0.9375,
+              "fixed_research_outlay": 0.054,
+              "net_profit_per_incumbent": [
+                0.0003062500000000001,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.0001397923875432524,
+                -0.01
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.01030625
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.0009,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              32.333333333333336,
+              0.0
+            ],
+            "quantity": [
+              0.97,
+              0.0
+            ],
+            "total_quantity": 0.97,
+            "fixed_research_outlay": 0.0291
+          },
+          "integer": [
+            {
+              "firms": [
+                32,
+                0
+              ],
+              "quantity": [
+                0.9696969696969697,
+                0.0
+              ],
+              "total_quantity": 0.9696969696969697,
+              "fixed_research_outlay": 0.0288,
+              "net_profit_per_incumbent": [
+                1.827364554637294e-05,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -3.49480968858131e-05,
+                -0.01
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.010018273645546373
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.0001,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              99.0,
+              0.0
+            ],
+            "quantity": [
+              0.99,
+              0.0
+            ],
+            "total_quantity": 0.99,
+            "fixed_research_outlay": 0.0099
+          },
+          "integer": [
+            {
+              "firms": [
+                98,
+                0
+              ],
+              "quantity": [
+                0.98989898989899,
+                0.0
+              ],
+              "total_quantity": 0.98989898989899,
+              "fixed_research_outlay": 0.0098,
+              "net_profit_per_incumbent": [
+                2.0304050607080986e-06,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                0.0,
+                -0.01
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.010002030405060707
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            },
+            {
+              "firms": [
+                99,
+                0
+              ],
+              "quantity": [
+                0.99,
+                0.0
+              ],
+              "total_quantity": 0.99,
+              "fixed_research_outlay": 0.0099,
+              "net_profit_per_incumbent": [
+                0.0,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -1.970395059307909e-06,
+                -0.01
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.01
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        }
+      ]
+    },
+    "unequal_own_impact": {
+      "impact": [
+        [
+          2.0,
+          0.8
+        ],
+        [
+          0.8,
+          0.5
+        ]
+      ],
+      "edge": [
+        1.0,
+        0.37
+      ],
+      "interior_total_quantity_sensitivity_to_shared_effective_edge": -0.8333333333333339,
+      "fees": [
+        {
+          "shared_fixed_cost": 0.16,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              0.0,
+              4.232590180780452
+            ],
+            "quantity": [
+              0.0,
+              0.5985786437626905
+            ],
+            "total_quantity": 0.5985786437626905,
+            "fixed_research_outlay": 0.042325901807804524
+          },
+          "integer": [
+            {
+              "firms": [
+                0,
+                4
+              ],
+              "quantity": [
+                0.0,
+                0.592
+              ],
+              "total_quantity": 0.592,
+              "fixed_research_outlay": 0.04,
+              "net_profit_per_incumbent": [
+                null,
+                0.000951999999999998
+              ],
+              "marginal_entrant_net_profit": [
+                -0.09742571395537057,
+                -0.002394444444444444
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "specialized_strategy": -0.09405103047091412
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.09,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              0.634255247445475,
+              2.7103775869113123
+            ],
+            "quantity": [
+              0.1345458559415541,
+              0.383305274256204
+            ],
+            "total_quantity": 0.5178511301977581,
+            "fixed_research_outlay": 0.08418674813920587
+          },
+          "integer": [
+            {
+              "firms": [
+                0,
+                4
+              ],
+              "quantity": [
+                0.0,
+                0.592
+              ],
+              "total_quantity": 0.592,
+              "fixed_research_outlay": 0.04,
+              "net_profit_per_incumbent": [
+                null,
+                0.000951999999999998
+              ],
+              "marginal_entrant_net_profit": [
+                -0.027425713955370565,
+                -0.002394444444444444
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "specialized_strategy": -0.024051030470914118
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.04,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              2.340271760057103,
+              0.4881553646890872
+            ],
+            "quantity": [
+              0.33096440627115087,
+              0.06903559372884914
+            ],
+            "total_quantity": 0.4,
+            "fixed_research_outlay": 0.09849242404917499
+          },
+          "integer": [
+            {
+              "firms": [
+                1,
+                2
+              ],
+              "quantity": [
+                0.1923728813559322,
+                0.288135593220339
+              ],
+              "total_quantity": 0.4805084745762712,
+              "fixed_research_outlay": 0.06,
+              "net_profit_per_incumbent": [
+                0.03401465096236713,
+                0.00037776501005458256
+              ],
+              "marginal_entrant_net_profit": [
+                -0.000241503028432552,
+                -0.0037456717451523546
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.026902150962367123,
+                "specialized_strategy": 0.004115196782533756
+              },
+              "stable_if_incumbents_can_switch_technologies": false
+            },
+            {
+              "firms": [
+                2,
+                0
+              ],
+              "quantity": [
+                0.3333333333333333,
+                0.0
+              ],
+              "total_quantity": 0.3333333333333333,
+              "fixed_research_outlay": 0.08,
+              "net_profit_per_incumbent": [
+                0.015555555555555552,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.00875,
+                -0.0013728095374892259
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.005076530612244895
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.02,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              4.0,
+              0.0
+            ],
+            "quantity": [
+              0.4,
+              0.0
+            ],
+            "total_quantity": 0.4,
+            "fixed_research_outlay": 0.08
+          },
+          "integer": [
+            {
+              "firms": [
+                3,
+                0
+              ],
+              "quantity": [
+                0.375,
+                0.0
+              ],
+              "total_quantity": 0.375,
+              "fixed_research_outlay": 0.06,
+              "net_profit_per_incumbent": [
+                0.01125,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                3.469446951953614e-18,
+                -0.005758310249307485
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.012622809537489225
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            },
+            {
+              "firms": [
+                4,
+                0
+              ],
+              "quantity": [
+                0.4,
+                0.0
+              ],
+              "total_quantity": 0.4,
+              "fixed_research_outlay": 0.08,
+              "net_profit_per_incumbent": [
+                3.469446951953614e-18,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.006111111111111109,
+                -0.007741790958492317
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.005758310249307489
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.01,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              6.0710678118654755,
+              0.0
+            ],
+            "quantity": [
+              0.4292893218813453,
+              0.0
+            ],
+            "total_quantity": 0.4292893218813453,
+            "fixed_research_outlay": 0.06071067811865476
+          },
+          "integer": [
+            {
+              "firms": [
+                6,
+                0
+              ],
+              "quantity": [
+                0.42857142857142855,
+                0.0
+              ],
+              "total_quantity": 0.42857142857142855,
+              "fixed_research_outlay": 0.06,
+              "net_profit_per_incumbent": [
+                0.0002040816326530602,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.0021875,
+                -0.009300561101122203
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.008954081632653063
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.0036,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              10.78511301977579,
+              0.0
+            ],
+            "quantity": [
+              0.45757359312880713,
+              0.0
+            ],
+            "total_quantity": 0.45757359312880713,
+            "fixed_research_outlay": 0.03882640687119285
+          },
+          "integer": [
+            {
+              "firms": [
+                10,
+                0
+              ],
+              "quantity": [
+                0.45454545454545453,
+                0.0
+              ],
+              "total_quantity": 0.45454545454545453,
+              "fixed_research_outlay": 0.036,
+              "net_profit_per_incumbent": [
+                0.0005322314049586779,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -0.000127777777777777,
+                -0.009959730440499671
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.010433601181502043
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.0009,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              22.570226039551585,
+              0.0
+            ],
+            "quantity": [
+              0.4787867965644036,
+              0.0
+            ],
+            "total_quantity": 0.4787867965644036,
+            "fixed_research_outlay": 0.020313203435596425
+          },
+          "integer": [
+            {
+              "firms": [
+                22,
+                0
+              ],
+              "quantity": [
+                0.4782608695652174,
+                0.0
+              ],
+              "total_quantity": 0.4782608695652174,
+              "fixed_research_outlay": 0.019799999999999998,
+              "net_profit_per_incumbent": [
+                4.517958412098293e-05,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -3.194444444444425e-05,
+                -0.01
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.010045179584120984
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        },
+        {
+          "shared_fixed_cost": 0.0001,
+          "specialized_fixed_cost": 0.01,
+          "relaxed": {
+            "firms": [
+              69.71067811865476,
+              0.0
+            ],
+            "quantity": [
+              0.49292893218813455,
+              0.0
+            ],
+            "total_quantity": 0.49292893218813455,
+            "fixed_research_outlay": 0.006971067811865476
+          },
+          "integer": [
+            {
+              "firms": [
+                69,
+                0
+              ],
+              "quantity": [
+                0.4928571428571428,
+                0.0
+              ],
+              "total_quantity": 0.4928571428571428,
+              "fixed_research_outlay": 0.006900000000000001,
+              "net_profit_per_incumbent": [
+                2.0408163265305977e-06,
+                null
+              ],
+              "marginal_entrant_net_profit": [
+                -8.133306883554903e-07,
+                -0.01
+              ],
+              "switch_profit_gain_by_previous_technology": {
+                "shared_strategy": -0.010002040816326531
+              },
+              "stable_if_incumbents_can_switch_technologies": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "single_strategy_shrinking_edge": {
+    "0.25": [
+      {
+        "fixed_cost": 0.01,
+        "gross_edge": 0.758946638440411,
+        "relaxed_firms": 6.58946638440411,
+        "relaxed_total_quantity": 0.658946638440411
+      },
+      {
+        "fixed_cost": 0.0001,
+        "gross_edge": 0.24,
+        "relaxed_firms": 23.0,
+        "relaxed_total_quantity": 0.22999999999999998
+      },
+      {
+        "fixed_cost": 1e-06,
+        "gross_edge": 0.0758946638440411,
+        "relaxed_firms": 74.8946638440411,
+        "relaxed_total_quantity": 0.0748946638440411
+      },
+      {
+        "fixed_cost": 1e-08,
+        "gross_edge": 0.024,
+        "relaxed_firms": 239.0,
+        "relaxed_total_quantity": 0.0239
+      }
+    ],
+    "0.5": [
+      {
+        "fixed_cost": 0.01,
+        "gross_edge": 0.24,
+        "relaxed_firms": 1.4,
+        "relaxed_total_quantity": 0.13999999999999999
+      },
+      {
+        "fixed_cost": 0.0001,
+        "gross_edge": 0.024,
+        "relaxed_firms": 1.4,
+        "relaxed_total_quantity": 0.014
+      },
+      {
+        "fixed_cost": 1e-06,
+        "gross_edge": 0.0024,
+        "relaxed_firms": 1.4,
+        "relaxed_total_quantity": 0.0013999999999999998
+      },
+      {
+        "fixed_cost": 1e-08,
+        "gross_edge": 0.00024,
+        "relaxed_firms": 1.4,
+        "relaxed_total_quantity": 0.00014
+      }
+    ],
+    "0.75": [
+      {
+        "fixed_cost": 0.01,
+        "gross_edge": 0.0758946638440411,
+        "relaxed_firms": 0.0,
+        "relaxed_total_quantity": 0.0
+      },
+      {
+        "fixed_cost": 0.0001,
+        "gross_edge": 0.0024,
+        "relaxed_firms": 0.0,
+        "relaxed_total_quantity": 0.0
+      },
+      {
+        "fixed_cost": 1e-06,
+        "gross_edge": 7.58946638440411e-05,
+        "relaxed_firms": 0.0,
+        "relaxed_total_quantity": 0.0
+      },
+      {
+        "fixed_cost": 1e-08,
+        "gross_edge": 2.4e-06,
+        "relaxed_firms": 0.0,
+        "relaxed_total_quantity": 0.0
+      }
+    ]
+  },
+  "sensitivity_grid": {
+    "cases": [
+      {
+        "edge": [
+          0.95,
+          0.3515
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            3
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          0.95,
+          0.3515
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            3
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          0.95,
+          0.3515
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            3
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          0.95,
+          0.37
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          0.95,
+          0.37
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          0.95,
+          0.37
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          0.95,
+          0.3885
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          0.95,
+          0.3885
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          0.95,
+          0.3885
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.0,
+          0.3515
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          1.0,
+          0.3515
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          1.0,
+          0.3515
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          1.0,
+          0.37
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.0,
+          0.37
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.0,
+          0.37
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.0,
+          0.3885
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.0,
+          0.3885
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.0,
+          0.3885
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            10,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.05,
+          0.3515
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          1.05,
+          0.3515
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          1.05,
+          0.3515
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": false
+      },
+      {
+        "edge": [
+          1.05,
+          0.37
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.05,
+          0.37
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.05,
+          0.37
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.05,
+          0.3885
+        ],
+        "cross_impact": 0.76,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.05,
+          0.3885
+        ],
+        "cross_impact": 0.8,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      },
+      {
+        "edge": [
+          1.05,
+          0.3885
+        ],
+        "cross_impact": 0.8400000000000001,
+        "before": [
+          [
+            0,
+            4
+          ]
+        ],
+        "after": [
+          [
+            11,
+            0
+          ]
+        ],
+        "tested_switch_stable_pairs": 1,
+        "all_pairs_more_firms": true,
+        "all_pairs_less_quantity": true,
+        "all_pairs_less_research_outlay": true
+      }
+    ],
+    "cases_with_switch_stable_pairs": 27,
+    "cases_satisfying_all_three": 18
+  }
+}

@@ -1,0 +1,306 @@
+\documentclass[UTF8,fontset=windows,11pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,geometry,graphicx,hyperref}
+\geometry{left=28mm,right=28mm,top=25mm,bottom=25mm}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=blue,urlcolor=blue,
+  pdftitle={公开信息与交易收益的上界}}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.10}
+\setlength{\textfloatsep}{13pt plus 2pt minus 3pt}
+\DeclareMathSizes{10}{10}{8}{6}
+\pagestyle{plain}
+\widowpenalty=10000
+\clubpenalty=10000
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begin{center}
+    {\LARGE\@title\par}
+    \vspace{0.9em}
+    {\normalsize\@date\par}
+  \end{center}
+  \vspace{0.6em}}
+\makeatother
+\newtheorem{theorem}{命题}
+\renewcommand{\proofname}{证明}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\title{\heiti 公开信息与交易收益的上界\\[4pt]
+  \large 给定价格发现目标的单轮、多资产与序列拍卖}
+\author{}
+\date{2026 年 12 月 3 日}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+当公开信息处理能力提高，交易者能从仍未进入价格的信息中赚取多少收益？在以条件期望结算的拍卖市场中，总净订单的预期交易收益为零，因此研究交易者的毛收益受外部订单损失约束。单资产、单轮且外部订单与支付不相关时，给定价格解释的支付方差比例 $x$，毛收益不超过支付与外部订单标准差的乘积乘以 $\sqrt{x(1-x)}$。多资产情形由支付与订单协方差的共同方向决定。给定序列拍卖结束时的预期剩余方差，本文给出可承诺政策的精确上界。加入二次执行成本后，净收益上界在公开精度很高时与私人信号能够解释的支付方差同阶。在固定执行期内拆单保留这一阶数。若另有最小订单，在高斯单轮的对称单调策略类中，净收益转为由罕见信号的正态尾部主导。
+\end{abstract}
+
+\noindent\textbf{关键词}\quad 价格发现，知情交易，公开信息，订单流，策略承诺
+
+\section{问题与定价环境}
+
+设两家机构都能用 AI 读懂同一份公开材料。一家还能取得独有观测，并把它转成交易订单。它能赚多少，同时取决于支付还有多不确定、它的订单会多快进入价格，以及市场上还有多少其他订单。本文先比较这些因素对交易毛收益的限制，再加入独立于信息定价的执行成本，比较净收益及拆单的价值。
+
+Kyle \cite{kyle} 的经典结果给出了正态支付和外部订单下，单个知情交易者与竞争性做市商的线性均衡。García del Molino 等 \cite{multikyle} 分析多个证券的相关支付与交叉价格冲击。Bernhardt 与 Boulatov \cite{commitment} 比较知情者能否在做市商定价前承诺交易规则，并给出单轮环境中何时承诺有价值的条件。这里先将可行性与策略最优分开。我们仅用条件期望定价给全部可行订单策略建立上界，再验证在什么环境中能取等，并给出两轮里不能承诺的反例。
+
+以下收益都定义为本轮净买入量乘其到期支付减成交价格。市场做市商只看到总订单及所属公开信息，按条件期望定价。外部订单表示纳入本分析的交易者以外的净需求，其中可以含流动性需求。外部订单与终值不相关的假设将在需要处明确写出。
+
+\section{单轮拍卖}
+
+先固定公开信息。设 $v$ 是到期支付，$Q$ 是研究交易者的总净订单，$U$ 是外部净订单，$Y=Q+U$ 是做市商所见的总订单。所有变量都有有限二阶矩。记 $p=\E[v\mid Y]$，$\sigma^2=\Var(v)$，$\tau^2=\Var(U)$，毛收益 $\Pi=\E[(v-p)Q]$。条件期望残差与 $Y$ 正交，所以
+\begin{equation}
+ \Pi=-\E[(v-p)U]=\Cov(p,U)-\Cov(v,U).
+ \label{eq:zero}
+\end{equation}
+这一步给出了收益的来源。模型内成交定价者平均不因总净订单赚取信息收益，研究交易者的收益等于外部订单支付的预期信息成本。
+
+\begin{theorem}[给定价格解释方差比例的上界]
+若 $\sigma,\tau>0$ 且 $\Cov(v,U)=0$，记 $x=\Var(p)/\sigma^2$。则 $x\in[0,1]$，且
+\begin{equation}
+ |\Pi| \le \tau\sigma\sqrt{x(1-x)}
+        \le \frac{\tau\sigma}{2}.
+ \label{eq:one}
+\end{equation}
+对于独立正态的 $v,U$，完全知情的交易者以适当线性规则下单，可以对任意 $0<x<1$ 取等。
+\end{theorem}
+
+\begin{proof}
+由 $\Cov(p,v)=\Var(p)$，从 $p$ 中减去 $x v$ 后的方差是 $\sigma^2x(1-x)$。又因 $\Cov(v,U)=0$，式 \eqref{eq:zero} 的收益等于 $\Cov(p-xv,U)$。对该协方差应用柯西不等式。取 $Q=\beta(v-\E v)$、$\beta=\tau\sqrt{x/(1-x)}/\sigma>0$，正态条件期望的价格更新系数为 $\lambda=\sigma^2\beta/(\beta^2\sigma^2+\tau^2)$，给出 $\Var(p)/\sigma^2=x$ 和 $\Pi=\lambda\tau^2$，与上界相等。
+\end{proof}
+
+当外部订单与支付相关时，改从 $p$ 减去 $v/2$。其方差恰为 $\sigma^2/4$。因此
+\begin{equation}
+ \Pi\le \tfrac12\bigl(\sigma\tau-\Cov(v,U)\bigr).
+ \label{eq:correlated}
+\end{equation}
+即使外部订单和支付相关，固定 $\tau$ 时仍有 $\Pi\le \sigma\tau$。如果支付方差为零，支付在交易前已知，毛收益为零。单轮的 $\sqrt{x(1-x)}$ 表明，无论价格完全不响应订单，还是已经完全反映终值，都无法在外部订单不含基本面信息的情况下产生正的总信息收益。
+
+\section{多个资产的风险方向}
+
+令 $v,Q,U$ 成为 $n$ 维向量，$V=\Cov(v)\succ0$、$S=\Cov(U)\succ0$，并保持 $p=\E[v\mid Q+U]$。把毛收益改为 $\Pi=\E[(v-p)^\top Q]$。
+
+\begin{theorem}[协方差上界]
+\begin{equation}
+ \Pi\le\frac12\left[
+ \tr\left((V^{1/2}SV^{1/2})^{1/2}\right)
+ -\tr(\Cov(v,U))\right].
+ \label{eq:multi}
+\end{equation}
+在 $v,U$ 独立正态且一个交易者知道完整支付向量时，上界可以达到，后验支付协方差为 $V/2$。
+\end{theorem}
+
+\begin{proof}
+令 $P$ 为在平方可积变量空间中对做市商信息的条件期望正交投影。将 $v,U$ 分别中心化并乘以 $V^{-1/2},S^{-1/2}$ 得到 $\bar v,\bar U$，两个向量各自的分量都正交归一。令 $A_{ij}=\E[((P-I/2)\bar v_i)\bar U_j]$。因为 $P$ 是正交投影，$P-I/2$ 的算子范数不超过 $1/2$。对任意单位向量 $a,b$，$a^\top \bar v,b^\top\bar U$ 的均方范数均为 1，于是 $|a^\top A b|\le1/2$。代入式 \eqref{eq:zero} 的向量形式和迹不等式，得
+\[
+ \Pi=\tr(V^{1/2} A S^{1/2})-\tfrac12\tr(\Cov(v,U))
+ \le \tfrac12\|S^{1/2}V^{1/2}\|_*-\tfrac12\tr(\Cov(v,U)).
+\]
+这里 $\|\cdot\|_*$ 是奇异值之和，等于式 \eqref{eq:multi} 中的平方根迹。
+
+令 $S^{1/2}V^{1/2}=LDR^\top$ 为奇异值分解。取知情订单 $Q=S^{1/2}LR^\top\bar v$，则标准化后的总订单为 $LR^\top\bar v+\bar U$，两项独立且都是标准正态向量。由正态条件期望，$A=RL^\top/2$，迹式取等，条件协方差减半。
+\end{proof}
+
+当两个协方差矩阵都对角且外部订单和支付不相关，上界为 $\frac12\sum_i \sqrt{V_{ii}S_{ii}}$。即使总订单方差相同，把订单移到支付已相当确定的资产方向，也能降低该界。这是业绩比较中用总成交量替代相关条件下外部净订单标准差的一个问题。
+
+\section{多轮拍卖与给定最终价格发现目标}
+
+考虑一只资产进行 $T$ 轮交易。初始公开信息固定，做市商所见信息为递增的 $\mathcal F_t$，其中包含每轮到当期为止的总订单。令 $p_t=\E[v\mid\mathcal F_t]$。在各轮交易之前，外部净订单 $U_t$ 与 $v$ 条件不相关，且其条件标准差为事先确定的 $\tau_t>0$。以下 $\sigma_0^2>0$ 为初始支付方差。令 $s_t=\E[(v-p_t)^2]/\sigma_0^2$ 表示交易至第 $t$ 轮后剩余的预期支付方差比例，$s_0=1$。
+
+\begin{theorem}[给定终点的收益上界]
+固定终点剩余方差比例 $s_T=q\in(0,1)$。总预期毛收益的上界是
+\begin{equation}
+ B_T(q)=\sigma_0
+ \max_{1=s_0\ge s_1\ge\cdots\ge s_T=q}
+  \sum_{t=1}^{T}\tau_t
+       \sqrt{\frac{(s_{t-1}-s_t)s_t}{s_{t-1}}}.
+ \label{eq:frontier}
+\end{equation}
+高斯支付、相互独立且与支付独立的高斯外部订单下，知道真实支付的交易者可以用预先承诺的线性规则达到该上界。此外，
+\begin{equation}
+ B_T(q)\le \sigma_0\sqrt{(1-q)\sum_{t=1}^T\tau_t^2}.
+ \label{eq:aggregate}
+\end{equation}
+固定 $q$ 和总方差 $\sum_t\tau_t^2$，当各轮最大方差份额趋于零时，式 \eqref{eq:aggregate} 逐渐取等。
+\end{theorem}
+
+\begin{proof}
+给定 $\mathcal F_{t-1}$，记 $\Delta_t=\Var(p_t\mid\mathcal F_{t-1})$、$D_t=\E[\Var(v\mid\mathcal F_t)\mid\mathcal F_{t-1}]$。方差分解给出本轮前条件支付方差等于 $\Delta_t+D_t$。由式 \eqref{eq:one}，条件毛收益至多为 $\tau_t f(\Delta_t,D_t)$，其中 $f(a,b)=\sqrt{ab/(a+b)}$，在任一参数为零时取连续值零。对 $a,b>0$，$ab/(a+b)$ 的 Hessian 为
+\[
+ -\frac{2}{(a+b)^3}
+  \begin{pmatrix}b^2&-ab\\-ab&a^2\end{pmatrix},
+\]
+故为凹函数。平方根递增且凹，$f$ 也联合凹。应用詹森不等式，并使用 $\E\Delta_t=\sigma_0^2(s_{t-1}-s_t)$ 和 $\E D_t=\sigma_0^2s_t$，得到式 \eqref{eq:frontier} 中对应的每轮项。
+
+在高斯构造中，对任意可行路径，设 $\sigma_{t-1}=\sigma_0\sqrt{s_{t-1}}$ 和 $x_t=(s_{t-1}-s_t)/s_{t-1}$，采用线性订单
+\[
+ Q_t=\frac{\tau_t}{\sigma_{t-1}}
+        \sqrt{\frac{x_t}{1-x_t}}(v-p_{t-1}).
+\]
+此时每段历史的条件方差保持相同，且每轮的单轮上界取等。因为 $q>0$，所有系数有限。若 $x_t=0$，当轮订单为零。将 $\sqrt{s_t/s_{t-1}}$ 以上界 1 代替，再对各轮应用柯西不等式，得式 \eqref{eq:aggregate}。
+
+记 $w_t=\tau_t^2/\sum_i\tau_i^2$。沿候选路径 $s_{t-1}-s_t=(1-q)w_t$，每轮 $\sqrt{s_t/s_{t-1}}$ 至少为 $\sqrt{q/(q+(1-q)\max_i w_i)}$。将这一共同因子提出，剩余和正是式 \eqref{eq:aggregate}。若 $\max_i w_i\to0$，给定 $q>0$ 时上下界之比趋于 1。
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\linewidth]{profit_frontier.pdf}
+\caption{最终定价误差与信息收益上界。初始支付方差与外部订单总方差都归一为 1，订单方差在各轮均分。有限轮曲线采用方差网格递推。左端为高斯线性构造在剩余比例趋零时的极限。}
+\label{fig:frontier}
+\end{figure}
+
+\subsection{订单波动随历史变化}
+
+若将 $\tau_t$ 改为在 $\mathcal F_{t-1}$ 已知、可随历史变化的条件标准差，式 \eqref{eq:frontier} 的逐项詹森步骤通常不再适用。较简单的上界仍成立，此时总方差改用 $\sum_t\E[\tau_t^2]$。理由是条件毛收益不超过 $\tau_t\sqrt{\Delta_t}$，对轮次和历史共同应用柯西不等式，并用价格鞅的方差分解，得到
+\[
+ \sum_t \E[\tau_t\sqrt{\Delta_t}]
+ \le \sqrt{\sum_t\E\tau_t^2}\sqrt{\sum_t\E\Delta_t}
+ =\sigma_0\sqrt{(1-q)\sum_t\E\tau_t^2}.
+\]
+条件不相关对这个界有实质作用。为看清它，设 $\E v=0$、$\Var(v)=\sigma_0^2$，取 $0<\rho<1$。令外部订单 $U_t=-\rho\tau_t v/\sigma_0+\epsilon_t$，其中 $\epsilon_t$ 相互独立，与 $v$ 独立，方差为 $(1-\rho^2)\tau_t^2$。若知情交易者下单 $Q_t=\rho\tau_t v/\sigma_0$，总订单只剩 $\epsilon_t$，价格始终为零。然而总毛收益为 $\rho\sigma_0\sum_t\tau_t$。给定相同的总订单方差，等分到 $T$ 轮会使这一收益与 $\sqrt T$ 成正比。这个构造满足条件期望定价。外部订单反复与同一终值相关，故不能在多轮中将这部分收益当作一次性的信息吸收。
+
+\subsection{允许交易者选择最终价格精度}
+
+若最终方差比例可自由选择，把未来各轮单位剩余支付标准差对应的收益上界记为 $b$。从最后一轮后的 $b=0$ 开始逆推。给定本轮解释方差比例的平方根 $r$，本轮和往后各轮合计不超过 $\sqrt{1-r^2}(b+\tau_t r)$。当未来条件方差依历史而随机变化时，平方根的凹性保证同一个上界。对 $0\le r\le1$ 最大化，得到
+\begin{equation}
+ r=\frac{2\tau_t}{b+\sqrt{b^2+8\tau_t^2}},
+ \qquad b_{\rm new}=\sqrt{1-r^2}(b+\tau_t r).
+ \label{eq:dp}
+\end{equation}
+逐轮应用前述高斯订单可使每步同时取等。固定总外部订单方差，分摊到更多轮次，式 \eqref{eq:aggregate} 给出的无终点限制上界为 $\sigma_0\sqrt{\sum_t\tau_t^2}$。先令最大方差份额趋零，再令 $q$ 趋零，说明这是该极限可逼近的收益。Kyle \cite{kyle} 给出正态线性均衡下的连续极限。本结果从任意满足定价条件的离散订单出发，在同一个外部方差总量下给出可比较的有限轮上界。
+
+\subsection{两轮高斯拍卖中的承诺与均衡}
+
+设两轮外部订单同方差且合计方差为 1，初始支付方差为 1。用 $r$ 表示首轮解释比例的平方根，$\lambda_1$ 为第一轮的线性价格更新系数，$\sigma_1$ 为该轮后支付标准差。若交易者不能承诺，第二轮按当时的均衡规则行动。给定真实终值和首轮价格 $p_1$，第二轮的条件期望收益为 $a(v-p_1)^2$，其中 $a=\tau_2/(2\sigma_1)$。第一轮针对给定的价格规则选择订单 $z$，其最优化包含
+\[
+ z(v-p_0-\lambda_1z) + a(v-p_0-\lambda_1 z)^2.
+\]
+去掉的是与 $z$ 无关的噪声贡献。由高斯定价，$\lambda_1=\sigma_0 r\sqrt{1-r^2}/\tau_1$，在均衡路径上 $\lambda_1 z=r^2(v-p_0)$。将它代入一阶条件，得 $1-2r^2=(\tau_2/\tau_1)r(1-r^2)$。同方差下，该方程在 $(0,1/\sqrt2)$ 有唯一根，且目标函数在该根所对应的价格斜率下严格凹。比较式 \eqref{eq:dp}，得到表 \ref{tab:eq}。
+
+\begin{table}[ht]
+\centering
+\caption{两轮高斯拍卖中的首轮定价与总收益}
+\label{tab:eq}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+交易规则 & 首轮解释方差比例 & 总预期收益\\
+\midrule
+不能承诺，逐期最优的线性均衡 & 0.30798 & 0.62055\\
+事先承诺，最大可行收益 & 0.35173 & 0.62231\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+承诺收益在这个例子里只增加约 $0.28\%$，首轮定价的解释比例则增加约 $4.38$ 个百分点。有限期取等策略不能一概当作逐期最优均衡。若进一步固定最终剩余方差，式 \eqref{eq:frontier} 允许直接比较。上述两轮条件下，要求最终剩余比例为 $0.05$、$0.25$ 和 $0.50$，相应的收益上界约为 $0.50365$、$0.61650$ 和 $0.59493$。图 \ref{fig:frontier} 将这一比较扩到更多轮次。
+
+\section{执行成本如何改变净收益上界}
+
+先看一轮。给定公开资料，令 $\mathcal H$ 为交易者可用的私有资料，包含下单所用的内部随机化。设 $M=\E[v\mid\mathcal H]$、$s^2=\Var(M)>0$。令订单 $Q$ 由 $\mathcal H$ 决定，外部流量 $U$ 与支付和私有资料独立，$\tau^2=\Var(U)>0$。由条件期望迭代，$p=\E[M\mid Y]$，交易者的预期毛收益仍为 $\E[(M-p)Q]$。令 $q=\sqrt{\Var(Q)}$。在成交价之外另收执行成本 $\kappa Q^2$，$\kappa>0$。这个成本可以刻画给定执行期内随速率上升的额外临时成本 \cite{almgren}。拍卖价格 $p$ 已包含价格从订单中学到的信息。
+
+\begin{theorem}[有额外执行成本的单轮上界]
+当 $0\le q\le\tau$ 时，毛收益绝对值不超过 $s q\tau^2/(q^2+\tau^2)$。所有可行订单的预期净收益不超过
+\begin{equation}
+ \max_{0\le z\le1}\left\{s\tau\frac{z}{1+z^2}-\kappa\tau^2 z^2\right\},
+ \qquad z=q/\tau .
+ \label{eq:net-cost}
+\end{equation}
+当 $M,U$ 独立正态，交易者可承诺线性订单时，两式取等。
+\end{theorem}
+
+\begin{proof}
+中心化后令 $R=Q-\E[Q\mid Y]$，$a=\E[R^2]$。因为 $Q+U=Y$，$R=-(U-\E[U\mid Y])$，故 $\E[RU]=-a$。将 $R$ 对 $U$ 线性投影并扣除投影，用 $M$ 与 $U$ 正交，得到
+\[
+ |\Pi|=|\E[MR]| \le s\sqrt{a(1-a/\tau^2)}.
+\]
+再用线性预测 $Y$ 的残差方差给 $a$ 作上界。因 $Q$ 和 $U$ 正交，此上界为 $q^2\tau^2/(q^2+\tau^2)$。若 $q\le\tau$，它至多为 $\tau^2/2$，代入上式即可。若 $q>\tau$，毛收益至多 $s\tau/2$，而成本严格高于 $\kappa\tau^2$。故这种订单的净收益上界低于在 $q=\tau$ 计算的值。订单均值只能增加 $\kappa\E[Q^2]$。对正态变量取 $Q=(q/s)(M-\E M)$，直接算条件期望价格得到两个上界等号。
+\end{proof}
+
+最优 $z$ 满足 $(1-z^2)/(1+z^2)^2=2\kappa\tau z/s$。左侧在 $[0,1]$ 严格下降，右侧严格上升。固定 $\tau,\kappa$，当 $s\to0$ 时，最优订单标准差 $q\sim s/(2\kappa)$，净收益上界 $\sim s^2/(4\kappa)$。若公开支付精度为 $h$，完全观察支付时 $s^2=1/h$。若私人观察为加独立正态噪声的支付，噪声精度固定为 $k$，则 $s^2=1/h-1/(h+k)$，净收益最优值在高公开精度下按 $h^{-2}$ 缩小。即使固定成本很小，它也可能在信息收益仍为正时高于可赚到的净收益。
+
+若交易者在高斯单轮中把做市商的线性报价规则视为给定，中心化后的最佳反应是 $Q=(M-\E M)/(2(\lambda+\kappa))$，其中 $\lambda=sq/(q^2+\tau^2)$ 为报价斜率。两式联立给出 $(1-z^2)/(1+z^2)=2\kappa\tau z/s$。对相同参数，均衡下单量大于式 \eqref{eq:net-cost} 的最优量，净收益低于可承诺上界。当 $s\to0$，两者有相同的一阶净收益 $s^2/(4\kappa)$。
+
+\paragraph{固定期限内拆单。}
+设同一份私人资料在下单开始前已获得，公开信息随后只通过订单更新。外部流量与这份资料及支付独立，各轮价格仍有 $p_t=\E[M\mid\mathcal F_t]$，额外成本为 $\kappa_t Q_t^2$。逐轮配方给出
+\begin{equation}
+ \Pi_{\rm net}\le \sum_t\frac{\E[(M-p_t)^2]}{4\kappa_t}
+                 \le\frac{s^2}{4}\sum_t\kappa_t^{-1}.
+ \label{eq:net-horizon}
+\end{equation}
+把执行期 $T$ 分成长度为 $\Delta_t$ 的区间，固定单位速率成本参数 $\eta>0$，取 $\kappa_t=\eta/\Delta_t$。此时上界是 $s^2 T/(4\eta)$，与区间数无关。
+
+在高斯构造中，令各外部订单相互独立，方差为 $\nu\Delta_t$，$\nu>0$。以 $p_0=\E M$ 为起点，每轮采用已承诺规则 $Q_t=(M-p_{t-1})/(2\kappa_t)$。设 $S_t=\Var(M\mid\mathcal F_t)$。正态更新给出 $S_t^{-1}=s^{-2}+\sum_{j\le t}\Delta_j/(4\eta^2\nu)$。本轮净收益为 $(2S_t-S_{t-1})/(4\kappa_t)$。由 $0\le s^2-S_t\le s^4T/(4\eta^2\nu)$，总收益与式 \eqref{eq:net-horizon} 最右侧之差至多为 $s^4T^2/(8\eta^3\nu)$。因而无论如何划分固定执行期，最优净收益的一阶上界都可达到。这个结论允许交易更细，但没有扩大执行总时间或改变单位速率成本。
+
+\section{最小订单怎样改变策略退出}
+
+若最小有效订单量为 $d>0$，则可行订单为 $Q=0$ 或 $|Q|\ge d$。额外成本设为 $c|Q|+\kappa Q^2$，其中 $c\ge0$ 为单位执行费、$\kappa>0$ 为二次成本参数。最小数量和最低名义金额是部分交易场所使用的约束 \cite{binancefilters}。这里取单轮拍卖前已知的 $d$，且将成本与订单引起的信息定价分开。令 $b=c+\kappa d$，表示采用最小订单时的每单位额外成本。
+
+如果交易者的支付预测 $M$ 落在一个长度为 $w$ 的有界区间内，条件价格 $p$ 也位于该区间。每个非零订单在每个状态的净收益都不超过 $(w-b)|Q|$。因此当 $w\le b$ 时，任意策略的最优净收益为零。这是充分退出条件，对分布的尾部形状和订单策略都没有额外要求。
+
+\begin{theorem}[正态信号与最小订单的尾部收益]
+令 $M\sim N(0,s^2)$，$U\sim N(0,\tau^2)$，二者独立，$\tau,d,c,\kappa$ 固定且 $\tau>0$。交易者可承诺任意平方可积的奇对称非减策略 $Q(M)$，遵守最小订单限制。令 $\Pi^*(s)$ 为其中的最优预期净收益。则
+\begin{equation}
+ \Pi^*(s)\sim
+ \frac{2d s^3}{b^2\sqrt{2\pi}}
+  \exp\!\left(-\frac{b^2}{2s^2}\right),\qquad s\to0.
+ \label{eq:min-order-tail}
+\end{equation}
+在 $M>b$ 时买入 $d$、在 $M<-b$ 时卖出 $d$ 的规则达到该一阶等价。
+\end{theorem}
+
+\begin{proof}
+因外部订单为正态，给定 $y_2>y_1$ 时，两个似然函数之比随 $Q(M)$ 增加。因此后验均值 $p(y)$ 非减。对称性给出 $p(-y)=-p(y)$。对独立且对称的 $U$，$\E[p(q+U)]$ 与 $q$ 同号或为零，故 $\E[Qp(Y)]\ge0$。
+
+于是可以先把价格暂设在公开均值零，求更宽松的上界。对每个信号，若 $x=|M|\le b$，非零订单扣费后的收益均非正。若 $x>b$，令 $|Q|=d+j$，$j\ge0$。对应净盈余是 $d(x-b)+(x-b-\kappa d)j-\kappa j^2$，至多为 $d(x-b)+(x-b)^2/(4\kappa)$。因此上界为 $d\E[(|M|-b)_+]+\E[(|M|-b)_+^2]/(4\kappa)$。用 $M=b+s^2z/b$ 代入正态尾积分，可得第二项相对第一项趋于零，第一项即式 \eqref{eq:min-order-tail} 的等价式。
+
+为证可达，取上述一手规则。两侧交易概率各为 $\pi_s=\Pr(M>b)$，买入时的预测均值为 $\mu_s=\E[M\mid M>b]\to b$。令 $f$ 为外部流量密度。给定总订单 $y$ 时
+\[
+ p(y)=\mu_s\frac{\pi_s[f(y-d)-f(y+d)]}
+ {(1-2\pi_s)f(y)+\pi_s[f(y-d)+f(y+d)]}.
+\]
+在买入状态下 $Y$ 的密度为 $f(y-d)$。用分母中的 $(1-2\pi_s)f(y)$ 限住价格反应，正态位置移动满足 $\int f(y-a)f(y-z)/f(y)\,dy=\exp(az/\tau^2)$，故 $\E[p(Y)\mid Q=d]=O(\pi_s)$。交易规则支付的信息定价成本为 $O(\pi_s^2)$，低于该规则在固定价格下得到的 $d\E[(|M|-b)_+]$ 的量级。这与上界的一阶项相同。
+\end{proof}
+
+外部订单的分布也决定最小订单能否藏在总流量中。例如保留 $Q\in\{-d,0,d\}$ 的三种动作，但令外部流量只取 $3d$ 的整数倍。总订单的余数可以唯一恢复 $Q$。此时 $\E[(M-p)Q]=0$，这套一手策略没有信息毛收益。此反例针对该三动作规则。若允许更大的订单，仍需检查外部流量与这些动作的可观测重合。
+
+\section{对信息交易规模的含义}
+
+在单轮正态算例中，固定 $\tau=1$、$\kappa=0.25$，公开精度由 16 升至 64。完美信号的毛收益上界减半，净收益上界下降约 $70\%$。
+
+若公开信息使初始支付精度 $h=1/\sigma_0^2$ 上升，但相同投资窗口的外部订单方差总量有固定上界，则任何符合定价假设的策略，其总信息交易毛收益上界都按 $h^{-1/2}$ 缩小。交易变快可以提高有限期内达到的比例。若更高的交易频率同时增加外部订单方差总量，则此结论的前提改变。多资产公式还表明，交易品种数增加和订单风险方向变化可以改变行业合计收益，不能由单个长期固定市场的上界推断全行业规模。
+
+如果把数据供应商和使用其信息的交易者合并计算，订阅费在两者之间转移。若客户可选择不交易、订阅只为获取本模型内的交易收益，且参加后预期净收益非负，则供应商及客户的合计信息收益同样受可执行净收益上限约束。在模型的二次执行成本下，净信息收益可能比毛收益更快收缩。做市库存、资管服务、融资与交易执行的收入仍取决于各自的成本和需求。
+
+实证上需按同一可交易时点、公开资料与事后支付目标估计 $\sigma_0^2$，并用有分类的外部\textbf{净}订单估计 $\tau_t^2$。若外部订单含相关基本面信息，还应考虑式 \eqref{eq:correlated} 的协方差项。
+
+\paragraph{复现。}
+用 \mbox{replicate.py} 的参数 \mbox{-\kern0pt-trading-bound} 核查毛收益，包含 1,000 组离散市场、100 组多资产协方差，以及对 1、2、5、20 轮各 25 万条正态路径。模拟收益与递推值最大差约为 0.00422，约为该情形模拟标准误的 2.10 倍。图 \ref{fig:frontier} 以 \mbox{-\kern0pt-frontier-figure} 生成，使用 801 点方差网格。两轮曲线在正文三个终点处与一维搜索的差小于 $2\times10^{-6}$。
+
+额外执行成本的复现程序为 \mbox{audit\_trading\_cost.py}。它检查 1,000 组离散市场、七档成本的一维网格和四种期限划分下的正态递推。最小订单的正态积分和订单余数反例用 \mbox{audit\_minimum\_order.py} 复现。
+
+\begin{thebibliography}{9}
+\small
+\bibitem{kyle} Kyle, A. S. (1985).
+Continuous auctions and insider trading.
+\emph{Econometrica}, 53(6), 1315--1335.
+\href{https://doi.org/10.2307/1913210}{DOI}
+\bibitem{multikyle} García del Molino, L. C., Mastromatteo, I., Benzaquen, M., and Bouchaud, J.-P. (2020).
+The multivariate Kyle model: More is different.
+\emph{SIAM Journal on Financial Mathematics}, 11(2), 327--357.
+\href{https://doi.org/10.1137/18M1231997}{DOI}
+\bibitem{commitment} Bernhardt, D., and Boulatov, A. (2025).
+Strategic commitment by an informed speculator.
+Warwick Economics Research Papers, No.~1553.
+\href{https://wrap.warwick.ac.uk/id/eprint/190375/}{工作论文}
+\bibitem{almgren} Almgren, R., and Chriss, N. (2001).
+Optimal execution of portfolio transactions.
+\emph{The Journal of Risk}.
+\href{https://doi.org/10.21314/JOR.2001.041}{DOI}
+\bibitem{binancefilters} Binance.
+Spot API documentation, symbol filters.
+\href{https://github.com/binance/binance-spot-api-docs/blob/master/filters.md}{交易规则文档}
+\end{thebibliography}
+\end{document}

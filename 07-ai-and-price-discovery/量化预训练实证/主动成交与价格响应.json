@@ -1,0 +1,1000 @@
+{
+  "assets": [
+    "LTC",
+    "BCH",
+    "DOT",
+    "AVAX"
+  ],
+  "bootstrap_draws": 2000,
+  "periods": {
+    "Mar–Jun": {
+      "asset_marks": 2904,
+      "past_controls": {
+        "1_week_blocks": {
+          "blocks": 19,
+          "metrics": {
+            "current_return": {
+              "coefficient": 59.30609048221694,
+              "interval_95": [
+                49.63551630025637,
+                70.2480550705163
+              ]
+            },
+            "older_return": {
+              "coefficient": -3.861125037739867,
+              "interval_95": [
+                -16.435544162571,
+                7.772407423882993
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 6.096738593678827,
+              "interval_95": [
+                -0.3368683387541142,
+                12.32992397992516
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 11.382918963286993,
+              "interval_95": [
+                2.045373286096212,
+                23.070036623420417
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": 7.276965821394489,
+              "interval_95": [
+                -5.924446535746248,
+                21.290031061312174
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.09154248587443375,
+              "interval_95": [
+                0.056132061042125106,
+                0.12294012578622596
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.06014751957195316,
+              "interval_95": [
+                0.03056913106389445,
+                0.08384427356621041
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.04499209909818241,
+              "interval_95": [
+                0.022329411942790856,
+                0.06268925229983822
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 65.40282907589577,
+              "interval_95": [
+                52.11551870269996,
+                79.05714581182845
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 70.68900944550393,
+              "interval_95": [
+                54.97854792061505,
+                87.91815471889134
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 66.58305630361143,
+              "interval_95": [
+                51.04687632379441,
+                84.7381403143809
+              ]
+            }
+          }
+        },
+        "2_week_blocks": {
+          "blocks": 10,
+          "metrics": {
+            "current_return": {
+              "coefficient": 59.30609048221696,
+              "interval_95": [
+                49.11436073453806,
+                71.29053773287394
+              ]
+            },
+            "older_return": {
+              "coefficient": -3.8611250377398614,
+              "interval_95": [
+                -16.01056004094971,
+                6.555103650496659
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 6.096738593678822,
+              "interval_95": [
+                0.8574772607796991,
+                12.024015374190492
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 11.382918963286993,
+              "interval_95": [
+                0.5168075025817092,
+                21.77635365437227
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": 7.276965821394492,
+              "interval_95": [
+                -4.557859943014962,
+                17.197047327894992
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.09154248587443382,
+              "interval_95": [
+                0.06859744462566422,
+                0.10939417524890813
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.0601475195719532,
+              "interval_95": [
+                0.0314084148837763,
+                0.08537371418434257
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.044992099098182387,
+              "interval_95": [
+                0.01691008991779618,
+                0.06729387398485054
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 65.40282907589578,
+              "interval_95": [
+                52.50684990685334,
+                79.44549946896424
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 70.68900944550396,
+              "interval_95": [
+                54.19003572363038,
+                89.24596881531421
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 66.58305630361146,
+              "interval_95": [
+                50.21915773306725,
+                82.75104151116568
+              ]
+            }
+          }
+        },
+        "per_asset_return_coefficients": {
+          "AVAX": {
+            "current_return": 100.69566856935846,
+            "older_return": -3.815643973085024,
+            "post_return_4h": 8.032216883319583,
+            "post_return_12h": 19.637387877508402,
+            "post_return_24h": 24.482488373421944
+          },
+          "BCH": {
+            "current_return": 42.44367698645309,
+            "older_return": -7.221350823035687,
+            "post_return_4h": 7.456714909891101,
+            "post_return_12h": 3.6688039059002833,
+            "post_return_24h": -4.71517418420823
+          },
+          "DOT": {
+            "current_return": 48.498195264927375,
+            "older_return": 4.455303147370817,
+            "post_return_4h": 6.120110070083173,
+            "post_return_12h": 14.432882150230807,
+            "post_return_24h": 14.036729224945901
+          },
+          "LTC": {
+            "current_return": 63.634174821771545,
+            "older_return": -4.211445405565284,
+            "post_return_4h": 3.75104051384133,
+            "post_return_12h": 15.307860702714446,
+            "post_return_24h": 7.411977549651138
+          }
+        }
+      },
+      "including_peer_return": {
+        "1_week_blocks": {
+          "blocks": 19,
+          "metrics": {
+            "current_return": {
+              "coefficient": 23.739569446259495,
+              "interval_95": [
+                20.60529706583353,
+                27.75080032107641
+              ]
+            },
+            "older_return": {
+              "coefficient": 1.9093445438161454,
+              "interval_95": [
+                -10.066278572953244,
+                13.116683752551035
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 6.257294786144757,
+              "interval_95": [
+                0.45839783516256805,
+                12.372875358963556
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 10.38111149563498,
+              "interval_95": [
+                -0.21633971740996966,
+                22.03735976713704
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": 11.396717862055638,
+              "interval_95": [
+                -6.626236674212237,
+                27.995446679775252
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.10373214398683689,
+              "interval_95": [
+                0.06503378495267602,
+                0.13725486887293334
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.0665236017738498,
+              "interval_95": [
+                0.036318571549440064,
+                0.09146768381105745
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.04917531251595829,
+              "interval_95": [
+                0.024554716493646694,
+                0.06799306325849246
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 29.996864232404253,
+              "interval_95": [
+                23.1578010250906,
+                37.849005232553125
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 34.12068094189448,
+              "interval_95": [
+                23.36502543332727,
+                47.909422715729285
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 35.13628730831513,
+              "interval_95": [
+                17.981959177131948,
+                53.46612308327934
+              ]
+            }
+          }
+        },
+        "2_week_blocks": {
+          "blocks": 10,
+          "metrics": {
+            "current_return": {
+              "coefficient": 23.7395694462595,
+              "interval_95": [
+                19.755915339817463,
+                29.056023829072068
+              ]
+            },
+            "older_return": {
+              "coefficient": 1.909344543816151,
+              "interval_95": [
+                -9.02705981046525,
+                11.339239801792695
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 6.257294786144753,
+              "interval_95": [
+                0.8875074461437127,
+                12.403125130571524
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 10.38111149563498,
+              "interval_95": [
+                -0.8246373881676686,
+                20.969855866124433
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": 11.396717862055638,
+              "interval_95": [
+                0.13183142654245394,
+                20.500498985380283
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.10373214398683696,
+              "interval_95": [
+                0.07527969353839704,
+                0.1285293454166514
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.06652360177384985,
+              "interval_95": [
+                0.03656266125410612,
+                0.09139472140603316
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.04917531251595826,
+              "interval_95": [
+                0.0168714180297418,
+                0.07374806884813302
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 29.996864232404256,
+              "interval_95": [
+                23.00481049191869,
+                38.711396688240676
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 34.120680941894484,
+              "interval_95": [
+                22.42830421393386,
+                46.831037970744276
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 35.13628730831514,
+              "interval_95": [
+                23.661148398247754,
+                45.74965840107163
+              ]
+            }
+          }
+        },
+        "per_asset_return_coefficients": {
+          "AVAX": {
+            "current_return": 34.78103831904907,
+            "older_return": 8.288847200251375,
+            "post_return_4h": 10.576849480025151,
+            "post_return_12h": 18.431072380776634,
+            "post_return_24h": 33.889248071319074
+          },
+          "BCH": {
+            "current_return": 23.24446673134205,
+            "older_return": -5.454083524043364,
+            "post_return_4h": 7.333661853280962,
+            "post_return_12h": 3.801333673929875,
+            "post_return_24h": -1.481884814976521
+          },
+          "DOT": {
+            "current_return": 13.787899681389575,
+            "older_return": 11.951151471905035,
+            "post_return_4h": 6.3853851581353425,
+            "post_return_12h": 13.432787791389401,
+            "post_return_24h": 16.74941230449511
+          },
+          "LTC": {
+            "current_return": 23.04443202132213,
+            "older_return": 2.564974746349794,
+            "post_return_4h": 2.789371688906094,
+            "post_return_12h": 13.68419236091243,
+            "post_return_24h": 12.845330387131064
+          }
+        }
+      }
+    },
+    "Jul–Dec": {
+      "asset_marks": 4392,
+      "past_controls": {
+        "1_week_blocks": {
+          "blocks": 27,
+          "metrics": {
+            "current_return": {
+              "coefficient": 42.1619635050505,
+              "interval_95": [
+                35.449348673851176,
+                49.11017297325478
+              ]
+            },
+            "older_return": {
+              "coefficient": -6.3188673925962995,
+              "interval_95": [
+                -14.606721100123842,
+                0.23328143998199466
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 0.6238923570190039,
+              "interval_95": [
+                -3.8670695862100395,
+                5.53200897552919
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 2.2593246213509897,
+              "interval_95": [
+                -3.4744004558112667,
+                7.551312049401384
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": -4.6026859130455975,
+              "interval_95": [
+                -13.495421619861462,
+                4.030247357511733
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.1137757714145187,
+              "interval_95": [
+                0.07243940421902317,
+                0.15166553818823897
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.0828195592923815,
+              "interval_95": [
+                0.061276336778393545,
+                0.10282797107878615
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.05695401341496564,
+              "interval_95": [
+                0.0381521734950242,
+                0.07265471796751498
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 42.7858558620695,
+              "interval_95": [
+                34.25326711243071,
+                51.16802347709864
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 44.42128812640149,
+              "interval_95": [
+                35.2244323469357,
+                53.41730842125316
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 37.559277592004904,
+              "interval_95": [
+                25.95510336065602,
+                49.09010909611564
+              ]
+            }
+          }
+        },
+        "2_week_blocks": {
+          "blocks": 14,
+          "metrics": {
+            "current_return": {
+              "coefficient": 42.161963505050494,
+              "interval_95": [
+                35.321427588772686,
+                49.32458265549035
+              ]
+            },
+            "older_return": {
+              "coefficient": -6.3188673925963,
+              "interval_95": [
+                -13.666449214236273,
+                -0.025993110584683413
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 0.623892357019004,
+              "interval_95": [
+                -4.164951134268958,
+                5.099383488361142
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 2.259324621350988,
+              "interval_95": [
+                -3.785003414477791,
+                7.938516552226406
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": -4.602685913045597,
+              "interval_95": [
+                -12.673344377385446,
+                2.298305799582724
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.11377577141451865,
+              "interval_95": [
+                0.07557731911088608,
+                0.15289317608922476
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.0828195592923815,
+              "interval_95": [
+                0.058844652742987745,
+                0.106647877540965
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.05695401341496563,
+              "interval_95": [
+                0.0371313248441508,
+                0.07336673073633454
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 42.785855862069496,
+              "interval_95": [
+                34.61284044134412,
+                50.524316744712564
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 44.42128812640148,
+              "interval_95": [
+                35.6932602667284,
+                53.42668349485724
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 37.5592775920049,
+              "interval_95": [
+                27.785478840626197,
+                47.083039684615436
+              ]
+            }
+          }
+        },
+        "per_asset_return_coefficients": {
+          "AVAX": {
+            "current_return": 64.53203964748616,
+            "older_return": 7.7669270168293565,
+            "post_return_4h": -5.2811794123105145,
+            "post_return_12h": 6.047780410198817,
+            "post_return_24h": -10.008235680688578
+          },
+          "BCH": {
+            "current_return": 23.113558087477905,
+            "older_return": -12.036665721682871,
+            "post_return_4h": 1.5728269686980667,
+            "post_return_12h": 5.00503844549549,
+            "post_return_24h": 1.7582578424101634
+          },
+          "DOT": {
+            "current_return": 41.421566930540045,
+            "older_return": -11.54651641339621,
+            "post_return_4h": 0.16097060409144603,
+            "post_return_12h": -11.24409281283919,
+            "post_return_24h": -16.021322494917506
+          },
+          "LTC": {
+            "current_return": 66.35068933892519,
+            "older_return": -2.7109256469306118,
+            "post_return_4h": 3.4082993007160276,
+            "post_return_12h": 2.4505464038825733,
+            "post_return_24h": -5.741574424034393
+          }
+        }
+      },
+      "including_peer_return": {
+        "1_week_blocks": {
+          "blocks": 27,
+          "metrics": {
+            "current_return": {
+              "coefficient": 18.55340398945283,
+              "interval_95": [
+                15.301495660056974,
+                22.288954135957756
+              ]
+            },
+            "older_return": {
+              "coefficient": -5.402600990017926,
+              "interval_95": [
+                -13.70999190743682,
+                1.9731002041993675
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 0.544772529124186,
+              "interval_95": [
+                -4.278702168201207,
+                5.319401457387794
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 3.6479168868245653,
+              "interval_95": [
+                -1.9058647205472306,
+                8.730768957928793
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": -2.4950897765660516,
+              "interval_95": [
+                -11.505730700055475,
+                5.9045912275357235
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.1173913510464023,
+              "interval_95": [
+                0.074819953401492,
+                0.15735453527088358
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.08536715158226175,
+              "interval_95": [
+                0.06303096585448607,
+                0.10722571241020347
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.06054313476100003,
+              "interval_95": [
+                0.04088566924005851,
+                0.07823165012445722
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 19.098176518577013,
+              "interval_95": [
+                13.097275225863099,
+                25.447490102921194
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 22.201320876277393,
+              "interval_95": [
+                15.95468126475521,
+                28.41386914319839
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 16.058314212886778,
+              "interval_95": [
+                7.040266087114974,
+                24.81659544758789
+              ]
+            }
+          }
+        },
+        "2_week_blocks": {
+          "blocks": 14,
+          "metrics": {
+            "current_return": {
+              "coefficient": 18.553403989452818,
+              "interval_95": [
+                15.076616911573707,
+                22.65223985780416
+              ]
+            },
+            "older_return": {
+              "coefficient": -5.402600990017929,
+              "interval_95": [
+                -12.933863185245734,
+                1.4040980549996511
+              ]
+            },
+            "post_return_4h": {
+              "coefficient": 0.5447725291241864,
+              "interval_95": [
+                -4.222855422632076,
+                4.772783598708046
+              ]
+            },
+            "post_return_12h": {
+              "coefficient": 3.647916886824563,
+              "interval_95": [
+                -1.7308220747677177,
+                8.23226877334152
+              ]
+            },
+            "post_return_24h": {
+              "coefficient": -2.4950897765660516,
+              "interval_95": [
+                -11.322993086778173,
+                5.218133340097158
+              ]
+            },
+            "post_flow_4h": {
+              "coefficient": 0.11739135104640226,
+              "interval_95": [
+                0.07744688632057797,
+                0.15883450052380166
+              ]
+            },
+            "post_flow_12h": {
+              "coefficient": 0.08536715158226174,
+              "interval_95": [
+                0.0606038436723899,
+                0.11083951734657355
+              ]
+            },
+            "post_flow_24h": {
+              "coefficient": 0.060543134761000025,
+              "interval_95": [
+                0.040086134771458136,
+                0.07726770154021918
+              ]
+            },
+            "cumulative_return_4h": {
+              "coefficient": 19.098176518577006,
+              "interval_95": [
+                13.444933662573492,
+                25.27846295122539
+              ]
+            },
+            "cumulative_return_12h": {
+              "coefficient": 22.201320876277382,
+              "interval_95": [
+                16.012776487057003,
+                28.438777362322377
+              ]
+            },
+            "cumulative_return_24h": {
+              "coefficient": 16.058314212886767,
+              "interval_95": [
+                7.807164669750143,
+                23.938221547583332
+              ]
+            }
+          }
+        },
+        "per_asset_return_coefficients": {
+          "AVAX": {
+            "current_return": 31.83198373759058,
+            "older_return": 8.944295756848234,
+            "post_return_4h": -5.40269647632168,
+            "post_return_12h": 7.872423484283557,
+            "post_return_24h": -7.454904304143083
+          },
+          "BCH": {
+            "current_return": 14.073826909181816,
+            "older_return": -11.764340946409455,
+            "post_return_4h": 1.414037564139953,
+            "post_return_12h": 6.043109531155835,
+            "post_return_24h": 3.285496742953886
+          },
+          "DOT": {
+            "current_return": 9.795788571071617,
+            "older_return": -10.526905829532629,
+            "post_return_4h": 0.2642665752273814,
+            "post_return_12h": -10.553853308887538,
+            "post_return_24h": -14.611506485394557
+          },
+          "LTC": {
+            "current_return": 25.532619453521672,
+            "older_return": 0.1501209121315723,
+            "post_return_4h": 3.2067057108553314,
+            "post_return_12h": 4.957397685559064,
+            "post_return_24h": -2.4934535358459424
+          }
+        }
+      }
+    }
+  },
+  "units": {
+    "regressor": "10 percentage points of signed taker quote share",
+    "return_coefficients": "log-return basis points",
+    "flow_coefficients": "10 percentage points of signed taker quote share"
+  },
+  "source_files": {
+    "LTCUSDT-1h-2025-01.zip": {
+      "sha256": "e872d2f5bc4b7b2aa5c7b5d4613facf20f31ce4df342b051882cba6ab2873cf3",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-01.zip"
+    },
+    "LTCUSDT-1h-2025-02.zip": {
+      "sha256": "477269b99dac81eec10191d1d98ed8b4a49f0a4a33997f63deaaf26b672f06f8",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-02.zip"
+    },
+    "LTCUSDT-1h-2025-03.zip": {
+      "sha256": "98d3cc44952068ca2e9d0398ed57201dd0db53a16f34311b518619da3d227404",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-03.zip"
+    },
+    "LTCUSDT-1h-2025-04.zip": {
+      "sha256": "2feb416d8b9bd134703d885fa77eec1891fc1097c738f8a871fa225d88e7c8db",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-04.zip"
+    },
+    "LTCUSDT-1h-2025-05.zip": {
+      "sha256": "1710d42839224f4df475720411219665b420f2a98caa3ca2a4b2f4e18457a106",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-05.zip"
+    },
+    "LTCUSDT-1h-2025-06.zip": {
+      "sha256": "bcd7756e50669acf8259213bf762a0f60b7aeaf5a0c8b55562221fe601f65a4c",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-06.zip"
+    },
+    "LTCUSDT-1h-2025-07.zip": {
+      "sha256": "5aa3b3eec29dcfc696afe45c03582d3d0e7e85ad7824d19d336bd671e6ec0e2a",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-07.zip"
+    },
+    "LTCUSDT-1h-2025-08.zip": {
+      "sha256": "542a9187114a0ff4c48fc0f8c075e6e0e5c39671e6e6b0d6434dc16d91a3955e",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-08.zip"
+    },
+    "LTCUSDT-1h-2025-09.zip": {
+      "sha256": "d81bce0b2ae704930451716099d0acdec2f0771f652af431c7dc03cf26d8bbbe",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-09.zip"
+    },
+    "LTCUSDT-1h-2025-10.zip": {
+      "sha256": "33391e7e5ca9c80be67040c92c7100b70fb51881ba134fa906e8d47d9faed925",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-10.zip"
+    },
+    "LTCUSDT-1h-2025-11.zip": {
+      "sha256": "ec496aa2ee14ce171a74d403b3b7048feb01b06a567ae973834a807920c17baa",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-11.zip"
+    },
+    "LTCUSDT-1h-2025-12.zip": {
+      "sha256": "0680ac6f30d020f32b747842a25e21ac103bca70a947afb5798ea53edaa90297",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1h/LTCUSDT-1h-2025-12.zip"
+    },
+    "BCHUSDT-1h-2025-01.zip": {
+      "sha256": "45c82ed47aaa9f82f1082b13b03c20aef1b90f8c12d5e14dd51dc039beb16067",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-01.zip"
+    },
+    "BCHUSDT-1h-2025-02.zip": {
+      "sha256": "4a2611bdba8a3ab8f12e2757637bd0c9eff970106316db825651437da4ec69fc",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-02.zip"
+    },
+    "BCHUSDT-1h-2025-03.zip": {
+      "sha256": "3366c055e8f434e2944c971a49a30a5347232c117fb8ae9af73cf6f7fecec2bf",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-03.zip"
+    },
+    "BCHUSDT-1h-2025-04.zip": {
+      "sha256": "8e0ebc31d9ef9287902b7c1a91edd0db2ae154fb08739d2a9a26ff30d0377d01",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-04.zip"
+    },
+    "BCHUSDT-1h-2025-05.zip": {
+      "sha256": "c482a870763501311fca6c55178096bf95191cac8ced77de524d4e0bc84696d2",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-05.zip"
+    },
+    "BCHUSDT-1h-2025-06.zip": {
+      "sha256": "d27747579d3b2bb406f27073257b4a0a7f1f321d3a12b3325040afa009e43c62",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-06.zip"
+    },
+    "BCHUSDT-1h-2025-07.zip": {
+      "sha256": "470e018509d8a598f3d68facd73bf7bcff2a664a2df8ccb121145e89ed028a92",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-07.zip"
+    },
+    "BCHUSDT-1h-2025-08.zip": {
+      "sha256": "04829c5ed413ffb6ed2d2291857fc9d4b3fea02056aca652fe2fdefc5430012e",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-08.zip"
+    },
+    "BCHUSDT-1h-2025-09.zip": {
+      "sha256": "355f8d18a762d8615ba2430ee056854557c6537b046379967422bb7f26eb2753",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-09.zip"
+    },
+    "BCHUSDT-1h-2025-10.zip": {
+      "sha256": "25ea52d8dcf2afdcd63bcb26424d08bfbf0e941a7dc826c3a01be60f3fc54e4a",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-10.zip"
+    },
+    "BCHUSDT-1h-2025-11.zip": {
+      "sha256": "b6c7f9fecc76da2f66be932805ce32b0c3e07dd54238e0ba56ebb21336f41fcc",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-11.zip"
+    },
+    "BCHUSDT-1h-2025-12.zip": {
+      "sha256": "4ddb2779ab09cf89b4ab99cb462ac2d6af68777a61bcfe1cd679ffccb8c18cf3",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1h/BCHUSDT-1h-2025-12.zip"
+    },
+    "DOTUSDT-1h-2025-01.zip": {
+      "sha256": "c91d0b6bd1677790276cf238475b0e1986781837df11317bcfbc01f76f280298",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-01.zip"
+    },
+    "DOTUSDT-1h-2025-02.zip": {
+      "sha256": "e1856ee69b751c7779b08a9036d004e14f6bb7b44502b6a88e034db11e558ab7",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-02.zip"
+    },
+    "DOTUSDT-1h-2025-03.zip": {
+      "sha256": "c202473effc1e6752871d7cc66e01840ca1148b47859e666992a9acb60af73b7",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-03.zip"
+    },
+    "DOTUSDT-1h-2025-04.zip": {
+      "sha256": "6110e2456deb71330ce1ba5ca67ff50ddd8b1657cde7a8a6858abade6f7a9125",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-04.zip"
+    },
+    "DOTUSDT-1h-2025-05.zip": {
+      "sha256": "a2f67f3fa9b70068b96fdaf00c60e086d7c297e458cef9f393c70733d6daf28a",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-05.zip"
+    },
+    "DOTUSDT-1h-2025-06.zip": {
+      "sha256": "23661b8b07807ca1a58f783a5012d3ad0f80e73cd09e127f1ba6a9de5a77a6c8",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-06.zip"
+    },
+    "DOTUSDT-1h-2025-07.zip": {
+      "sha256": "337cd672eebf410b7ceb4fcd2a752950bf8d065b88f0342accc1ced70b92e9f0",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-07.zip"
+    },
+    "DOTUSDT-1h-2025-08.zip": {
+      "sha256": "c7b63198fa93ea5df368cd792d1efb0e9918cd1ecea74e89edd192da551d24fa",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-08.zip"
+    },
+    "DOTUSDT-1h-2025-09.zip": {
+      "sha256": "bd8619af6c938f387a3fceabd21a55a9ddbfbfe833b2a4e8a74ae7f45509ddf2",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-09.zip"
+    },
+    "DOTUSDT-1h-2025-10.zip": {
+      "sha256": "5815075039550f59b524682a0523498d8ff598654d2366b2442053e2021fbd8a",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-10.zip"
+    },
+    "DOTUSDT-1h-2025-11.zip": {
+      "sha256": "da38c0d9bd516b5524492c2bc259376cc2ba351cb7600973cbc8a2549ebedb94",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-11.zip"
+    },
+    "DOTUSDT-1h-2025-12.zip": {
+      "sha256": "c91cb49e8c2d456e6306838fc6574d4ece20840510c6211a25bdca2fd37bdd81",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1h/DOTUSDT-1h-2025-12.zip"
+    },
+    "AVAXUSDT-1h-2025-01.zip": {
+      "sha256": "a12e4aca1acd2cbb93238c85054a39d6a96f3bced3da317a6011dd29a05b682c",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-01.zip"
+    },
+    "AVAXUSDT-1h-2025-02.zip": {
+      "sha256": "055267d5154cae2c387f47f64f82135a51ae42bda0c4bb198a4446371d19c811",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-02.zip"
+    },
+    "AVAXUSDT-1h-2025-03.zip": {
+      "sha256": "541301af9dc0487779691ce7ae79be21fcf60aad793b32d0a1fd822b670152a4",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-03.zip"
+    },
+    "AVAXUSDT-1h-2025-04.zip": {
+      "sha256": "9df45f1b5b42c53302b7eb3394bbe1a7f9a992d0e91e6c78870eb63c3a0e93db",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-04.zip"
+    },
+    "AVAXUSDT-1h-2025-05.zip": {
+      "sha256": "eda629638093ea6a6e5b719ff650624976773a72962309d903fa459db9695d84",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-05.zip"
+    },
+    "AVAXUSDT-1h-2025-06.zip": {
+      "sha256": "8e40811059d938c5712025a8b4da934a547e30d2321ca7798741167c54f39505",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-06.zip"
+    },
+    "AVAXUSDT-1h-2025-07.zip": {
+      "sha256": "418fee86ca2982601ea984410ae704dae45be9996f1d62d2a08956c0f373cdbd",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-07.zip"
+    },
+    "AVAXUSDT-1h-2025-08.zip": {
+      "sha256": "62ec1683dcf0547aec1c8783b8a487691b63514b60fc1ea6887cf80e12c59c4f",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-08.zip"
+    },
+    "AVAXUSDT-1h-2025-09.zip": {
+      "sha256": "6f9fa62b8c64dff5a53ca7dfd89279dab579d77628131584a408d361a4ccb507",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-09.zip"
+    },
+    "AVAXUSDT-1h-2025-10.zip": {
+      "sha256": "43157d188aa8b4e9256e57e726fa6392281d96e887d1953a2d4be3e6ba32cb31",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-10.zip"
+    },
+    "AVAXUSDT-1h-2025-11.zip": {
+      "sha256": "c7ae344aa41e5b34b56ea5fab523a5e6e7215c414fc5fa4a4e539f34ee8725cb",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-11.zip"
+    },
+    "AVAXUSDT-1h-2025-12.zip": {
+      "sha256": "ac6fe1099f55e662a3f397c5a648bd1d4bed64912b87d008f5298edfb938a8de",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-12.zip"
+    }
+  }
+}

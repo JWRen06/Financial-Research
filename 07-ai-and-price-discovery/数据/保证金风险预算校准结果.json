@@ -1,0 +1,712 @@
+{
+  "november_sources": [
+    {
+      "name": "BTCUSDT.json",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1793491200000&endTime=1796083199999&limit=1000",
+      "sha256": "788c4582f4ae7fbbca0fcfe09f4347120d69c60d6920021aec6ac9cb0845e08d"
+    },
+    {
+      "name": "ETHUSDT.json",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=1h&startTime=1793491200000&endTime=1796083199999&limit=1000",
+      "sha256": "7bccb418cce30c988c4283de9b0cb23cb880429111f35dffb32ffc0fc97b3118"
+    }
+  ],
+  "july_frozen_covariance_mixture": [
+    0.0,
+    0.49054601896090383,
+    0.5094539810390961
+  ],
+  "historical_calibration_windows": 423,
+  "unscaled_target_hourly_variance_pct_squared": 0.11056351261698794,
+  "margin_budget_per_dollar_of_max_exposure": 0.26030111949121276,
+  "scenarios": {
+    "estimated_margin_order": {
+      "windows": 180,
+      "uncalibrated": {
+        "mean_exposure": 0.6368722611853719,
+        "breaches": 42,
+        "mean_realized_risk_as_share_of_cap": 1.1700853663944764,
+        "mean_excess_as_share_of_cap": 0.6564357351247727,
+        "max_realized_risk_as_share_of_cap": 17.84319065688959,
+        "margin_binding_windows": 0,
+        "breaches_by_week": [
+          6,
+          12,
+          14,
+          5,
+          5
+        ]
+      },
+      "calibrated": {
+        "0.05": {
+          "fixed_proportional_scaling": {
+            "mean_exposure": 0.35063171339807625,
+            "breaches": 15,
+            "mean_realized_risk_as_share_of_cap": 0.3546624977843082,
+            "mean_excess_as_share_of_cap": 0.1119906228182663,
+            "max_realized_risk_as_share_of_cap": 5.408417837336322,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              5,
+              4,
+              2,
+              0
+            ],
+            "scale": 0.5505526535972325
+          },
+          "fixed_direction": {
+            "mean_exposure": 0.3178970473183385,
+            "breaches": 12,
+            "mean_realized_risk_as_share_of_cap": 0.28998099541971395,
+            "mean_excess_as_share_of_cap": 0.07865622447276353,
+            "max_realized_risk_as_share_of_cap": 4.337757989087231,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              4,
+              4,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 4.113459234419906,
+            "score_exceedances": 12,
+            "chosen_direction_ratio_exceedances": 12
+          },
+          "rolling_direction_14d": {
+            "mean_exposure": 0.26146753950072016,
+            "breaches": 8,
+            "mean_realized_risk_as_share_of_cap": 0.20591807137334106,
+            "mean_excess_as_share_of_cap": 0.04970469915021333,
+            "max_realized_risk_as_share_of_cap": 3.7420107430799794,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              2,
+              2,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 6.464129299682773,
+            "score_exceedances": 8,
+            "chosen_direction_ratio_exceedances": 8
+          },
+          "fixed_all_directions": {
+            "mean_exposure": 0.29098015287222895,
+            "breaches": 9,
+            "mean_realized_risk_as_share_of_cap": 0.2429535691268379,
+            "mean_excess_as_share_of_cap": 0.05574804780898805,
+            "max_realized_risk_as_share_of_cap": 3.6342857018331025,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              2,
+              3,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 4.9096829805894515,
+            "score_exceedances": 11,
+            "chosen_direction_ratio_exceedances": 9
+          },
+          "rolling_all_directions_14d": {
+            "mean_exposure": 0.23225964647997824,
+            "breaches": 8,
+            "mean_realized_risk_as_share_of_cap": 0.16425091878892048,
+            "mean_excess_as_share_of_cap": 0.03510684775942875,
+            "max_realized_risk_as_share_of_cap": 3.6707460841291124,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              2,
+              2,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 10.700708615308251,
+            "score_exceedances": 8,
+            "chosen_direction_ratio_exceedances": 8
+          },
+          "rolling_all_directions_7d": {
+            "mean_exposure": 0.20478706775880312,
+            "breaches": 6,
+            "mean_realized_risk_as_share_of_cap": 0.13005256909810264,
+            "mean_excess_as_share_of_cap": 0.01363074098733457,
+            "max_realized_risk_as_share_of_cap": 1.6949822265363943,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              1,
+              2,
+              2,
+              1,
+              0
+            ],
+            "median_variance_multiplier": 10.700708615308251,
+            "score_exceedances": 7,
+            "chosen_direction_ratio_exceedances": 6
+          }
+        },
+        "0.1": {
+          "fixed_proportional_scaling": {
+            "mean_exposure": 0.45765053393890265,
+            "breaches": 20,
+            "mean_realized_risk_as_share_of_cap": 0.6042001479193486,
+            "mean_excess_as_share_of_cap": 0.2575054142585725,
+            "max_realized_risk_as_share_of_cap": 9.21373665877574,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              8,
+              5,
+              2,
+              1
+            ],
+            "scale": 0.7185907784507765
+          },
+          "fixed_direction": {
+            "mean_exposure": 0.40806862630346524,
+            "breaches": 17,
+            "mean_realized_risk_as_share_of_cap": 0.4778184994808253,
+            "mean_excess_as_share_of_cap": 0.182687179335777,
+            "max_realized_risk_as_share_of_cap": 7.147575345262483,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              6,
+              5,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 2.496397700615539,
+            "score_exceedances": 17,
+            "chosen_direction_ratio_exceedances": 17
+          },
+          "rolling_direction_14d": {
+            "mean_exposure": 0.37190379914893584,
+            "breaches": 17,
+            "mean_realized_risk_as_share_of_cap": 0.4038890349702009,
+            "mean_excess_as_share_of_cap": 0.14223021001694902,
+            "max_realized_risk_as_share_of_cap": 5.583111445492696,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              5,
+              4,
+              2,
+              2
+            ],
+            "median_variance_multiplier": 3.3876745170258378,
+            "score_exceedances": 17,
+            "chosen_direction_ratio_exceedances": 17
+          },
+          "fixed_all_directions": {
+            "mean_exposure": 0.35726159494554566,
+            "breaches": 15,
+            "mean_realized_risk_as_share_of_cap": 0.36624289946053223,
+            "mean_excess_as_share_of_cap": 0.11934878086064882,
+            "max_realized_risk_as_share_of_cap": 5.478542001630049,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              5,
+              4,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 3.25692322000646,
+            "score_exceedances": 15,
+            "chosen_direction_ratio_exceedances": 15
+          },
+          "rolling_all_directions_14d": {
+            "mean_exposure": 0.34250238994879445,
+            "breaches": 15,
+            "mean_realized_risk_as_share_of_cap": 0.35366406109890314,
+            "mean_excess_as_share_of_cap": 0.11748050992170289,
+            "max_realized_risk_as_share_of_cap": 4.77585272509319,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              3,
+              5,
+              4,
+              2,
+              1
+            ],
+            "median_variance_multiplier": 3.73612665297199,
+            "score_exceedances": 15,
+            "chosen_direction_ratio_exceedances": 15
+          },
+          "rolling_all_directions_7d": {
+            "mean_exposure": 0.3417959665110159,
+            "breaches": 16,
+            "mean_realized_risk_as_share_of_cap": 0.35272956704710623,
+            "mean_excess_as_share_of_cap": 0.11682336272867175,
+            "max_realized_risk_as_share_of_cap": 4.997510603971409,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              6,
+              4,
+              2,
+              2
+            ],
+            "median_variance_multiplier": 4.110669026959397,
+            "score_exceedances": 17,
+            "chosen_direction_ratio_exceedances": 16
+          }
+        },
+        "0.2": {
+          "fixed_proportional_scaling": {
+            "mean_exposure": 0.5902709891114313,
+            "breaches": 37,
+            "mean_realized_risk_as_share_of_cap": 1.0051150090168577,
+            "mean_excess_as_share_of_cap": 0.5331775283891793,
+            "max_realized_risk_as_share_of_cap": 15.327478877248655,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              5,
+              11,
+              13,
+              5,
+              3
+            ],
+            "scale": 0.9268279136742359
+          },
+          "fixed_direction": {
+            "mean_exposure": 0.5474061427413349,
+            "breaches": 34,
+            "mean_realized_risk_as_share_of_cap": 0.8598365083808536,
+            "mean_excess_as_share_of_cap": 0.4287329474630071,
+            "max_realized_risk_as_share_of_cap": 12.862093524920539,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              5,
+              10,
+              12,
+              4,
+              3
+            ],
+            "median_variance_multiplier": 1.387269546930139,
+            "score_exceedances": 34,
+            "chosen_direction_ratio_exceedances": 34
+          },
+          "rolling_direction_14d": {
+            "mean_exposure": 0.5520451591366254,
+            "breaches": 34,
+            "mean_realized_risk_as_share_of_cap": 0.889680783398636,
+            "mean_excess_as_share_of_cap": 0.4591652941660892,
+            "max_realized_risk_as_share_of_cap": 12.724911484145075,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              5,
+              12,
+              11,
+              3,
+              3
+            ],
+            "median_variance_multiplier": 1.4022251297481927,
+            "score_exceedances": 34,
+            "chosen_direction_ratio_exceedances": 34
+          },
+          "fixed_all_directions": {
+            "mean_exposure": 0.49428811163274955,
+            "breaches": 25,
+            "mean_realized_risk_as_share_of_cap": 0.7010627278656568,
+            "mean_excess_as_share_of_cap": 0.3190204514254631,
+            "max_realized_risk_as_share_of_cap": 10.487033621803327,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              9,
+              7,
+              3,
+              2
+            ],
+            "median_variance_multiplier": 1.7014526033169428,
+            "score_exceedances": 28,
+            "chosen_direction_ratio_exceedances": 25
+          },
+          "rolling_all_directions_14d": {
+            "mean_exposure": 0.5329086531825681,
+            "breaches": 32,
+            "mean_realized_risk_as_share_of_cap": 0.8375107048691428,
+            "mean_excess_as_share_of_cap": 0.4225328302055857,
+            "max_realized_risk_as_share_of_cap": 10.92563469089612,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              12,
+              11,
+              2,
+              3
+            ],
+            "median_variance_multiplier": 1.595183201936183,
+            "score_exceedances": 35,
+            "chosen_direction_ratio_exceedances": 32
+          },
+          "rolling_all_directions_7d": {
+            "mean_exposure": 0.5366401019274045,
+            "breaches": 28,
+            "mean_realized_risk_as_share_of_cap": 0.8227426954065311,
+            "mean_excess_as_share_of_cap": 0.4179394984153971,
+            "max_realized_risk_as_share_of_cap": 12.724911484145075,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              11,
+              5,
+              3,
+              5
+            ],
+            "median_variance_multiplier": 1.6581568042621215,
+            "score_exceedances": 31,
+            "chosen_direction_ratio_exceedances": 28
+          }
+        }
+      }
+    },
+    "swapped_margin_order": {
+      "windows": 180,
+      "uncalibrated": {
+        "mean_exposure": 0.6268020532662223,
+        "breaches": 44,
+        "mean_realized_risk_as_share_of_cap": 1.2588940015214347,
+        "mean_excess_as_share_of_cap": 0.7371283067165919,
+        "max_realized_risk_as_share_of_cap": 24.477127291997864,
+        "margin_binding_windows": 35,
+        "breaches_by_week": [
+          8,
+          12,
+          14,
+          5,
+          5
+        ]
+      },
+      "calibrated": {
+        "0.05": {
+          "fixed_proportional_scaling": {
+            "mean_exposure": 0.3057808425674912,
+            "breaches": 12,
+            "mean_realized_risk_as_share_of_cap": 0.2996048843949159,
+            "mean_excess_as_share_of_cap": 0.09248322659332102,
+            "max_realized_risk_as_share_of_cap": 5.825325153488545,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              4,
+              4,
+              2,
+              0
+            ],
+            "scale": 0.48784275829041773
+          },
+          "fixed_direction": {
+            "mean_exposure": 0.3043009812020291,
+            "breaches": 12,
+            "mean_realized_risk_as_share_of_cap": 0.26570715756526087,
+            "mean_excess_as_share_of_cap": 0.06649148143174746,
+            "max_realized_risk_as_share_of_cap": 3.9746513174704865,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              4,
+              4,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 4.489246787123252,
+            "score_exceedances": 12,
+            "chosen_direction_ratio_exceedances": 12
+          },
+          "rolling_direction_14d": {
+            "mean_exposure": 0.26034905913306666,
+            "breaches": 10,
+            "mean_realized_risk_as_share_of_cap": 0.20528694932351566,
+            "mean_excess_as_share_of_cap": 0.05220948115615837,
+            "max_realized_risk_as_share_of_cap": 4.629067973054397,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              2,
+              2,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 6.613901707290881,
+            "score_exceedances": 9,
+            "chosen_direction_ratio_exceedances": 10
+          },
+          "fixed_all_directions": {
+            "mean_exposure": 0.29098015287222895,
+            "breaches": 9,
+            "mean_realized_risk_as_share_of_cap": 0.2429535691268379,
+            "mean_excess_as_share_of_cap": 0.05574804780898805,
+            "max_realized_risk_as_share_of_cap": 3.6342857018331025,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              2,
+              3,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 4.9096829805894515,
+            "score_exceedances": 11,
+            "chosen_direction_ratio_exceedances": 9
+          },
+          "rolling_all_directions_14d": {
+            "mean_exposure": 0.23225964647997824,
+            "breaches": 8,
+            "mean_realized_risk_as_share_of_cap": 0.16425091878892045,
+            "mean_excess_as_share_of_cap": 0.03510684775942873,
+            "max_realized_risk_as_share_of_cap": 3.6707460841291124,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              2,
+              2,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 10.700708615308253,
+            "score_exceedances": 8,
+            "chosen_direction_ratio_exceedances": 8
+          },
+          "rolling_all_directions_7d": {
+            "mean_exposure": 0.20478706775880312,
+            "breaches": 6,
+            "mean_realized_risk_as_share_of_cap": 0.13005256909810264,
+            "mean_excess_as_share_of_cap": 0.013630740987334553,
+            "max_realized_risk_as_share_of_cap": 1.6949822265363943,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              1,
+              2,
+              2,
+              1,
+              0
+            ],
+            "median_variance_multiplier": 10.700708615308253,
+            "score_exceedances": 7,
+            "chosen_direction_ratio_exceedances": 6
+          }
+        },
+        "0.1": {
+          "fixed_proportional_scaling": {
+            "mean_exposure": 0.40388447043896614,
+            "breaches": 18,
+            "mean_realized_risk_as_share_of_cap": 0.522688148047638,
+            "mean_excess_as_share_of_cap": 0.21958258304159808,
+            "max_realized_risk_as_share_of_cap": 10.162813007543607,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              6,
+              5,
+              2,
+              1
+            ],
+            "scale": 0.6443572868569143
+          },
+          "fixed_direction": {
+            "mean_exposure": 0.38608331687680036,
+            "breaches": 16,
+            "mean_realized_risk_as_share_of_cap": 0.4277190754145573,
+            "mean_excess_as_share_of_cap": 0.153726352562457,
+            "max_realized_risk_as_share_of_cap": 6.3981497607424425,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              6,
+              4,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 2.788804783278323,
+            "score_exceedances": 15,
+            "chosen_direction_ratio_exceedances": 16
+          },
+          "rolling_direction_14d": {
+            "mean_exposure": 0.3671745399646718,
+            "breaches": 18,
+            "mean_realized_risk_as_share_of_cap": 0.4038475490651151,
+            "mean_excess_as_share_of_cap": 0.14349746724591697,
+            "max_realized_risk_as_share_of_cap": 5.414738550781122,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              6,
+              4,
+              2,
+              2
+            ],
+            "median_variance_multiplier": 3.195922351020697,
+            "score_exceedances": 18,
+            "chosen_direction_ratio_exceedances": 18
+          },
+          "fixed_all_directions": {
+            "mean_exposure": 0.35726159494554566,
+            "breaches": 15,
+            "mean_realized_risk_as_share_of_cap": 0.36624289946053223,
+            "mean_excess_as_share_of_cap": 0.11934878086064882,
+            "max_realized_risk_as_share_of_cap": 5.478542001630049,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              4,
+              5,
+              4,
+              2,
+              0
+            ],
+            "median_variance_multiplier": 3.25692322000646,
+            "score_exceedances": 15,
+            "chosen_direction_ratio_exceedances": 15
+          },
+          "rolling_all_directions_14d": {
+            "mean_exposure": 0.3425023899487945,
+            "breaches": 15,
+            "mean_realized_risk_as_share_of_cap": 0.35366406109890314,
+            "mean_excess_as_share_of_cap": 0.11748050992170289,
+            "max_realized_risk_as_share_of_cap": 4.77585272509319,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              3,
+              5,
+              4,
+              2,
+              1
+            ],
+            "median_variance_multiplier": 3.73612665297199,
+            "score_exceedances": 15,
+            "chosen_direction_ratio_exceedances": 15
+          },
+          "rolling_all_directions_7d": {
+            "mean_exposure": 0.3417959665110159,
+            "breaches": 16,
+            "mean_realized_risk_as_share_of_cap": 0.3527295670471063,
+            "mean_excess_as_share_of_cap": 0.11682336272867179,
+            "max_realized_risk_as_share_of_cap": 4.997510603971409,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              2,
+              6,
+              4,
+              2,
+              2
+            ],
+            "median_variance_multiplier": 4.110669026959397,
+            "score_exceedances": 17,
+            "chosen_direction_ratio_exceedances": 16
+          }
+        },
+        "0.2": {
+          "fixed_proportional_scaling": {
+            "mean_exposure": 0.551397978846569,
+            "breaches": 34,
+            "mean_realized_risk_as_share_of_cap": 0.9742236832582235,
+            "mean_excess_as_share_of_cap": 0.5236154536490017,
+            "max_realized_risk_as_share_of_cap": 18.942180260745747,
+            "margin_binding_windows": 0,
+            "breaches_by_week": [
+              5,
+              10,
+              12,
+              4,
+              3
+            ],
+            "scale": 0.8797003391633325
+          },
+          "fixed_direction": {
+            "mean_exposure": 0.5372627809839724,
+            "breaches": 32,
+            "mean_realized_risk_as_share_of_cap": 0.8597578201970618,
+            "mean_excess_as_share_of_cap": 0.43365080202094186,
+            "max_realized_risk_as_share_of_cap": 13.561026590864984,
+            "margin_binding_windows": 26,
+            "breaches_by_week": [
+              4,
+              10,
+              12,
+              4,
+              2
+            ],
+            "median_variance_multiplier": 1.4173700846550463,
+            "score_exceedances": 32,
+            "chosen_direction_ratio_exceedances": 32
+          },
+          "rolling_direction_14d": {
+            "mean_exposure": 0.5618568812487408,
+            "breaches": 33,
+            "mean_realized_risk_as_share_of_cap": 0.9999579068501939,
+            "mean_excess_as_share_of_cap": 0.5528190191768527,
+            "max_realized_risk_as_share_of_cap": 23.07499262181762,
+            "margin_binding_windows": 27,
+            "breaches_by_week": [
+              4,
+              12,
+              11,
+              3,
+              3
+            ],
+            "median_variance_multiplier": 1.3086729971306645,
+            "score_exceedances": 34,
+            "chosen_direction_ratio_exceedances": 33
+          },
+          "fixed_all_directions": {
+            "mean_exposure": 0.4936503660569326,
+            "breaches": 25,
+            "mean_realized_risk_as_share_of_cap": 0.7068067696842502,
+            "mean_excess_as_share_of_cap": 0.32473321950605694,
+            "max_realized_risk_as_share_of_cap": 10.487033621803327,
+            "margin_binding_windows": 13,
+            "breaches_by_week": [
+              4,
+              9,
+              7,
+              3,
+              2
+            ],
+            "median_variance_multiplier": 1.7014526033169428,
+            "score_exceedances": 28,
+            "chosen_direction_ratio_exceedances": 25
+          },
+          "rolling_all_directions_14d": {
+            "mean_exposure": 0.5288342057360551,
+            "breaches": 32,
+            "mean_realized_risk_as_share_of_cap": 0.8678570685837128,
+            "mean_excess_as_share_of_cap": 0.45327213223299156,
+            "max_realized_risk_as_share_of_cap": 15.626298471897483,
+            "margin_binding_windows": 22,
+            "breaches_by_week": [
+              4,
+              12,
+              11,
+              2,
+              3
+            ],
+            "median_variance_multiplier": 1.595183201936183,
+            "score_exceedances": 35,
+            "chosen_direction_ratio_exceedances": 32
+          },
+          "rolling_all_directions_7d": {
+            "mean_exposure": 0.5316823670766045,
+            "breaches": 28,
+            "mean_realized_risk_as_share_of_cap": 0.8724489289401697,
+            "mean_excess_as_share_of_cap": 0.46837221081702346,
+            "max_realized_risk_as_share_of_cap": 19.841093209723397,
+            "margin_binding_windows": 19,
+            "breaches_by_week": [
+              4,
+              11,
+              5,
+              3,
+              5
+            ],
+            "median_variance_multiplier": 1.6581568042621215,
+            "score_exceedances": 31,
+            "chosen_direction_ratio_exceedances": 28
+          }
+        }
+      }
+    }
+  }
+}

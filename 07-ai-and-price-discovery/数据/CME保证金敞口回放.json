@@ -1,0 +1,1553 @@
+{
+  "cme_sources": {
+    "BTC_margin": "https://www.cmegroup.com/clearing/risk-management/files/BTC-2020-to-present.pdf",
+    "ETH_margin": "https://www.cmegroup.com/clearing/risk-management/files/ETH-2021-to-present.pdf",
+    "contract_units": "https://www.cmegroup.com/articles/faqs/frequently-asked-questions-cryptocurrency-futures.html"
+  },
+  "binance_sources": {
+    "BTCUSDT-1h-2026-07.zip": {
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-07.zip",
+      "checksum_url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-07.zip.CHECKSUM",
+      "sha256": "ec98553c10acdbf3f210c55045614e8d3daf616e407c36718269361b1e972b16"
+    },
+    "BTCUSDT-1h-2026-09.zip": {
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-09.zip",
+      "checksum_url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-09.zip.CHECKSUM",
+      "sha256": "39b31046d702bd7e482e03b125d6fbfd730147aa5d9ad03d8b04bf1961a8e9bd"
+    },
+    "ETHUSDT-1h-2026-07.zip": {
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-07.zip",
+      "checksum_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-07.zip.CHECKSUM",
+      "sha256": "5e8c974c008689943b473ccc5890707d0c2cd0b7e71bdb28c0ad65a87abde338"
+    },
+    "ETHUSDT-1h-2026-09.zip": {
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-09.zip",
+      "checksum_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-09.zip.CHECKSUM",
+      "sha256": "04a3deb832f99c5f4e961c28baa4c6856b1f1cc5a7d887068aafeed6a717f4ac"
+    }
+  },
+  "contract_units": {
+    "BTC": 5,
+    "ETH": 50
+  },
+  "results": {
+    "july_rank_01": {
+      "00UTC": {
+        "summary": {
+          "observations": 9,
+          "initial_pair_margin_usd": 98144,
+          "peak_pair_margin_date": "2026-07-10",
+          "peak_pair_margin_usd": 105638,
+          "price_only_on_peak_pair_date_usd": 106673.17551989373,
+          "peak_prices_only_margin_usd": 108571.64825667498,
+          "low_fixed_exposure_margin_usd": 93509.51683777872,
+          "peak_fixed_exposure_margin_usd": 98896.32130482109,
+          "budget_sensitivity": {
+            "98144.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 1,
+              "max_fractional_size_cut_one_contract_each_pct": 7.094038130218294
+            },
+            "100000.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 5.337094606107651
+            },
+            "100597.60": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 7,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 4.771389083473753
+            },
+            "103051.20": {
+              "days_over_budget_one_contract_each": 5,
+              "days_over_budget_price_only": 7,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 2.4487400367292134
+            },
+            "107958.40": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 2,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "112865.60": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-07-01": {
+            "spot_usdt_per_coin": {
+              "BTC": 58624.71,
+              "ETH": 1572.0
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 72216,
+              "ETH": 25928
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.636710356435028,
+              "ETH": 32.98727735368957
+            },
+            "two_contract_margin_usd": 98144,
+            "price_only_margin_usd": 98144.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 98144.0
+          },
+          "2026-07-02": {
+            "spot_usdt_per_coin": {
+              "BTC": 60024.0,
+              "ETH": 1609.59
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 73986,
+              "ETH": 27272
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.652139144342264,
+              "ETH": 33.88689045036313
+            },
+            "two_contract_margin_usd": 101258,
+            "price_only_margin_usd": 100487.69099959539,
+            "two_contract_margin_minus_price_only_usd": 770.3090004046098,
+            "fixed_exposure_margin_usd": 98896.32130482109
+          },
+          "2026-07-03": {
+            "spot_usdt_per_coin": {
+              "BTC": 61560.0,
+              "ETH": 1700.57
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 73986,
+              "ETH": 27272
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.037037037037038,
+              "ETH": 32.073951675026606
+            },
+            "two_contract_margin_usd": 101258,
+            "price_only_margin_usd": 103880.38160178893,
+            "two_contract_margin_minus_price_only_usd": -2622.381601788933,
+            "fixed_exposure_margin_usd": 95668.34229434868
+          },
+          "2026-07-06": {
+            "spot_usdt_per_coin": {
+              "BTC": 63650.01,
+              "ETH": 1785.65
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76662,
+              "ETH": 28760
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.08860579911928,
+              "ETH": 32.21235964494722
+            },
+            "two_contract_margin_usd": 105422,
+            "price_only_margin_usd": 107858.20893101754,
+            "two_contract_margin_minus_price_only_usd": -2436.208931017536,
+            "fixed_exposure_margin_usd": 95928.2911448128
+          },
+          "2026-07-07": {
+            "spot_usdt_per_coin": {
+              "BTC": 64042.93,
+              "ETH": 1799.56
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76776,
+              "ETH": 28720
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.976417068987942,
+              "ETH": 31.918913512191867
+            },
+            "two_contract_margin_usd": 105496,
+            "price_only_margin_usd": 108571.64825667498,
+            "two_contract_margin_minus_price_only_usd": -3075.6482566749764,
+            "fixed_exposure_margin_usd": 95368.79089600622
+          },
+          "2026-07-08": {
+            "spot_usdt_per_coin": {
+              "BTC": 63364.0,
+              "ETH": 1771.45
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 74916,
+              "ETH": 27928
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.646234454895524,
+              "ETH": 31.531231477038585
+            },
+            "two_contract_margin_usd": 102844,
+            "price_only_margin_usd": 107271.68198535414,
+            "two_contract_margin_minus_price_only_usd": -4427.681985354138,
+            "fixed_exposure_margin_usd": 94096.22981646523
+          },
+          "2026-07-09": {
+            "spot_usdt_per_coin": {
+              "BTC": 62290.01,
+              "ETH": 1743.55
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76062,
+              "ETH": 28016
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.421893655178415,
+              "ETH": 32.13673252846205
+            },
+            "two_contract_margin_usd": 104078,
+            "price_only_margin_usd": 105488.53043848477,
+            "two_contract_margin_minus_price_only_usd": -1410.5304384847695,
+            "fixed_exposure_margin_usd": 96845.79342665488
+          },
+          "2026-07-10": {
+            "spot_usdt_per_coin": {
+              "BTC": 63230.01,
+              "ETH": 1745.17
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76902,
+              "ETH": 28736
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.3245256485014,
+              "ETH": 32.93203527450048
+            },
+            "two_contract_margin_usd": 105638,
+            "price_only_margin_usd": 106673.17551989373,
+            "two_contract_margin_minus_price_only_usd": -1035.1755198937317,
+            "fixed_exposure_margin_usd": 97185.49282730519
+          },
+          "2026-07-13": {
+            "spot_usdt_per_coin": {
+              "BTC": 63780.0,
+              "ETH": 1806.8
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 74820,
+              "ETH": 28432
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.46190028222013,
+              "ETH": 31.472216072614568
+            },
+            "two_contract_margin_usd": 103252,
+            "price_only_margin_usd": 108367.17568799446,
+            "two_contract_margin_minus_price_only_usd": -5115.175687994459,
+            "fixed_exposure_margin_usd": 93509.51683777872
+          }
+        }
+      },
+      "21UTC": {
+        "summary": {
+          "observations": 9,
+          "initial_pair_margin_usd": 98144,
+          "peak_pair_margin_date": "2026-07-10",
+          "peak_pair_margin_usd": 105638,
+          "price_only_on_peak_pair_date_usd": 105370.47428055009,
+          "peak_prices_only_margin_usd": 105401.04088674551,
+          "low_fixed_exposure_margin_usd": 95841.14814961336,
+          "peak_fixed_exposure_margin_usd": 98553.29316052221,
+          "budget_sensitivity": {
+            "98144.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 6,
+              "max_fractional_size_cut_one_contract_each_pct": 7.094038130218294
+            },
+            "100000.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 5.337094606107651
+            },
+            "100597.60": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 4.771389083473753
+            },
+            "103051.20": {
+              "days_over_budget_one_contract_each": 5,
+              "days_over_budget_price_only": 5,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 2.4487400367292134
+            },
+            "107958.40": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "112865.60": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-07-01": {
+            "spot_usdt_per_coin": {
+              "BTC": 60126.0,
+              "ETH": 1617.68
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 72216,
+              "ETH": 25928
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.02155473505638,
+              "ETH": 32.05578359131596
+            },
+            "two_contract_margin_usd": 98144,
+            "price_only_margin_usd": 98144.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 98144.0
+          },
+          "2026-07-02": {
+            "spot_usdt_per_coin": {
+              "BTC": 61584.78,
+              "ETH": 1705.75
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 73986,
+              "ETH": 27272
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.027365202895908,
+              "ETH": 31.97654990473399
+            },
+            "two_contract_margin_usd": 101258,
+            "price_only_margin_usd": 101307.68461126387,
+            "two_contract_margin_minus_price_only_usd": -49.6846112638741,
+            "fixed_exposure_margin_usd": 98097.380634411
+          },
+          "2026-07-03": {
+            "spot_usdt_per_coin": {
+              "BTC": 62776.92,
+              "ETH": 1766.15
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 73986,
+              "ETH": 27272
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.571083130551802,
+              "ETH": 30.88299408317527
+            },
+            "two_contract_margin_usd": 101258,
+            "price_only_margin_usd": 103707.62208881413,
+            "two_contract_margin_minus_price_only_usd": -2449.622088814125,
+            "fixed_exposure_margin_usd": 95841.14814961336
+          },
+          "2026-07-06": {
+            "spot_usdt_per_coin": {
+              "BTC": 63828.0,
+              "ETH": 1793.04
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76662,
+              "ETH": 28760
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.021432600112803,
+              "ETH": 32.07959666265114
+            },
+            "two_contract_margin_usd": 105422,
+            "price_only_margin_usd": 105401.04088674551,
+            "two_contract_margin_minus_price_only_usd": 20.95911325448833,
+            "fixed_exposure_margin_usd": 98162.89379033787
+          },
+          "2026-07-07": {
+            "spot_usdt_per_coin": {
+              "BTC": 63697.99,
+              "ETH": 1784.12
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76776,
+              "ETH": 28720
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.10625515812979,
+              "ETH": 32.19514382440643
+            },
+            "two_contract_margin_usd": 105496,
+            "price_only_margin_usd": 105101.91997537302,
+            "two_contract_margin_minus_price_only_usd": 394.08002462697914,
+            "fixed_exposure_margin_usd": 98511.3550128185
+          },
+          "2026-07-08": {
+            "spot_usdt_per_coin": {
+              "BTC": 62099.61,
+              "ETH": 1736.42
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 74916,
+              "ETH": 27928
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.127687758425537,
+              "ETH": 32.16733278815033
+            },
+            "two_contract_margin_usd": 102844,
+            "price_only_margin_usd": 102417.61090384917,
+            "two_contract_margin_minus_price_only_usd": 426.3890961508296,
+            "fixed_exposure_margin_usd": 98553.29316052221
+          },
+          "2026-07-09": {
+            "spot_usdt_per_coin": {
+              "BTC": 63313.38,
+              "ETH": 1748.76
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76062,
+              "ETH": 28016
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.027148763815802,
+              "ETH": 32.04098904366523
+            },
+            "two_contract_margin_usd": 104078,
+            "price_only_margin_usd": 104073.22721314605,
+            "two_contract_margin_minus_price_only_usd": 4.772786853951402,
+            "fixed_exposure_margin_usd": 98148.85090673761
+          },
+          "2026-07-10": {
+            "spot_usdt_per_coin": {
+              "BTC": 63841.25,
+              "ETH": 1790.14
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76902,
+              "ETH": 28736
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.0916335441427,
+              "ETH": 32.10475158367502
+            },
+            "two_contract_margin_usd": 105638,
+            "price_only_margin_usd": 105370.47428055009,
+            "two_contract_margin_minus_price_only_usd": 267.5257194499136,
+            "fixed_exposure_margin_usd": 98394.2851946959
+          },
+          "2026-07-13": {
+            "spot_usdt_per_coin": {
+              "BTC": 62210.99,
+              "ETH": 1767.33
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 74820,
+              "ETH": 28432
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.053627823636948,
+              "ETH": 32.17508897602598
+            },
+            "two_contract_margin_usd": 103252,
+            "price_only_margin_usd": 103046.80907757248,
+            "two_contract_margin_minus_price_only_usd": 205.19092242751503,
+            "fixed_exposure_margin_usd": 98336.92029356863
+          }
+        }
+      },
+      "24UTC": {
+        "summary": {
+          "observations": 9,
+          "initial_pair_margin_usd": 98144,
+          "peak_pair_margin_date": "2026-07-10",
+          "peak_pair_margin_usd": 105638,
+          "price_only_on_peak_pair_date_usd": 106138.81669367777,
+          "peak_prices_only_margin_usd": 106138.81669367777,
+          "low_fixed_exposure_margin_usd": 95927.00582389299,
+          "peak_fixed_exposure_margin_usd": 98824.69637218984,
+          "budget_sensitivity": {
+            "98144.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 1,
+              "max_fractional_size_cut_one_contract_each_pct": 7.094038130218294
+            },
+            "100000.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 5.337094606107651
+            },
+            "100597.60": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 4.771389083473753
+            },
+            "103051.20": {
+              "days_over_budget_one_contract_each": 5,
+              "days_over_budget_price_only": 6,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 2.4487400367292134
+            },
+            "107958.40": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "112865.60": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-07-01": {
+            "spot_usdt_per_coin": {
+              "BTC": 60024.0,
+              "ETH": 1609.58
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 72216,
+              "ETH": 25928
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.06237504998001,
+              "ETH": 32.21710011307297
+            },
+            "two_contract_margin_usd": 98144,
+            "price_only_margin_usd": 98144.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 98144.0
+          },
+          "2026-07-02": {
+            "spot_usdt_per_coin": {
+              "BTC": 61560.0,
+              "ETH": 1700.57
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 73986,
+              "ETH": 27272
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.037037037037038,
+              "ETH": 32.073951675026606
+            },
+            "two_contract_margin_usd": 101258,
+            "price_only_margin_usd": 101457.70737348273,
+            "two_contract_margin_minus_price_only_usd": -199.70737348272814,
+            "fixed_exposure_margin_usd": 97952.75112410022
+          },
+          "2026-07-03": {
+            "spot_usdt_per_coin": {
+              "BTC": 62583.26,
+              "ETH": 1758.21
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 73986,
+              "ETH": 27272
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.644022379147398,
+              "ETH": 31.022460343189948
+            },
+            "two_contract_margin_usd": 101258,
+            "price_only_margin_usd": 103617.3074934236,
+            "two_contract_margin_minus_price_only_usd": -2359.3074934236065,
+            "fixed_exposure_margin_usd": 95927.00582389299
+          },
+          "2026-07-06": {
+            "spot_usdt_per_coin": {
+              "BTC": 64042.02,
+              "ETH": 1799.56
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76662,
+              "ETH": 28760
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.941156134675328,
+              "ETH": 31.963368823490185
+            },
+            "two_contract_margin_usd": 105422,
+            "price_only_margin_usd": 106038.45754965683,
+            "two_contract_margin_minus_price_only_usd": -616.4575496568286,
+            "fixed_exposure_margin_usd": 97575.99738684425
+          },
+          "2026-07-07": {
+            "spot_usdt_per_coin": {
+              "BTC": 63363.99,
+              "ETH": 1771.45
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76776,
+              "ETH": 28720
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.23332242808573,
+              "ETH": 32.42541420869909
+            },
+            "two_contract_margin_usd": 105496,
+            "price_only_margin_usd": 104769.8955998107,
+            "two_contract_margin_minus_price_only_usd": 726.1044001893024,
+            "fixed_exposure_margin_usd": 98824.69637218984
+          },
+          "2026-07-08": {
+            "spot_usdt_per_coin": {
+              "BTC": 62290.0,
+              "ETH": 1743.54
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 74916,
+              "ETH": 27928
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.053941242575053,
+              "ETH": 32.035972790988446
+            },
+            "two_contract_margin_usd": 102844,
+            "price_only_margin_usd": 103028.16845873636,
+            "two_contract_margin_minus_price_only_usd": -184.16845873635611,
+            "fixed_exposure_margin_usd": 97972.91899967584
+          },
+          "2026-07-09": {
+            "spot_usdt_per_coin": {
+              "BTC": 63230.0,
+              "ETH": 1745.16
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76062,
+              "ETH": 28016
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.05883283251621,
+              "ETH": 32.10708473721607
+            },
+            "two_contract_margin_usd": 104078,
+            "price_only_margin_usd": 104185.19593717702,
+            "two_contract_margin_minus_price_only_usd": -107.19593717702082,
+            "fixed_exposure_margin_usd": 98044.82982261176
+          },
+          "2026-07-10": {
+            "spot_usdt_per_coin": {
+              "BTC": 64161.72,
+              "ETH": 1796.85
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 76902,
+              "ETH": 28736
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.971302514957518,
+              "ETH": 31.98486239808554
+            },
+            "two_contract_margin_usd": 105638,
+            "price_only_margin_usd": 106138.81669367777,
+            "two_contract_margin_minus_price_only_usd": -500.8166936777707,
+            "fixed_exposure_margin_usd": 97683.77051724575
+          },
+          "2026-07-13": {
+            "spot_usdt_per_coin": {
+              "BTC": 62334.52,
+              "ETH": 1776.72
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 74820,
+              "ETH": 28432
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 24.00596010043873,
+              "ETH": 32.005043000585346
+            },
+            "two_contract_margin_usd": 103252,
+            "price_only_margin_usd": 103616.2129964735,
+            "two_contract_margin_minus_price_only_usd": -364.2129964735068,
+            "fixed_exposure_margin_usd": 97804.0260098778
+          }
+        }
+      }
+    },
+    "july_rank_10": {
+      "00UTC": {
+        "summary": {
+          "observations": 9,
+          "initial_pair_margin_usd": 106096,
+          "peak_pair_margin_date": "2026-07-10",
+          "peak_pair_margin_usd": 114078,
+          "price_only_on_peak_pair_date_usd": 115321.39989452083,
+          "peak_prices_only_margin_usd": 117377.07799957093,
+          "low_fixed_exposure_margin_usd": 101042.66927025697,
+          "peak_fixed_exposure_margin_usd": 106795.67459342434,
+          "budget_sensitivity": {
+            "106096.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 1,
+              "max_fractional_size_cut_one_contract_each_pct": 6.996966987499775
+            },
+            "108748.40": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 7,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 4.671891162187281
+            },
+            "111400.80": {
+              "days_over_budget_one_contract_each": 5,
+              "days_over_budget_price_only": 7,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 2.3468153368747635
+            },
+            "116705.60": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 2,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "122010.40": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-07-01": {
+            "spot_usdt_per_coin": {
+              "BTC": 58624.71,
+              "ETH": 1572.0
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 77904,
+              "ETH": 28192
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 26.577189038547058,
+              "ETH": 35.8676844783715
+            },
+            "two_contract_margin_usd": 106096,
+            "price_only_margin_usd": 106096.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 106096.0
+          },
+          "2026-07-02": {
+            "spot_usdt_per_coin": {
+              "BTC": 60024.0,
+              "ETH": 1609.59
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 79722,
+              "ETH": 29624
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 26.563374650139945,
+              "ETH": 36.8093738156922
+            },
+            "two_contract_margin_usd": 109346,
+            "price_only_margin_usd": 108629.59287225842,
+            "two_contract_margin_minus_price_only_usd": 716.4071277415787,
+            "fixed_exposure_margin_usd": 106795.67459342434
+          },
+          "2026-07-03": {
+            "spot_usdt_per_coin": {
+              "BTC": 61560.0,
+              "ETH": 1700.57
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 79722,
+              "ETH": 29624
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.900584795321638,
+              "ETH": 34.84008303098373
+            },
+            "two_contract_margin_usd": 109346,
+            "price_only_margin_usd": 112302.34195733994,
+            "two_contract_margin_minus_price_only_usd": -2956.341957339944,
+            "fixed_exposure_margin_usd": 103305.01888516023
+          },
+          "2026-07-06": {
+            "spot_usdt_per_coin": {
+              "BTC": 63650.01,
+              "ETH": 1785.65
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82680,
+              "ETH": 31232
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.97957172355511,
+              "ETH": 34.981099319575506
+            },
+            "two_contract_margin_usd": 113912,
+            "price_only_margin_usd": 116605.48279817257,
+            "two_contract_margin_minus_price_only_usd": -2693.4827981725684,
+            "fixed_exposure_margin_usd": 103647.38697606727
+          },
+          "2026-07-07": {
+            "spot_usdt_per_coin": {
+              "BTC": 64042.93,
+              "ETH": 1799.56
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80706,
+              "ETH": 31160
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.20371881798662,
+              "ETH": 34.630687501389225
+            },
+            "two_contract_margin_usd": 111866,
+            "price_only_margin_usd": 117377.07799957093,
+            "two_contract_margin_minus_price_only_usd": -5511.077999570931,
+            "fixed_exposure_margin_usd": 101097.75570739237
+          },
+          "2026-07-08": {
+            "spot_usdt_per_coin": {
+              "BTC": 63364.0,
+              "ETH": 1771.45
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80754,
+              "ETH": 30304
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.488921153967553,
+              "ETH": 34.213779672020095
+            },
+            "two_contract_margin_usd": 111058,
+            "price_only_margin_usd": 115970.75514653038,
+            "two_contract_margin_minus_price_only_usd": -4912.755146530384,
+            "fixed_exposure_margin_usd": 101606.06136541846
+          },
+          "2026-07-09": {
+            "spot_usdt_per_coin": {
+              "BTC": 62290.01,
+              "ETH": 1743.55
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82002,
+              "ETH": 30432
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 26.329101568614295,
+              "ETH": 34.908089816753176
+            },
+            "two_contract_margin_usd": 112434,
+            "price_only_margin_usd": 114043.21918528165,
+            "two_contract_margin_minus_price_only_usd": -1609.2191852816468,
+            "fixed_exposure_margin_usd": 104614.5557969959
+          },
+          "2026-07-10": {
+            "spot_usdt_per_coin": {
+              "BTC": 63230.01,
+              "ETH": 1745.17
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82878,
+              "ETH": 31200
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 26.21476732330107,
+              "ETH": 35.75582894503114
+            },
+            "two_contract_margin_usd": 114078,
+            "price_only_margin_usd": 115321.39989452083,
+            "two_contract_margin_minus_price_only_usd": -1243.3998945208295,
+            "fixed_exposure_margin_usd": 104945.73815309456
+          },
+          "2026-07-13": {
+            "spot_usdt_per_coin": {
+              "BTC": 63780.0,
+              "ETH": 1806.8
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80706,
+              "ETH": 30872
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.307619943555974,
+              "ETH": 34.17312375470445
+            },
+            "two_contract_margin_usd": 111578,
+            "price_only_margin_usd": 117157.52200168738,
+            "two_contract_margin_minus_price_only_usd": -5579.522001687379,
+            "fixed_exposure_margin_usd": 101042.66927025697
+          }
+        }
+      },
+      "21UTC": {
+        "summary": {
+          "observations": 9,
+          "initial_pair_margin_usd": 106096,
+          "peak_pair_margin_date": "2026-07-10",
+          "peak_pair_margin_usd": 114078,
+          "price_only_on_peak_pair_date_usd": 113915.30572823429,
+          "peak_prices_only_margin_usd": 113948.67751860849,
+          "low_fixed_exposure_margin_usd": 103489.21149827626,
+          "peak_fixed_exposure_margin_usd": 106419.27778005767,
+          "budget_sensitivity": {
+            "106096.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 3,
+              "max_fractional_size_cut_one_contract_each_pct": 6.996966987499775
+            },
+            "108748.40": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 4.671891162187281
+            },
+            "111400.80": {
+              "days_over_budget_one_contract_each": 5,
+              "days_over_budget_price_only": 6,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 2.3468153368747635
+            },
+            "116705.60": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "122010.40": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-07-01": {
+            "spot_usdt_per_coin": {
+              "BTC": 60126.0,
+              "ETH": 1617.68
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 77904,
+              "ETH": 28192
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.913581478894322,
+              "ETH": 34.85485386479402
+            },
+            "two_contract_margin_usd": 106096,
+            "price_only_margin_usd": 106096.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 106096.0
+          },
+          "2026-07-02": {
+            "spot_usdt_per_coin": {
+              "BTC": 61584.78,
+              "ETH": 1705.75
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 79722,
+              "ETH": 29624
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.890163121472543,
+              "ETH": 34.734281108017
+            },
+            "two_contract_margin_usd": 109346,
+            "price_only_margin_usd": 109520.94420942527,
+            "two_contract_margin_minus_price_only_usd": -174.94420942527358,
+            "fixed_exposure_margin_usd": 105928.07332349138
+          },
+          "2026-07-03": {
+            "spot_usdt_per_coin": {
+              "BTC": 62776.92,
+              "ETH": 1766.15
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 79722,
+              "ETH": 29624
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.398506330033396,
+              "ETH": 33.546414517453215
+            },
+            "two_contract_margin_usd": 109346,
+            "price_only_margin_usd": 112118.19164735451,
+            "two_contract_margin_minus_price_only_usd": -2772.1916473545134,
+            "fixed_exposure_margin_usd": 103489.21149827626
+          },
+          "2026-07-06": {
+            "spot_usdt_per_coin": {
+              "BTC": 63828.0,
+              "ETH": 1793.04
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82680,
+              "ETH": 31232
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.907125399511187,
+              "ETH": 34.83692499888458
+            },
+            "two_contract_margin_usd": 113912,
+            "price_only_margin_usd": 113948.67751860849,
+            "two_contract_margin_minus_price_only_usd": -36.677518608485116,
+            "fixed_exposure_margin_usd": 106062.08950464829
+          },
+          "2026-07-07": {
+            "spot_usdt_per_coin": {
+              "BTC": 63697.99,
+              "ETH": 1784.12
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80706,
+              "ETH": 31160
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.340203042513586,
+              "ETH": 34.93038584848553
+            },
+            "two_contract_margin_usd": 111866,
+            "price_only_margin_usd": 113624.77363396794,
+            "two_contract_margin_minus_price_only_usd": -1758.7736339679395,
+            "fixed_exposure_margin_usd": 104433.34569639762
+          },
+          "2026-07-08": {
+            "spot_usdt_per_coin": {
+              "BTC": 62099.61,
+              "ETH": 1736.42
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80754,
+              "ETH": 30304
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 26.007892803191517,
+              "ETH": 34.90399788069707
+            },
+            "two_contract_margin_usd": 111058,
+            "price_only_margin_usd": 110722.49785108084,
+            "two_contract_margin_minus_price_only_usd": 335.50214891915675,
+            "fixed_exposure_margin_usd": 106419.27778005767
+          },
+          "2026-07-09": {
+            "spot_usdt_per_coin": {
+              "BTC": 63313.38,
+              "ETH": 1748.76
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82002,
+              "ETH": 30432
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.903529396156078,
+              "ETH": 34.80408975502642
+            },
+            "two_contract_margin_usd": 112434,
+            "price_only_margin_usd": 112510.2086890085,
+            "two_contract_margin_minus_price_only_usd": -76.20868900850473,
+            "fixed_exposure_margin_usd": 106024.72038111958
+          },
+          "2026-07-10": {
+            "spot_usdt_per_coin": {
+              "BTC": 63841.25,
+              "ETH": 1790.14
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82878,
+              "ETH": 31200
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.96377733831966,
+              "ETH": 34.85760890209704
+            },
+            "two_contract_margin_usd": 114078,
+            "price_only_margin_usd": 113915.30572823429,
+            "two_contract_margin_minus_price_only_usd": 162.69427176570753,
+            "fixed_exposure_margin_usd": 106249.13219656257
+          },
+          "2026-07-13": {
+            "spot_usdt_per_coin": {
+              "BTC": 62210.99,
+              "ETH": 1767.33
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80706,
+              "ETH": 30872
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.945897983619936,
+              "ETH": 34.93631636423305
+            },
+            "two_contract_margin_usd": 111578,
+            "price_only_margin_usd": 111405.49235281721,
+            "two_contract_margin_minus_price_only_usd": 172.50764718279243,
+            "fixed_exposure_margin_usd": 106259.04323620288
+          }
+        }
+      },
+      "24UTC": {
+        "summary": {
+          "observations": 9,
+          "initial_pair_margin_usd": 106096,
+          "peak_pair_margin_date": "2026-07-10",
+          "peak_pair_margin_usd": 114078,
+          "price_only_on_peak_pair_date_usd": 114746.3255933948,
+          "peak_prices_only_margin_usd": 114746.3255933948,
+          "low_fixed_exposure_margin_usd": 103581.61371550325,
+          "peak_fixed_exposure_margin_usd": 106096.0,
+          "budget_sensitivity": {
+            "106096.00": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 6.996966987499775
+            },
+            "108748.40": {
+              "days_over_budget_one_contract_each": 8,
+              "days_over_budget_price_only": 8,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 4.671891162187281
+            },
+            "111400.80": {
+              "days_over_budget_one_contract_each": 5,
+              "days_over_budget_price_only": 6,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 2.3468153368747635
+            },
+            "116705.60": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "122010.40": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-07-01": {
+            "spot_usdt_per_coin": {
+              "BTC": 60024.0,
+              "ETH": 1609.58
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 77904,
+              "ETH": 28192
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.95761695321871,
+              "ETH": 35.03025634016327
+            },
+            "two_contract_margin_usd": 106096,
+            "price_only_margin_usd": 106096.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 106096.0
+          },
+          "2026-07-02": {
+            "spot_usdt_per_coin": {
+              "BTC": 61560.0,
+              "ETH": 1700.57
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 79722,
+              "ETH": 29624
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.900584795321638,
+              "ETH": 34.84008303098373
+            },
+            "two_contract_margin_usd": 109346,
+            "price_only_margin_usd": 109683.24649420292,
+            "two_contract_margin_minus_price_only_usd": -337.24649420291826,
+            "fixed_exposure_margin_usd": 105771.7855102247
+          },
+          "2026-07-03": {
+            "spot_usdt_per_coin": {
+              "BTC": 62583.26,
+              "ETH": 1758.21
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 79722,
+              "ETH": 29624
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.477100425896637,
+              "ETH": 33.69790866847532
+            },
+            "two_contract_margin_usd": 109346,
+            "price_only_margin_usd": 112020.88803810396,
+            "two_contract_margin_minus_price_only_usd": -2674.8880381039635,
+            "fixed_exposure_margin_usd": 103581.61371550325
+          },
+          "2026-07-06": {
+            "spot_usdt_per_coin": {
+              "BTC": 64042.02,
+              "ETH": 1799.56
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82680,
+              "ETH": 31232
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.820547196980986,
+              "ETH": 34.7107070617262
+            },
+            "two_contract_margin_usd": 113912,
+            "price_only_margin_usd": 114638.4352532707,
+            "two_contract_margin_minus_price_only_usd": -726.435253270698,
+            "fixed_exposure_margin_usd": 105427.45618378595
+          },
+          "2026-07-07": {
+            "spot_usdt_per_coin": {
+              "BTC": 63363.99,
+              "ETH": 1771.45
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80706,
+              "ETH": 31160
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.473774615519,
+              "ETH": 35.180219594117816
+            },
+            "two_contract_margin_usd": 111866,
+            "price_only_margin_usd": 113266.08284927017,
+            "two_contract_margin_minus_price_only_usd": -1400.0828492701694,
+            "fixed_exposure_margin_usd": 104764.58130324571
+          },
+          "2026-07-08": {
+            "spot_usdt_per_coin": {
+              "BTC": 62290.0,
+              "ETH": 1743.54
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80754,
+              "ETH": 30304
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.928399422058114,
+              "ETH": 34.761462312307145
+            },
+            "two_contract_margin_usd": 111058,
+            "price_only_margin_usd": 111383.32457046381,
+            "two_contract_margin_minus_price_only_usd": -325.32457046381023,
+            "fixed_exposure_margin_usd": 105791.98959980247
+          },
+          "2026-07-09": {
+            "spot_usdt_per_coin": {
+              "BTC": 63230.0,
+              "ETH": 1745.16
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82002,
+              "ETH": 30432
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.937687806421003,
+              "ETH": 34.875885305645326
+            },
+            "two_contract_margin_usd": 112434,
+            "price_only_margin_usd": 112631.70707490064,
+            "two_contract_margin_minus_price_only_usd": -197.70707490063796,
+            "fixed_exposure_margin_usd": 105911.95237976102
+          },
+          "2026-07-10": {
+            "spot_usdt_per_coin": {
+              "BTC": 64161.72,
+              "ETH": 1796.85
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 82878,
+              "ETH": 31200
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.834095470009224,
+              "ETH": 34.72743968611737
+            },
+            "two_contract_margin_usd": 114078,
+            "price_only_margin_usd": 114746.3255933948,
+            "two_contract_margin_minus_price_only_usd": -668.3255933947949,
+            "fixed_exposure_margin_usd": 105481.58350958207
+          },
+          "2026-07-13": {
+            "spot_usdt_per_coin": {
+              "BTC": 62334.52,
+              "ETH": 1776.72
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 80706,
+              "ETH": 30872
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 25.89448029759434,
+              "ETH": 34.75167724796254
+            },
+            "two_contract_margin_usd": 111578,
+            "price_only_margin_usd": 112022.25817848499,
+            "two_contract_margin_minus_price_only_usd": -444.2581784849899,
+            "fixed_exposure_margin_usd": 105682.3166015279
+          }
+        }
+      }
+    },
+    "september_rank_10": {
+      "00UTC": {
+        "summary": {
+          "observations": 2,
+          "initial_pair_margin_usd": 143511,
+          "peak_pair_margin_date": "2026-09-29",
+          "peak_pair_margin_usd": 143511,
+          "price_only_on_peak_pair_date_usd": 143511.0,
+          "peak_prices_only_margin_usd": 143530.50752662588,
+          "low_fixed_exposure_margin_usd": 143121.1962435347,
+          "peak_fixed_exposure_margin_usd": 143511.0,
+          "budget_sensitivity": {
+            "143511.00": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 1,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "147098.77": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "150686.55": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "157862.10": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "165037.65": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-09-29": {
+            "spot_usdt_per_coin": {
+              "BTC": 83500.01,
+              "ETH": 2688.71
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 99523,
+              "ETH": 43988
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.837841456545934,
+              "ETH": 32.72052396874337
+            },
+            "two_contract_margin_usd": 143511,
+            "price_only_margin_usd": 143511.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 143511.0
+          },
+          "2026-09-30": {
+            "spot_usdt_per_coin": {
+              "BTC": 83663.66,
+              "ETH": 2677.98
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 99506,
+              "ETH": 43635
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.787149641791906,
+              "ETH": 32.58799542939081
+            },
+            "two_contract_margin_usd": 143141,
+            "price_only_margin_usd": 143530.50752662588,
+            "two_contract_margin_minus_price_only_usd": -389.5075266258791,
+            "fixed_exposure_margin_usd": 143121.1962435347
+          }
+        }
+      },
+      "21UTC": {
+        "summary": {
+          "observations": 2,
+          "initial_pair_margin_usd": 143511,
+          "peak_pair_margin_date": "2026-09-29",
+          "peak_pair_margin_usd": 143511,
+          "price_only_on_peak_pair_date_usd": 143511.0,
+          "peak_prices_only_margin_usd": 143511.0,
+          "low_fixed_exposure_margin_usd": 143182.13714497673,
+          "peak_fixed_exposure_margin_usd": 143511.0,
+          "budget_sensitivity": {
+            "143511.00": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "147098.77": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "150686.55": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "157862.10": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "165037.65": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-09-29": {
+            "spot_usdt_per_coin": {
+              "BTC": 83616.39,
+              "ETH": 2689.26
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 99523,
+              "ETH": 43988
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.804663176681032,
+              "ETH": 32.71383205788953
+            },
+            "two_contract_margin_usd": 143511,
+            "price_only_margin_usd": 143511.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 143511.0
+          },
+          "2026-09-30": {
+            "spot_usdt_per_coin": {
+              "BTC": 83673.99,
+              "ETH": 2682.52
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 99506,
+              "ETH": 43635
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.78421299139673,
+              "ETH": 32.532842252807065
+            },
+            "two_contract_margin_usd": 143141,
+            "price_only_margin_usd": 143469.31181591377,
+            "two_contract_margin_minus_price_only_usd": -328.3118159137666,
+            "fixed_exposure_margin_usd": 143182.13714497673
+          }
+        }
+      },
+      "24UTC": {
+        "summary": {
+          "observations": 2,
+          "initial_pair_margin_usd": 143511,
+          "peak_pair_margin_date": "2026-09-29",
+          "peak_pair_margin_usd": 143511,
+          "price_only_on_peak_pair_date_usd": 143511.0,
+          "peak_prices_only_margin_usd": 143595.24548158856,
+          "low_fixed_exposure_margin_usd": 143058.21884081129,
+          "peak_fixed_exposure_margin_usd": 143511.0,
+          "budget_sensitivity": {
+            "143511.00": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 1,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "147098.77": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "150686.55": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "157862.10": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            },
+            "165037.65": {
+              "days_over_budget_one_contract_each": 0,
+              "days_over_budget_price_only": 0,
+              "days_over_budget_fixed_exposure": 0,
+              "max_fractional_size_cut_one_contract_each_pct": 0
+            }
+          }
+        },
+        "dates": {
+          "2026-09-29": {
+            "spot_usdt_per_coin": {
+              "BTC": 83663.66,
+              "ETH": 2677.98
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 99523,
+              "ETH": 43988
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.79121353285285,
+              "ETH": 32.85162697256888
+            },
+            "two_contract_margin_usd": 143511,
+            "price_only_margin_usd": 143511.0,
+            "two_contract_margin_minus_price_only_usd": 0.0,
+            "fixed_exposure_margin_usd": 143511.0
+          },
+          "2026-09-30": {
+            "spot_usdt_per_coin": {
+              "BTC": 83623.6,
+              "ETH": 2686.01
+            },
+            "cme_margin_one_contract_usd": {
+              "BTC": 99506,
+              "ETH": 43635
+            },
+            "spot_equivalent_margin_rate_pct": {
+              "BTC": 23.79854490837515,
+              "ETH": 32.49057151685958
+            },
+            "two_contract_margin_usd": 143141,
+            "price_only_margin_usd": 143595.24548158856,
+            "two_contract_margin_minus_price_only_usd": -454.2454815885576,
+            "fixed_exposure_margin_usd": 143058.21884081129
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "data_check": {
+    "quarter_3_2026_crosschecks": {
+      "CTA": {
+        "reconstructed": 0.1277124662615572,
+        "published": 0.1277,
+        "difference_bps": 0.12466261557181335
+      },
+      "DBMF": {
+        "reconstructed": 0.06749588262025097,
+        "published": 0.0675,
+        "difference_bps": -0.04117379749035699
+      }
+    },
+    "nav_dates_without_both_closes": [
+      "2022-03-07"
+    ],
+    "unavailable_factor_dates_with_both_closes": [
+      "2026-04-02",
+      "2026-11-10"
+    ],
+    "dbmf_implied_distributions": {
+      "2022-12-28": 2.2474,
+      "2023-12-27": 0.7496,
+      "2024-03-26": 0.1573,
+      "2024-06-27": 0.254,
+      "2024-09-27": 0.2507,
+      "2024-12-27": 0.8409,
+      "2025-03-27": 0.1789,
+      "2025-06-27": 0.1714,
+      "2025-09-29": 0.1411,
+      "2025-12-30": 1.168,
+      "2026-03-30": 0.1186,
+      "2026-06-29": 0.1529,
+      "2026-09-29": 0.1456
+    },
+    "dbmf_max_non_distribution_adjustment_dollars": 0.00010033629027836888
+  },
+  "first_test_return_ends": "2024-01-03",
+  "last": "2026-11-20",
+  "initial_fit_returns": 456,
+  "N": 723,
+  "static_raw_hedges": [
+    0.553936005150519,
+    0.7268639072283148,
+    1.027221835007148
+  ],
+  "hedge_mode_order": [
+    "minimum_variance",
+    "penalized_beta",
+    "index_beta_neutral"
+  ],
+  "unconstrained_hindsight_constant_hedges": [
+    0.722475310745833,
+    0.8957658603686774,
+    1.3002594564697871
+  ],
+  "rolling_clipped_fit_counts": {
+    "w63_step1_lag1": [
+      7,
+      45,
+      210
+    ],
+    "w63_step5_lag1": [
+      2,
+      9,
+      42
+    ],
+    "w63_step21_lag1": [
+      0,
+      2,
+      11
+    ],
+    "w126_step21_lag1": [
+      0,
+      1,
+      6
+    ],
+    "w252_step21_lag1": [
+      0,
+      0,
+      0
+    ],
+    "w63_step21_lag2": [
+      0,
+      2,
+      11
+    ]
+  },
+  "policies": {
+    "unhedged": {
+      "N": 723,
+      "hedge_mean": 0.0,
+      "hedge_q05_q95": [
+        0.0,
+        0.0
+      ],
+      "annualized_vol": 0.18885383548094528,
+      "variance_reduction_vs_unhedged": 0.0,
+      "beta_to_sg": 1.0423649646958697,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 0.0,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": 0.08683146651185975,
+        "trade0_borrow25": 0.08683146651185975,
+        "trade0_borrow100": 0.08683146651185975,
+        "trade0_borrow300": 0.08683146651185975,
+        "trade5_borrow0": 0.08540991511433121,
+        "trade5_borrow25": 0.08540991511433121,
+        "trade5_borrow100": 0.08540991511433121,
+        "trade5_borrow300": 0.08540991511433121,
+        "trade15_borrow0": 0.08256681231927418,
+        "trade15_borrow25": 0.08256681231927418,
+        "trade15_borrow100": 0.08256681231927418,
+        "trade15_borrow300": 0.08256681231927418,
+        "trade30_borrow0": 0.0783021581266887,
+        "trade30_borrow25": 0.0783021581266887,
+        "trade30_borrow100": 0.0783021581266887,
+        "trade30_borrow300": 0.0783021581266887
+      }
+    },
+    "one_for_one": {
+      "N": 723,
+      "hedge_mean": 1.0,
+      "hedge_q05_q95": [
+        1.0,
+        1.0
+      ],
+      "annualized_vol": 0.1732689955315937,
+      "variance_reduction_vs_unhedged": 0.1582364877380169,
+      "beta_to_sg": 0.2407057577512057,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 1.9893396458408723,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.03214676969918271,
+        "trade0_borrow25": -0.03464676969918278,
+        "trade0_borrow100": -0.042146769699182726,
+        "trade0_borrow300": -0.06214676969918262,
+        "trade5_borrow0": -0.03456299091963165,
+        "trade5_borrow25": -0.03706299091963163,
+        "trade5_borrow100": -0.04456299091963166,
+        "trade5_borrow300": -0.06456299091963162,
+        "trade15_borrow0": -0.03939543336052955,
+        "trade15_borrow25": -0.04189543336052954,
+        "trade15_borrow100": -0.04939543336052957,
+        "trade15_borrow300": -0.06939543336052957,
+        "trade30_borrow0": -0.04664409702187642,
+        "trade30_borrow25": -0.04914409702187644,
+        "trade30_borrow100": -0.05664409702187639,
+        "trade30_borrow300": -0.0766440970218764
+      }
+    },
+    "frozen_minimum_variance": {
+      "N": 723,
+      "hedge_mean": 0.5539360051505191,
+      "hedge_q05_q95": [
+        0.553936005150519,
+        0.553936005150519
+      ],
+      "annualized_vol": 0.17148041569873024,
+      "variance_reduction_vs_unhedged": 0.17552510435807178,
+      "beta_to_sg": 0.5982970661088094,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 1.1019668563046414,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": 0.020925137645260074,
+        "trade0_borrow25": 0.019540297632383786,
+        "trade0_borrow100": 0.015385777593754885,
+        "trade0_borrow300": 0.004307057490744546,
+        "trade5_borrow0": 0.018952602819579244,
+        "trade5_borrow25": 0.017567762806702955,
+        "trade5_borrow100": 0.013413242768074035,
+        "trade5_borrow300": 0.002334522665063667,
+        "trade15_borrow0": 0.015007533168217593,
+        "trade15_borrow25": 0.013622693155341264,
+        "trade15_borrow100": 0.009468173116712374,
+        "trade15_borrow300": -0.0016105469862980146,
+        "trade30_borrow0": 0.00908992869117506,
+        "trade30_borrow25": 0.007705088678298761,
+        "trade30_borrow100": 0.003550568639669871,
+        "trade30_borrow300": -0.007528151463340517
+      }
+    },
+    "frozen_penalized_beta": {
+      "N": 723,
+      "hedge_mean": 0.7268639072283148,
+      "hedge_q05_q95": [
+        0.7268639072283148,
+        0.7268639072283148
+      ],
+      "annualized_vol": 0.17042737471164385,
+      "variance_reduction_vs_unhedged": 0.18562001904058156,
+      "beta_to_sg": 0.4596678212705189,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 1.4459791877800887,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": 0.00035048086436804444,
+        "trade0_borrow25": -0.0014666789037026905,
+        "trade0_borrow100": -0.006918158207915108,
+        "trade0_borrow300": -0.02145543635248141,
+        "trade5_borrow0": -0.001794060127050508,
+        "trade5_borrow25": -0.003611219895121291,
+        "trade5_borrow100": -0.00906269919933367,
+        "trade5_borrow300": -0.023599977343899955,
+        "trade15_borrow0": -0.006083142109887661,
+        "trade15_borrow25": -0.007900301877958397,
+        "trade15_borrow100": -0.013351781182170784,
+        "trade15_borrow300": -0.02788905932673709,
+        "trade30_borrow0": -0.012516765084143318,
+        "trade30_borrow25": -0.014333924852214111,
+        "trade30_borrow100": -0.01978540415642648,
+        "trade30_borrow300": -0.03432268230099279
+      }
+    },
+    "frozen_index_beta_neutral": {
+      "N": 723,
+      "hedge_mean": 1.0272218350071483,
+      "hedge_q05_q95": [
+        1.027221835007148,
+        1.027221835007148
+      ],
+      "annualized_vol": 0.17384817486426973,
+      "variance_reduction_vs_unhedged": 0.15259962403138483,
+      "beta_to_sg": 0.21888312308779706,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 2.0434931214531313,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.035385575614761196,
+        "trade0_borrow25": -0.03795363020227902,
+        "trade0_borrow100": -0.04565779396483266,
+        "trade0_borrow300": -0.06620223066497563,
+        "trade5_borrow0": -0.03782887357301629,
+        "trade5_borrow25": -0.04039692816053416,
+        "trade5_borrow100": -0.04810109192308773,
+        "trade5_borrow300": -0.06864552862323076,
+        "trade15_borrow0": -0.042715469489526425,
+        "trade15_borrow25": -0.045283524077044314,
+        "trade15_borrow100": -0.05298768783959791,
+        "trade15_borrow300": -0.07353212453974091,
+        "trade30_borrow0": -0.05004536336429166,
+        "trade30_borrow25": -0.05261341795180956,
+        "trade30_borrow100": -0.060317581714363154,
+        "trade30_borrow300": -0.08086201841450616
+      }
+    },
+    "w63_step1_lag1_minimum_variance": {
+      "N": 723,
+      "hedge_mean": 0.6837292016500495,
+      "hedge_q05_q95": [
+        0.0792606839749547,
+        1.7468355684463202
+      ],
+      "annualized_vol": 0.16671687921068595,
+      "variance_reduction_vs_unhedged": 0.22069488763613798,
+      "beta_to_sg": 0.45400746865539554,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 7.749648786706398,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.014371157710552982,
+        "trade0_borrow25": -0.01607356572014077,
+        "trade0_borrow100": -0.021180789748904163,
+        "trade0_borrow300": -0.034800053825606546,
+        "trade5_borrow0": -0.019667533501434697,
+        "trade5_borrow25": -0.021369941511022485,
+        "trade5_borrow100": -0.02647716553978586,
+        "trade5_borrow300": -0.04009642961648827,
+        "trade15_borrow0": -0.030260285083198134,
+        "trade15_borrow25": -0.03196269309278595,
+        "trade15_borrow100": -0.037069917121549306,
+        "trade15_borrow300": -0.05068918119825167,
+        "trade30_borrow0": -0.04614941245584327,
+        "trade30_borrow25": -0.047851820465431044,
+        "trade30_borrow100": -0.052959044494194474,
+        "trade30_borrow300": -0.06657830857089683
+      }
+    },
+    "w63_step1_lag1_penalized_beta": {
+      "N": 723,
+      "hedge_mean": 0.8520407313301058,
+      "hedge_q05_q95": [
+        0.10951459930522255,
+        2.0
+      ],
+      "annualized_vol": 0.16846736321881328,
+      "variance_reduction_vs_unhedged": 0.204243970221343,
+      "beta_to_sg": 0.31939152461606557,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 8.174030940855662,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.042054281615811734,
+        "trade0_borrow25": -0.0441768726392942,
+        "trade0_borrow100": -0.050544645709741445,
+        "trade0_borrow300": -0.06752537389760079,
+        "trade5_borrow0": -0.047562848483768135,
+        "trade5_borrow25": -0.04968543950725056,
+        "trade5_borrow100": -0.05605321257769779,
+        "trade5_borrow300": -0.0730339407655571,
+        "trade15_borrow0": -0.058579982219680804,
+        "trade15_borrow25": -0.06070257324316323,
+        "trade15_borrow100": -0.06707034631361046,
+        "trade15_borrow300": -0.08405107450146981,
+        "trade30_borrow0": -0.07510568282354986,
+        "trade30_borrow25": -0.07722827384703225,
+        "trade30_borrow100": -0.08359604691747954,
+        "trade30_borrow300": -0.10057677510533884
+      }
+    },
+    "w63_step1_lag1_index_beta_neutral": {
+      "N": 723,
+      "hedge_mean": 1.2349894242293222,
+      "hedge_q05_q95": [
+        0.14151798379414982,
+        2.0
+      ],
+      "annualized_vol": 0.17940606450645394,
+      "variance_reduction_vs_unhedged": 0.09755109954063002,
+      "beta_to_sg": 0.08273924034220609,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 9.415966682242313,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.12308711877999429,
+        "trade0_borrow25": -0.1261782111079862,
+        "trade0_borrow100": -0.13545148809196184,
+        "trade0_borrow300": -0.16018022671589677,
+        "trade5_borrow0": -0.12921665351864398,
+        "trade5_borrow25": -0.13230774584663582,
+        "trade5_borrow100": -0.1415810228306115,
+        "trade5_borrow300": -0.1663097614545465,
+        "trade15_borrow0": -0.14147572299594333,
+        "trade15_borrow25": -0.1445668153239352,
+        "trade15_borrow100": -0.15384009230791085,
+        "trade15_borrow300": -0.17856883093184586,
+        "trade30_borrow0": -0.15986432721189234,
+        "trade30_borrow25": -0.1629554195398842,
+        "trade30_borrow100": -0.1722286965238598,
+        "trade30_borrow300": -0.19695743514779487
+      }
+    },
+    "w63_step5_lag1_minimum_variance": {
+      "N": 723,
+      "hedge_mean": 0.6789953128322205,
+      "hedge_q05_q95": [
+        0.07901660992785137,
+        1.7242829525142942
+      ],
+      "annualized_vol": 0.16665450981048027,
+      "variance_reduction_vs_unhedged": 0.22127786041069142,
+      "beta_to_sg": 0.4629829649531696,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 5.490918196010642,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.016327725700861946,
+        "trade0_borrow25": -0.01802296146163629,
+        "trade0_borrow100": -0.023108668743959306,
+        "trade0_borrow300": -0.036670554830154044,
+        "trade5_borrow0": -0.020494736196395788,
+        "trade5_borrow25": -0.02218997195717011,
+        "trade5_borrow100": -0.02727567923949317,
+        "trade5_borrow300": -0.04083756532568788,
+        "trade15_borrow0": -0.028828757187463475,
+        "trade15_borrow25": -0.030523992948237808,
+        "trade15_borrow100": -0.035609700230560856,
+        "trade15_borrow300": -0.049171586316755576,
+        "trade30_borrow0": -0.041329788674065,
+        "trade30_borrow25": -0.04302502443483934,
+        "trade30_borrow100": -0.048110731717162354,
+        "trade30_borrow300": -0.06167261780335704
+      }
+    },
+    "w63_step5_lag1_penalized_beta": {
+      "N": 723,
+      "hedge_mean": 0.8469698905174083,
+      "hedge_q05_q95": [
+        0.10318249059035957,
+        2.0
+      ],
+      "annualized_vol": 0.16834299917479387,
+      "variance_reduction_vs_unhedged": 0.2054184043455447,
+      "beta_to_sg": 0.3242886255699713,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 6.095487858768187,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.04183436826135802,
+        "trade0_borrow25": -0.04395024420825581,
+        "trade0_borrow100": -0.050297872048949206,
+        "trade0_borrow300": -0.06722487962413155,
+        "trade5_borrow0": -0.04630366358827063,
+        "trade5_borrow25": -0.048419539535168414,
+        "trade5_borrow100": -0.05476716737586182,
+        "trade5_borrow300": -0.07169417495104416,
+        "trade15_borrow0": -0.05524225424209586,
+        "trade15_borrow25": -0.057358130188993654,
+        "trade15_borrow100": -0.06370575802968702,
+        "trade15_borrow300": -0.08063276560486937,
+        "trade30_borrow0": -0.06865014022283367,
+        "trade30_borrow25": -0.07076601616973145,
+        "trade30_borrow100": -0.07711364401042484,
+        "trade30_borrow300": -0.0940406515856072
+      }
+    },
+    "w63_step5_lag1_index_beta_neutral": {
+      "N": 723,
+      "hedge_mean": 1.2349145412388556,
+      "hedge_q05_q95": [
+        0.14954920200263994,
+        2.0
+      ],
+      "annualized_vol": 0.1800924040539952,
+      "variance_reduction_vs_unhedged": 0.09063303754115959,
+      "beta_to_sg": 0.06687289642551858,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 7.713742616990841,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.11526651011823291,
+        "trade0_borrow25": -0.11835721069864974,
+        "trade0_borrow100": -0.12762931243990008,
+        "trade0_borrow300": -0.15235491708323426,
+        "trade5_borrow0": -0.12054493282425685,
+        "trade5_borrow25": -0.12363563340467361,
+        "trade5_borrow100": -0.13290773514592397,
+        "trade5_borrow300": -0.1576333397892582,
+        "trade15_borrow0": -0.1311017782363047,
+        "trade15_borrow25": -0.13419247881672153,
+        "trade15_borrow100": -0.14346458055797187,
+        "trade15_borrow300": -0.16819018520130607,
+        "trade30_borrow0": -0.14693704635437654,
+        "trade30_borrow25": -0.15002774693479332,
+        "trade30_borrow100": -0.15929984867604363,
+        "trade30_borrow300": -0.18402545331937795
+      }
+    },
+    "w63_step21_lag1_minimum_variance": {
+      "N": 723,
+      "hedge_mean": 0.6719684582508813,
+      "hedge_q05_q95": [
+        0.0884871696527775,
+        1.7466416024028621
+      ],
+      "annualized_vol": 0.16619568590458897,
+      "variance_reduction_vs_unhedged": 0.2255598266163743,
+      "beta_to_sg": 0.44893942680215404,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 3.5473077223565257,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.0020898024765204346,
+        "trade0_borrow25": -0.0037652726888996882,
+        "trade0_borrow100": -0.008791683326037372,
+        "trade0_borrow300": -0.022195445025071217,
+        "trade5_borrow0": -0.005285007735227209,
+        "trade5_borrow25": -0.006960477947606472,
+        "trade5_borrow100": -0.011986888584744147,
+        "trade5_borrow300": -0.02539065028377799,
+        "trade15_borrow0": -0.011675418252640806,
+        "trade15_borrow25": -0.013350888465019993,
+        "trade15_borrow100": -0.018377299102157695,
+        "trade15_borrow300": -0.03178106080119157,
+        "trade30_borrow0": -0.02126103402876113,
+        "trade30_borrow25": -0.022936504241140365,
+        "trade30_borrow100": -0.027962914878278056,
+        "trade30_borrow300": -0.04136667657731191
+      }
+    },
+    "w63_step21_lag1_penalized_beta": {
+      "N": 723,
+      "hedge_mean": 0.8414243391847478,
+      "hedge_q05_q95": [
+        0.165789657665835,
+        2.0
+      ],
+      "annualized_vol": 0.1684476182446493,
+      "variance_reduction_vs_unhedged": 0.20443049016427806,
+      "beta_to_sg": 0.31080622016256815,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 4.192734835915222,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.03348925158720204,
+        "trade0_borrow25": -0.03558752451195418,
+        "trade0_borrow100": -0.04188234328621066,
+        "trade0_borrow300": -0.05866852668422782,
+        "trade5_borrow0": -0.03700717040268816,
+        "trade5_borrow25": -0.039105443327440266,
+        "trade5_borrow100": -0.045400262101696724,
+        "trade5_borrow300": -0.06218644549971394,
+        "trade15_borrow0": -0.04404300803366041,
+        "trade15_borrow25": -0.04614128095841251,
+        "trade15_borrow100": -0.05243609973266901,
+        "trade15_borrow300": -0.06922228313068621,
+        "trade30_borrow0": -0.05459676448011877,
+        "trade30_borrow25": -0.05669503740487091,
+        "trade30_borrow100": -0.06298985617912738,
+        "trade30_borrow300": -0.07977603957714456
+      }
+    },
+    "w63_step21_lag1_index_beta_neutral": {
+      "N": 723,
+      "hedge_mean": 1.2547981035537243,
+      "hedge_q05_q95": [
+        0.2544044439785209,
+        2.0
+      ],
+      "annualized_vol": 0.1816542789755936,
+      "variance_reduction_vs_unhedged": 0.07479143217086337,
+      "beta_to_sg": 0.048712505240851654,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 4.9201318634346,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.09753087799703643,
+        "trade0_borrow25": -0.10066363218279208,
+        "trade0_borrow100": -0.11006189474005904,
+        "trade0_borrow300": -0.1351239282261041,
+        "trade5_borrow0": -0.10141249532628227,
+        "trade5_borrow25": -0.10454524951203789,
+        "trade5_borrow100": -0.11394351206930481,
+        "trade5_borrow300": -0.13900554555534994,
+        "trade15_borrow0": -0.10917572998477386,
+        "trade15_borrow25": -0.11230848417052954,
+        "trade15_borrow100": -0.12170674672779645,
+        "trade15_borrow300": -0.1467687802138416,
+        "trade30_borrow0": -0.12082058197251132,
+        "trade30_borrow25": -0.12395333615826695,
+        "trade30_borrow100": -0.13335159871553387,
+        "trade30_borrow300": -0.15841363220157906
+      }
+    },
+    "w126_step21_lag1_minimum_variance": {
+      "N": 723,
+      "hedge_mean": 0.6155349061748668,
+      "hedge_q05_q95": [
+        0.16903680032879514,
+        1.7017030261930868
+      ],
+      "annualized_vol": 0.16710337221957813,
+      "variance_reduction_vs_unhedged": 0.21707743624925357,
+      "beta_to_sg": 0.4969164151701097,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 2.704848564927521,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": 0.005128819505364442,
+        "trade0_borrow25": 0.003598286714570806,
+        "trade0_borrow100": -0.000993311657810082,
+        "trade0_borrow300": -0.013237573984159168,
+        "trade5_borrow0": 0.0023548438253721575,
+        "trade5_borrow25": 0.0008243110345785118,
+        "trade5_borrow100": -0.0037672873378023475,
+        "trade5_borrow300": -0.016011549664151453,
+        "trade15_borrow0": -0.0031931075346123545,
+        "trade15_borrow25": -0.004723640325406,
+        "trade15_borrow100": -0.009315238697786927,
+        "trade15_borrow300": -0.02155950102413603,
+        "trade30_borrow0": -0.011515034574589229,
+        "trade30_borrow25": -0.013045567365382826,
+        "trade30_borrow100": -0.017637165737763732,
+        "trade30_borrow300": -0.029881428064112828
+      }
+    },
+    "w126_step21_lag1_penalized_beta": {
+      "N": 723,
+      "hedge_mean": 0.7722052124753599,
+      "hedge_q05_q95": [
+        0.2943339251987383,
+        1.96303511393896
+      ],
+      "annualized_vol": 0.16724699522007339,
+      "variance_reduction_vs_unhedged": 0.21573103600596177,
+      "beta_to_sg": 0.37192387358452383,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 3.1420571810003834,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.01889794876860033,
+        "trade0_borrow25": -0.02081965538540096,
+        "trade0_borrow100": -0.02658477523580274,
+        "trade0_borrow300": -0.04195842817020749,
+        "trade5_borrow0": -0.021890528756629064,
+        "trade5_borrow25": -0.023812235373429625,
+        "trade5_borrow100": -0.029577355223831446,
+        "trade5_borrow300": -0.04495100815823626,
+        "trade15_borrow0": -0.027875688732686445,
+        "trade15_borrow25": -0.029797395349487076,
+        "trade15_borrow100": -0.035562515199888865,
+        "trade15_borrow300": -0.05093616813429366,
+        "trade30_borrow0": -0.0368534286967726,
+        "trade30_borrow25": -0.03877513531357317,
+        "trade30_borrow100": -0.04454025516397497,
+        "trade30_borrow300": -0.05991390809837983
+      }
+    },
+    "w126_step21_lag1_index_beta_neutral": {
+      "N": 723,
+      "hedge_mean": 1.210967645331756,
+      "hedge_q05_q95": [
+        0.45880238728356826,
+        2.0
+      ],
+      "annualized_vol": 0.18110643039469404,
+      "variance_reduction_vs_unhedged": 0.08036366384516758,
+      "beta_to_sg": 0.06609344568677475,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 4.23244238585423,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.10360661738320802,
+        "trade0_borrow25": -0.10662386076071637,
+        "trade0_borrow100": -0.11567559089324145,
+        "trade0_borrow300": -0.13981353791330828,
+        "trade5_borrow0": -0.10714438997366367,
+        "trade5_borrow25": -0.11016163335117202,
+        "trade5_borrow100": -0.11921336348369706,
+        "trade5_borrow300": -0.14335131050376393,
+        "trade15_borrow0": -0.11421993515457492,
+        "trade15_borrow25": -0.11723717853208324,
+        "trade15_borrow100": -0.12628890866460837,
+        "trade15_borrow300": -0.15042685568467518,
+        "trade30_borrow0": -0.1248332529259418,
+        "trade30_borrow25": -0.12785049630345016,
+        "trade30_borrow100": -0.13690222643597527,
+        "trade30_borrow300": -0.1610401734560421
+      }
+    },
+    "w252_step21_lag1_minimum_variance": {
+      "N": 723,
+      "hedge_mean": 0.5657174357445848,
+      "hedge_q05_q95": [
+        0.24613577980894563,
+        0.9039505688579167
+      ],
+      "annualized_vol": 0.16894066725472293,
+      "variance_reduction_vs_unhedged": 0.19976638352388998,
+      "beta_to_sg": 0.560091599802561,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 2.052825523708879,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": 0.017520329973166895,
+        "trade0_borrow25": 0.016107862060487768,
+        "trade0_borrow100": 0.01187045832245049,
+        "trade0_borrow300": 0.000570715021017706,
+        "trade5_borrow0": 0.015072365813783893,
+        "trade5_borrow25": 0.01365989790110483,
+        "trade5_borrow100": 0.009422494163067523,
+        "trade5_borrow300": -0.0018772491383652467,
+        "trade15_borrow0": 0.010176437495018018,
+        "trade15_borrow25": 0.008763969582338915,
+        "trade15_borrow100": 0.004526565844301589,
+        "trade15_borrow300": -0.006773177457131162,
+        "trade30_borrow0": 0.0028325450168691403,
+        "trade30_borrow25": 0.001420077104190043,
+        "trade30_borrow100": -0.00281732663384723,
+        "trade30_borrow300": -0.014117069935280049
+      }
+    },
+    "w252_step21_lag1_penalized_beta": {
+      "N": 723,
+      "hedge_mean": 0.7324466113619591,
+      "hedge_q05_q95": [
+        0.3849879938614912,
+        1.1731663390676337
+      ],
+      "annualized_vol": 0.1676917680481108,
+      "variance_reduction_vs_unhedged": 0.21155415559522883,
+      "beta_to_sg": 0.42055487833348804,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 2.4703870307468208,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.013329590923602423,
+        "trade0_borrow25": -0.015158423061115882,
+        "trade0_borrow100": -0.020644919473656348,
+        "trade0_borrow300": -0.03527557657376431,
+        "trade5_borrow0": -0.015986335836504335,
+        "trade5_borrow25": -0.017815167974017804,
+        "trade5_borrow100": -0.023301664386558257,
+        "trade5_borrow300": -0.03793232148666621,
+        "trade15_borrow0": -0.02129982566230817,
+        "trade15_borrow25": -0.023128657799821678,
+        "trade15_borrow100": -0.028615154212362135,
+        "trade15_borrow300": -0.043245811312470066,
+        "trade30_borrow0": -0.029270060401013938,
+        "trade30_borrow25": -0.03109889253852748,
+        "trade30_borrow100": -0.03658538895106791,
+        "trade30_borrow300": -0.05121604605117588
+      }
+    },
+    "w252_step21_lag1_index_beta_neutral": {
+      "N": 723,
+      "hedge_mean": 1.1834474211688633,
+      "hedge_q05_q95": [
+        0.6444080365922271,
+        1.6984912814277915
+      ],
+      "annualized_vol": 0.1798073268036655,
+      "variance_reduction_vs_unhedged": 0.09350972357050102,
+      "beta_to_sg": 0.028303906971019515,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 3.871231879164501,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.111080520614123,
+        "trade0_borrow25": -0.11403479795380295,
+        "trade0_borrow100": -0.12289762997284277,
+        "trade0_borrow300": -0.14653184869028227,
+        "trade5_borrow0": -0.11443768795123378,
+        "trade5_borrow25": -0.11739196529091372,
+        "trade5_borrow100": -0.12625479730995354,
+        "trade5_borrow300": -0.14988901602739305,
+        "trade15_borrow0": -0.12115202262545532,
+        "trade15_borrow25": -0.12410629996513524,
+        "trade15_borrow100": -0.13296913198417507,
+        "trade15_borrow300": -0.1566033507016146,
+        "trade30_borrow0": -0.13122352463678755,
+        "trade30_borrow25": -0.13417780197646753,
+        "trade30_borrow100": -0.14304063399550737,
+        "trade30_borrow300": -0.16667485271294688
+      }
+    },
+    "w63_step21_lag2_minimum_variance": {
+      "N": 723,
+      "hedge_mean": 0.6799347691219693,
+      "hedge_q05_q95": [
+        0.06098412852807568,
+        1.7712828658204947
+      ],
+      "annualized_vol": 0.1661853307857068,
+      "variance_reduction_vs_unhedged": 0.22565632936476676,
+      "beta_to_sg": 0.4434117458387093,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 3.410811685042037,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.0068282702609478016,
+        "trade0_borrow25": -0.008523031350661521,
+        "trade0_borrow100": -0.013607314619802788,
+        "trade0_borrow300": -0.027165403337512807,
+        "trade5_borrow0": -0.009955227500997326,
+        "trade5_borrow25": -0.011649988590711076,
+        "trade5_borrow100": -0.016734271859852313,
+        "trade5_borrow300": -0.030292360577562377,
+        "trade15_borrow0": -0.016209141981096402,
+        "trade15_borrow25": -0.017903903070810162,
+        "trade15_borrow100": -0.022988186339951398,
+        "trade15_borrow300": -0.03654627505766142,
+        "trade30_borrow0": -0.025590013701244984,
+        "trade30_borrow25": -0.027284774790958744,
+        "trade30_borrow100": -0.03236905806010001,
+        "trade30_borrow300": -0.04592714677781004
+      }
+    },
+    "w63_step21_lag2_penalized_beta": {
+      "N": 723,
+      "hedge_mean": 0.8516569353394841,
+      "hedge_q05_q95": [
+        0.13633422847167778,
+        2.0
+      ],
+      "annualized_vol": 0.16842189544587977,
+      "variance_reduction_vs_unhedged": 0.20467344654588882,
+      "beta_to_sg": 0.30380102365913664,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 4.101703949620278,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.036418301297744676,
+        "trade0_borrow25": -0.038542336053899354,
+        "trade0_borrow100": -0.04491444032236328,
+        "trade0_borrow300": -0.06190671837160036,
+        "trade5_borrow0": -0.03989070467008334,
+        "trade5_borrow25": -0.042014739426238,
+        "trade5_borrow100": -0.04838684369470193,
+        "trade5_borrow300": -0.06537912174393903,
+        "trade15_borrow0": -0.0468355114147607,
+        "trade15_borrow25": -0.04895954617091532,
+        "trade15_borrow100": -0.05533165043937923,
+        "trade15_borrow300": -0.07232392848861635,
+        "trade30_borrow0": -0.0572527215317766,
+        "trade30_borrow25": -0.05937675628793126,
+        "trade30_borrow100": -0.06574886055639517,
+        "trade30_borrow300": -0.0827411386056323
+      }
+    },
+    "w63_step21_lag2_index_beta_neutral": {
+      "N": 723,
+      "hedge_mean": 1.2527296503630885,
+      "hedge_q05_q95": [
+        0.26284103708313583,
+        2.0
+      ],
+      "annualized_vol": 0.18206576083253892,
+      "variance_reduction_vs_unhedged": 0.07059513436335207,
+      "beta_to_sg": 0.051416305845707104,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 5.143837096925563,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.09835979241797069,
+        "trade0_borrow25": -0.10148851769259198,
+        "trade0_borrow100": -0.11087469351645589,
+        "trade0_borrow300": -0.13590449571342622,
+        "trade5_borrow0": -0.10235326236396197,
+        "trade5_borrow25": -0.10548198763858327,
+        "trade5_borrow100": -0.11486816346244719,
+        "trade5_borrow300": -0.13989796565941753,
+        "trade15_borrow0": -0.11034020225594456,
+        "trade15_borrow25": -0.11346892753056588,
+        "trade15_borrow100": -0.12285510335442974,
+        "trade15_borrow300": -0.14788490555140016,
+        "trade30_borrow0": -0.12232061209391845,
+        "trade30_borrow25": -0.12544933736853972,
+        "trade30_borrow100": -0.13483551319240367,
+        "trade30_borrow300": -0.15986531538937404
+      }
+    },
+    "calibrated_minimum_variance_band": {
+      "N": 723,
+      "hedge_mean": 0.6917461414264064,
+      "hedge_q05_q95": [
+        0.20733258475413316,
+        1.6985816940202467
+      ],
+      "annualized_vol": 0.16628371706201395,
+      "variance_reduction_vs_unhedged": 0.224739192554691,
+      "beta_to_sg": 0.43335186696009365,
+      "annual_long_turnover": 2.8431027950570322,
+      "annual_short_turnover": 2.5915964362155286,
+      "annual_arithmetic_pnl_by_scenario": {
+        "trade0_borrow0": -0.00846767458412071,
+        "trade0_borrow25": -0.010191748062356355,
+        "trade0_borrow100": -0.015363968497063321,
+        "trade0_borrow300": -0.029156556322948567,
+        "trade5_borrow0": -0.011185024199756968,
+        "trade5_borrow25": -0.012909097677992662,
+        "trade5_borrow100": -0.01808131811269961,
+        "trade5_borrow300": -0.03187390593858484,
+        "trade15_borrow0": -0.01661972343102954,
+        "trade15_borrow25": -0.018343796909265225,
+        "trade15_borrow100": -0.0235160173439722,
+        "trade15_borrow300": -0.03730860516985743,
+        "trade30_borrow0": -0.024771772277938392,
+        "trade30_borrow25": -0.026495845756174065,
+        "trade30_borrow100": -0.03166806619088099,
+        "trade30_borrow300": -0.04546065401676623
+      }
+    }
+  },
+  "exploratory_band_calibration": {
+    "trade_start": "2023-01-03",
+    "last_return_ends": "2023-12-29",
+    "N": 249,
+    "width": 0.2,
+    "variances_by_width": {
+      "0.0": 0.00012261128248638713,
+      "0.025": 0.00012354956913242682,
+      "0.05": 0.0001232773748235728,
+      "0.1": 0.00012230618096781206,
+      "0.2": 0.00011980295288126311,
+      "0.3": 0.00011996045726323709
+    }
+  },
+  "paired_block_95_variance_difference_over_unhedged_variance": {
+    "5": {
+      "w63_step21_lag1_minimum_variance_vs_unhedged": [
+        0.14000584684494208,
+        0.30868888340480843
+      ],
+      "w63_step21_lag1_minimum_variance_vs_frozen_minimum_variance": [
+        -0.00831581489065663,
+        0.10705901748017525
+      ],
+      "w63_step21_lag1_minimum_variance_vs_w63_step1_lag1_minimum_variance": [
+        -0.010439180757547153,
+        0.021270426465421155
+      ],
+      "w63_step21_lag1_minimum_variance_vs_w63_step21_lag1_index_beta_neutral": [
+        0.04880878339216501,
+        0.3168986456655454
+      ],
+      "calibrated_minimum_variance_band_vs_w63_step1_lag1_minimum_variance": [
+        -0.010366801300169062,
+        0.01751529094319739
+      ],
+      "calibrated_minimum_variance_band_vs_w63_step21_lag1_minimum_variance": [
+        -0.013572420995474779,
+        0.012677174745415373
+      ]
+    },
+    "20": {
+      "w63_step21_lag1_minimum_variance_vs_unhedged": [
+        0.1371830495728558,
+        0.301584556370773
+      ],
+      "w63_step21_lag1_minimum_variance_vs_frozen_minimum_variance": [
+        -0.008527044121672411,
+        0.09966208592315311
+      ],
+      "w63_step21_lag1_minimum_variance_vs_w63_step1_lag1_minimum_variance": [
+        -0.0089512335721821,
+        0.018384101747279766
+      ],
+      "w63_step21_lag1_minimum_variance_vs_w63_step21_lag1_index_beta_neutral": [
+        0.029979492421286634,
+        0.3608210345680838
+      ],
+      "calibrated_minimum_variance_band_vs_w63_step1_lag1_minimum_variance": [
+        -0.013804724983943226,
+        0.021504478885930958
+      ],
+      "calibrated_minimum_variance_band_vs_w63_step21_lag1_minimum_variance": [
+        -0.010965461420859971,
+        0.010245596524739536
+      ]
+    }
+  }
+}
